@@ -6,9 +6,8 @@ Luke Darnell (Broadcom) "Another Introduction to Cocotb" (ORConf 2018)
 Marek Cieplucha (TDK) "Cocotb as a comprehensive verification platform" (ORConf 2018)
 * [Video](https://www.youtube.com/watch?v=TDY1JqSyPos)
 
-Marek Cieplucha, Witold Pleskacz "New Constrained Random and Metric-Driven
-Verification Methodology using Python"(DVCon 2017) 
-* [PDF] (http://events.dvcon.org/2017/proceedings/papers/02_3.pdf) 
+Marek Cieplucha, Witold Pleskacz "New Constrained Random and Metric-Driven Verification Methodology using Python" (DVCon 2017) 
+* [PDF](http://events.dvcon.org/2017/proceedings/papers/02_3.pdf) 
 
 Andrey Filippov (Elphel) "I will not have to learn SystemVerilog" (2016)
 * [Blog](https://www.elphel.com/blog/2016/07/i-will-not-have-to-learn-systemverilog/)
