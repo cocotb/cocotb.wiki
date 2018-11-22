@@ -6,6 +6,9 @@ Luke Darnell (Broadcom) "Another Introduction to Cocotb" (ORConf 2018)
 Marek Cieplucha (TDK) "Cocotb as a comprehensive verification platform" (ORConf 2018)
 * [Video](https://www.youtube.com/watch?v=TDY1JqSyPos)
 
+Torbjørn Viem Ness (NTNU) "Low Power Floating-Point Unit for RISC-V" (2018)
+* [PDF](https://brage.bibsys.no/xmlui/bitstream/handle/11250/2564801/19493_FULLTEXT.pdf?sequence=1&isAllowed=y)
+
 Marek Cieplucha, Witold Pleskacz "New Constrained Random and Metric-Driven Verification Methodology using Python" (DVCon 2017) 
 * [PDF](http://events.dvcon.org/2017/proceedings/papers/02_3.pdf) 
 
@@ -36,7 +39,7 @@ Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
 * https://github.com/SiLab-Bonn/basil
 * https://git.elphel.com/Elphel/x393/blob/master/py393/x393_mem.py
 * https://github.com/SpinalHDL/CocotbLib/
-* https://github.com/SpinalHDL/SpinalWorkshop/tree/workshop/src/test/python/workshop
+  * https://github.com/SpinalHDL/SpinalWorkshop/tree/workshop/src/test/python/workshop
 * https://github.com/JarrettR/FPGA-Cryptoparty/tree/master/FPGA/tests
 * https://github.com/andresdemski/pycocotb/ 
 * https://github.com/putsplut/ghdl/blob/records/testsuite/cocotb/
@@ -44,5 +47,6 @@ Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
 * https://github.com/ktbarrett/cocosim_datatypes/tree/master
 * https://github.com/imphil/cocotb-testrunner
 * https://github.com/aoeldemann/cocotb
-
+* https://gitlab.com/Chips4Makers/c4m_jtag/tree/master/sim/cocotb JTAG Master
+  * https://gitlab.com/Chips4Makers/Retro-uC/tree/master/sim/cocotb
 * https://www.edaplayground.com/s/example/106 "Example of a simple testbench for a RAM block"
