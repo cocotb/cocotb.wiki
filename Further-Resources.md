@@ -27,3 +27,17 @@ Chris Higgs (Potential Ventures) "Management sans frontiers: Removing the roadbl
 
 Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
 * [Slides](https://docs.google.com/presentation/d/1U22Y_yyQRAecXXvOKFbHU8p_pGsB-u7iaK57Tw92U_A/embed?start=false&loop=false&delayms=3000)
+
+# Libraries and Examples
+* https://github.com/VLSI-EDA/PoC
+* https://github.com/SiLab-Bonn/basil
+* https://git.elphel.com/Elphel/x393/blob/master/py393/x393_mem.py
+* https://github.com/SpinalHDL/CocotbLib/
+* https://github.com/SpinalHDL/SpinalWorkshop/tree/workshop/src/test/python/workshop
+* https://github.com/JarrettR/FPGA-Cryptoparty/tree/master/FPGA/tests
+* https://github.com/andresdemski/pycocotb/ 
+* https://github.com/putsplut/ghdl/blob/records/testsuite/cocotb/
+* https://github.com/jayant-sharma/dac/blob/master/testbench/dac/test_dac.py
+* https://github.com/ktbarrett/cocosim_datatypes/tree/master
+* https://github.com/imphil/cocotb-testrunner
+* https://github.com/aoeldemann/cocotb
