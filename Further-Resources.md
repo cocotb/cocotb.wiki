@@ -1,29 +1,29 @@
 # Talks and Papers
 
-Luke Darnell "Another Introduction to Cocotb" (ORConf 2018)
+Luke Darnell (Broadcom) "Another Introduction to Cocotb" (ORConf 2018)
 * [Video](https://www.youtube.com/watch?v=T9NioUyaZNM)
 
-Marek Cieplucha "Cocotb as a comprehensive verification platform" (ORConf 2018)
+Marek Cieplucha (TDK) "Cocotb as a comprehensive verification platform" (ORConf 2018)
 * [Video](https://www.youtube.com/watch?v=TDY1JqSyPos)
 
-"I will not have to learn SystemVerilog" (2016)
+Andrey Filippov (Elphel) "I will not have to learn SystemVerilog" (2016)
 * [Blog](https://www.elphel.com/blog/2016/07/i-will-not-have-to-learn-systemverilog/)
 
-Chris Higgs "Applying agile techniques to FPGA development"
+Chris Higgs (Potential Ventures) "Applying agile techniques to FPGA development"
 * [Video](https://www.youtube.com/watch?v=Wi_1bUgHl8s)
 * [Paper](http://www.testandverification.com/conferences/verification-futures/2015-europe/speaker-chris-higgs-potential-ventures/)
 
-Chris Higgs "Cocotb" (ORConf 2015)
+Chris Higgs (Potential Ventures) "Cocotb" (ORConf 2015)
 * [Video](https://youtu.be/CMhimp7SxrI)
 * [Slides](https://docs.google.com/presentation/d/13t7_3r2tidKQptPKM-9XvEn80m8Dru7V8HO-9OxlNBc/edit)
 
-Chris Higgs "Exploitation for Fun and Profit" (Verification Futures 2016)
+Chris Higgs (Potential Ventures) "Exploitation for Fun and Profit" (Verification Futures 2016)
 * [Video](https://www.youtube.com/watch?v=CgrM1IQm9IM)
 * [Paper](http://www.testandverification.com/conferences/verification-futures/vf2016/exploitation-for-fun-and-profit/)
 
-Chris Higgs "Management sans frontiers: Removing the roadblocks in FPGA projects" (NMI 2015)
+Chris Higgs (Potential Ventures) "Management sans frontiers: Removing the roadblocks in FPGA projects" (NMI 2015)
 * [Slides](https://docs.google.com/presentation/d/1FzvRn60szMABrbBY7LpQJKeWvdXqlaFxukzbrKync04/edit#slide=id.gd985d8d31_0_148)
 * [PDF](https://nmi.org.uk/wp-content/uploads/2015/12/Management-Sans-Frontiers-NMI-25th-Nov-2015.pdf)
 
-Chris Higgs "Rapid FPGA Verification" (NMI, February 2014)
+Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
 * [Slides](https://docs.google.com/presentation/d/1U22Y_yyQRAecXXvOKFbHU8p_pGsB-u7iaK57Tw92U_A/embed?start=false&loop=false&delayms=3000)
