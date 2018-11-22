@@ -44,3 +44,5 @@ Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
 * https://github.com/ktbarrett/cocosim_datatypes/tree/master
 * https://github.com/imphil/cocotb-testrunner
 * https://github.com/aoeldemann/cocotb
+
+* https://www.edaplayground.com/s/example/106 "Example of a simple testbench for a RAM block"
