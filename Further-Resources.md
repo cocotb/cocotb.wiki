@@ -9,6 +9,10 @@ Marek Cieplucha (TDK) "Cocotb as a comprehensive verification platform" (ORConf 
 Torbjørn Viem Ness (NTNU) "Low Power Floating-Point Unit for RISC-V" (2018)
 * [PDF](https://brage.bibsys.no/xmlui/bitstream/handle/11250/2564801/19493_FULLTEXT.pdf?sequence=1&isAllowed=y)
 
+Aldec Inc. "Writing a Python Testbench" (2017/2018)
+* [Video, 2018](https://www.youtube.com/watch?v=91lY--lQ0A4)
+* [Video, 2017](https://www.youtube.com/watch?v=DtzD2UM-Dzg)
+
 Marek Cieplucha, Witold Pleskacz "New Constrained Random and Metric-Driven Verification Methodology using Python" (DVCon 2017) 
 * [PDF](http://events.dvcon.org/2017/proceedings/papers/02_3.pdf) 
 
