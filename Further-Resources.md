@@ -40,7 +40,7 @@ Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
 
 # Libraries and Examples
 * https://github.com/VLSI-EDA/PoC
-* https://github.com/SiLab-Bonn/basil
+* https://github.com/SiLab-Bonn/basil ([Paper](https://pos.sissa.it/313/084))
 * https://git.elphel.com/Elphel/x393/blob/master/py393/x393_mem.py
 * https://github.com/SpinalHDL/CocotbLib/
   * https://github.com/SpinalHDL/SpinalWorkshop/tree/workshop/src/test/python/workshop
