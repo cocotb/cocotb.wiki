@@ -45,13 +45,13 @@ Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
 * https://github.com/SpinalHDL/CocotbLib/
   * https://github.com/SpinalHDL/SpinalWorkshop/tree/workshop/src/test/python/workshop
 * https://github.com/JarrettR/FPGA-Cryptoparty/tree/master/FPGA/tests
-* https://github.com/andresdemski/pycocotb/ 
+* https://github.com/andresdemski/pycocotb/ (UART, ...)
+* https://github.com/forensicgarlic/verilog_uart/blob/master/uart/test (UART Monitor)
 * https://github.com/putsplut/ghdl/blob/records/testsuite/cocotb/
 * https://github.com/jayant-sharma/dac/blob/master/testbench/dac/test_dac.py
 * https://github.com/ktbarrett/cocosim_datatypes/tree/master
 * https://github.com/imphil/cocotb-testrunner
 * https://github.com/aoeldemann/cocotb
-* https://gitlab.com/Chips4Makers/c4m_jtag/tree/master/sim/cocotb JTAG Master
+* https://gitlab.com/Chips4Makers/c4m_jtag/tree/master/sim/cocotb (JTAG Master)
   * https://gitlab.com/Chips4Makers/Retro-uC/tree/master/sim/cocotb
 * https://www.edaplayground.com/s/example/106 "Example of a simple testbench for a RAM block"
-* https://github.com/forensicgarlic/verilog_uart/blob/master/uart/test
