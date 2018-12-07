@@ -54,3 +54,4 @@ Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
 * https://gitlab.com/Chips4Makers/c4m_jtag/tree/master/sim/cocotb JTAG Master
   * https://gitlab.com/Chips4Makers/Retro-uC/tree/master/sim/cocotb
 * https://www.edaplayground.com/s/example/106 "Example of a simple testbench for a RAM block"
+* https://github.com/forensicgarlic/verilog_uart/blob/master/uart/test
