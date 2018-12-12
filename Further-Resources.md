@@ -1,5 +1,8 @@
 # Talks and Papers
 
+Ben Rosser (University of Pennsylvania) "Cocotb: a Python-based digital logic verification framework" (CERN 2018)
+* [PDF](https://indico.cern.ch/event/776422/attachments/1769690/2874927/cocotb_talk.pdf)
+
 Luke Darnell (Broadcom) "Another Introduction to Cocotb" (ORConf 2018)
 * [Video](https://www.youtube.com/watch?v=T9NioUyaZNM)
 
