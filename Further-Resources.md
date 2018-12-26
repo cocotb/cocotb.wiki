@@ -17,7 +17,7 @@ Aldec Inc. "Writing a Python Testbench" (2017/2018)
 * [Video, 2017](https://www.youtube.com/watch?v=DtzD2UM-Dzg)
 
 Marek Cieplucha, Witold Pleskacz "New Constrained Random and Metric-Driven Verification Methodology using Python" (DVCon 2017) 
-* [PDF](http://events.dvcon.org/2017/proceedings/papers/02_3.pdf) 
+* [Paper](http://events.dvcon.org/2017/proceedings/papers/02_3.pdf), [Slides](http://events.dvcon.org/2017/proceedings/slides/02_3.pdf)
 
 Andrey Filippov (Elphel) "I will not have to learn SystemVerilog" (2016)
 * [Blog](https://www.elphel.com/blog/2016/07/i-will-not-have-to-learn-systemverilog/)
