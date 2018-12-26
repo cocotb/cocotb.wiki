@@ -6,7 +6,7 @@ Ben Rosser (University of Pennsylvania) "Cocotb: a Python-based digital logic ve
 Luke Darnell (Broadcom) "Another Introduction to Cocotb" (ORConf 2018)
 * [Video](https://www.youtube.com/watch?v=T9NioUyaZNM)
 
-Marek Cieplucha (TDK) "Cocotb as a comprehensive verification platform" (ORConf 2018)
+Marek Ciepłucha (TDK) "Cocotb as a comprehensive verification platform" (ORConf 2018)
 * [Video](https://www.youtube.com/watch?v=TDY1JqSyPos)
 
 Torbjørn Viem Ness (NTNU) "Low Power Floating-Point Unit for RISC-V" (2018)
@@ -16,7 +16,7 @@ Aldec Inc. "Writing a Python Testbench" (2017/2018)
 * [Video, 2018](https://www.youtube.com/watch?v=91lY--lQ0A4)
 * [Video, 2017](https://www.youtube.com/watch?v=DtzD2UM-Dzg)
 
-Marek Cieplucha, Witold Pleskacz "New Constrained Random and Metric-Driven Verification Methodology using Python" (DVCon 2017) 
+Marek Ciepłucha, Witold Pleskacz "New Constrained Random and Metric-Driven Verification Methodology using Python" (DVCon 2017) 
 * [Paper](http://events.dvcon.org/2017/proceedings/papers/02_3.pdf), [Slides](http://events.dvcon.org/2017/proceedings/slides/02_3.pdf)
 
 Andrey Filippov (Elphel) "I will not have to learn SystemVerilog" (2016)
