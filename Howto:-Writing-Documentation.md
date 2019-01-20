@@ -19,3 +19,6 @@
     * do leave out the ``:py:``, the Python domain is the default
 * use ``make linkcheck`` from time to time
 * write "cocotb" lowercase, but "DUT", "HDL", "RTL" etc. uppercase (and "Python" like "Python")
+
+## Open Points
+* How to document kwargs where some are consumed and some not
