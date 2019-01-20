@@ -11,7 +11,7 @@
 * when you are not successful producing a hyperlinked reference for ``Foo``, try`` :any:`.Foo` ``
 * to give something an alternative name, use ``:any:`Alt Name <.cocotb.OriginalName>` ``
 * End each sentence with a period.
-* Library Reference - is a bit didactic
+* Library Reference - is a bit "didactic", so not merely a list  of automodules
 * describe ``__init__`` in docstring of its class
 * use ``:synopsis:`` for descriptions (only shows up in the Module Index)
 * older versions of Sphinx may not render more complex markup correctly, e.g. https://github.com/sphinx-doc/sphinx/issues/2688
