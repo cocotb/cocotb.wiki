@@ -2,8 +2,8 @@
 * useful: http://docs.sphinxdocs.com/en/latest/cheatsheet.html
 * document according to PEP-8, PEP-257
 * use Google style (http://www.sphinx-doc.org/en/1.6/ext/example_google.html)
-* coroutines must get their signature documented in ReST
-* mention "This is a coroutine." in docstring
+* coroutines, being a decorated method, must get their signature documented in ReST
+* mention "This is a coroutine." in docstring of coroutines
 * Gotcha: "The ``Returns`` section may span multiple lines and paragraphs. Following lines should be indented to match the first line." (i.e. not be indented relative to the line before)
 * Use ``.. versionadded:: 1.1`` for new features.
 * Use ``.. versionchanged:: 1.1`` for changed features.
