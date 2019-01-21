@@ -52,7 +52,6 @@ Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
 * UART Monitor - https://github.com/forensicgarlic/verilog_uart/blob/master/uart/test
 * https://github.com/putsplut/ghdl/blob/records/testsuite/cocotb/
 * https://github.com/jayant-sharma/dac/blob/master/testbench/dac/test_dac.py
-* https://github.com/ktbarrett/cocosim_datatypes/tree/master
 * https://github.com/imphil/cocotb-testrunner
 * https://github.com/aoeldemann/cocotb
 * JTAG Master - https://gitlab.com/Chips4Makers/c4m_jtag/tree/master/sim/cocotb
