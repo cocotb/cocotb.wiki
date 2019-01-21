@@ -61,4 +61,5 @@ Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
 * OpenCores jpegencode with Cocotb testbench - https://github.com/chiggs/oc_jpegencode
 * Functional Coverage and Constrained Randomization Extensions - https://github.com/mciepluc/cocotb-coverage
   * APB/I2C Example using the Coverage Extension - https://github.com/mciepluc/apbi2c_cocotb_example
+* Wishbone Driver and Monitor - see https://github.com/potentialventures/cocotb/pull/439
 * Visual debugging in PyCharm - http://blog.patfarley.org/pages/cocotb-pycharm
