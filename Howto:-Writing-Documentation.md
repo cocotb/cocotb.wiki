@@ -18,7 +18,7 @@
 * https://www.sphinx-doc.org/en/master/usage/restructuredtext/domains.html#python-roles, https://www.sphinx-doc.org/en/master/usage/restructuredtext/roles.html#xref-syntax
     * do leave out the ``:py:``, the Python domain is the default
 * use ``make linkcheck`` from time to time
-* write "cocotb" lowercase, but "DUT", "HDL", "RTL" etc. uppercase (and "Python" like "Python")
+* write "cocotb" lowercase (except as the first word in a sentence), but "DUT", "HDL", "RTL" etc. uppercase (and "Python" like "Python")
 * do not update the copyright year (see https://github.com/potentialventures/cocotb/issues/804)
 
 ## Open Points
