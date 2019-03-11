@@ -1,0 +1,1 @@
+cocotb has built-in support for many simulators and operating systems, some are better supported, some are not as well supported. The fully supported tier 1 setup instructions are given in the user manual at http://cocotb.readthedocs.io/. All other instructions can be added here to the wiki.
