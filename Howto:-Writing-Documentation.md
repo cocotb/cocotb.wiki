@@ -23,3 +23,6 @@
 
 ## Open Points
 * How to document kwargs where some are consumed and some not
+
+## Misc
+* https://www.divio.com/blog/documentation/, https://www.youtube.com/watch?v=t4vKPhjcMZg
