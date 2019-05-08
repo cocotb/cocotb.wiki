@@ -1,5 +1,5 @@
 * we mostly use http://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html
-* useful: http://docs.sphinxdocs.com/en/latest/cheatsheet.html
+* useful: https://sphinx-tutorial.readthedocs.io/cheatsheet/
 * document according to PEP-8, PEP-257
 * use Google style (http://www.sphinx-doc.org/en/1.6/ext/example_google.html)
 * coroutines, being a decorated method, must get their signature documented in ReST
