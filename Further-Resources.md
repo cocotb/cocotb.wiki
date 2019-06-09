@@ -65,20 +65,21 @@ Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
 
 
 # Non-cocotb but Related
+## Python and Other HDL/HVL Languages
 
 * https://www.slideshare.net/KaushalModi4/nim-and-dpic-and-systemverilog
 * https://bitsbytesgates.blogspot.com/2019/06/py-hpi-procedural-hdlpython-integration.html
   * https://github.com/fvutils/py-hpi
-
 * https://www.amiq.com/consulting/2019/05/17/how-to-connect-e-language-with-python/
   * https://github.com/amiq-consulting/amiq_blog/tree/master/amiq_e_c_python_how_to_connect_e_with_python
 * https://www.amiq.com/consulting/2019/03/22/how-to-connect-systemverilog-with-python/
   * https://github.com/amiq-consulting/amiq_blog/tree/master/amiq_sv_c_python_how_to_connect_systemverilog_with_python
+* http://www.fivecomputers.com/a-uvm-layer-for-pyhvl.html
+  * https://bitbucket.org/GordonMcGregor/pluvm/src/default/
+* http://pyhvl.sourceforge.net/
+
+## Register Models
 
 * https://github.com/Juniper/open-register-design-tool
 * http://www.amiq.com/consulting/2015/12/09/c-register-modeling-framework/
   * https://github.com/amiq-consulting/amiq_rm
-
-* http://www.fivecomputers.com/a-uvm-layer-for-pyhvl.html
-  * https://bitbucket.org/GordonMcGregor/pluvm/src/default/
-* http://pyhvl.sourceforge.net/
