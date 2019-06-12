@@ -77,6 +77,7 @@ Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
 * http://www.fivecomputers.com/a-uvm-layer-for-pyhvl.html
   * https://bitbucket.org/GordonMcGregor/pluvm/src/default/
 * http://pyhvl.sourceforge.net/
+* https://community.cadence.com/cadence_blogs_8/b/fv/posts/specman-python
 
 ## Register Models
 
