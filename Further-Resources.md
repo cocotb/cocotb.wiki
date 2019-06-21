@@ -1,5 +1,8 @@
 # Talks and Papers
 
+Philipp Wagner (FOSSi Foundation, lowRISC) "Cocotb: Python-powered hardware verification" (WOSH 2019)
+* [Video](https://www.youtube.com/watch?v=GUcKJ5zXgPA)
+
 Ben Rosser (University of Pennsylvania) "Cocotb: a Python-based digital logic verification framework" (CERN 2018)
 * [PDF](https://indico.cern.ch/event/776422/attachments/1769690/2874927/cocotb_talk.pdf)
 
