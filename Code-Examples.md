@@ -21,6 +21,8 @@ import cocotb
 
 # Not Driving a Signal
 
+# Working with a Bidirectional Signal
+
 # Using a Matlab/Simulink Reference Model
 
 # Stimulus from Oscilloscope Capture
