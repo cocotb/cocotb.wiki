@@ -87,5 +87,7 @@ Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
 * https://github.com/Juniper/open-register-design-tool
   * https://github.com/sjalloq/open-register-design-tool/tree/master/utils/python
     A Python model for the Ordt Register File
+  * https://github.com/sjalloq/cocotb-regfile
+    An example of using the above model in a cocotb testbench
 * http://www.amiq.com/consulting/2015/12/09/c-register-modeling-framework/
   * https://github.com/amiq-consulting/amiq_rm
