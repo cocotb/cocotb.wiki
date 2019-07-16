@@ -1,0 +1,48 @@
+cocotb has built-in support for many simulators and operating systems, some are better supported, some are not as well supported. The fully supported tier 1 setup instructions are given in the user manual at http://cocotb.readthedocs.io/. All other instructions can be added here to the wiki.
+
+32-bit Python
+=============
+
+Additional development libraries are needed for building 32-bit Python on 64-bit
+systems.
+
+Ubuntu based installation
+-------------------------
+
+.. code-block:: bash
+
+    $> sudo apt-get install libx32gcc1 gcc-4.8-multilib lib32stdc++-4.8-dev
+
+Replace 4.8 with the version of GCC that was installed on the system in the step
+above. Unlike on RedHat where 32-bit Python can co-exist with native Python,
+Ubuntu requires the source to be downloaded and built.
+
+RedHat based installation
+-------------------------
+
+.. code-block:: bash
+
+    $> sudo yum install glibc.i686 glibc-devel.i386 libgcc.i686 libstdc++-devel.i686
+
+
+Specific releases can be downloaded from https://www.python.org/downloads/ .
+
+.. code-block:: bash
+
+    $> wget https://www.python.org/ftp/python/2.7.9/Python-2.7.9.tgz
+    $> tar xvf Python-2.7.9.tgz
+    $> cd Python-2.7.9
+    $> export PY32_DIR=/opt/pym32
+    $> ./configure CC="gcc -m32" LDFLAGS="-L/lib32 -L/usr/lib32 -Lpwd/lib32 -Wl,-rpath,/lib32 -Wl,-rpath,$PY32_DIR/lib" --prefix=$PY32_DIR --enable-shared
+    $> make
+    $> sudo make install
+
+Cocotb can now be built against 32-bit Python by setting the architecture and
+placing the 32-bit Python ahead of the native version in the path when running a
+test.
+
+.. code-block:: bash
+
+    $> export PATH=/opt/pym32/bin
+    $> cd <cocotb_dir>
+    $> ARCH=i686 make
