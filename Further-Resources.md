@@ -3,6 +3,9 @@
 Philipp Wagner (FOSSi Foundation, lowRISC) "Cocotb: Python-powered hardware verification" (WOSH 2019)
 * [Video](https://www.youtube.com/watch?v=GUcKJ5zXgPA)
 
+Andres Demski (Satellogic) "COCOTB: Testbenchs in Python" (spanish) (SPL 2019)
+* [Slides](https://andresdemski.github.io/spl2019_cocotb/)
+
 Ben Rosser (University of Pennsylvania) "Cocotb: a Python-based digital logic verification framework" (CERN 2018)
 * [PDF](https://indico.cern.ch/event/776422/attachments/1769690/2874927/cocotb_talk.pdf)
 
@@ -65,7 +68,8 @@ Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
   * APB/I2C Example using the Coverage Extension - https://github.com/mciepluc/apbi2c_cocotb_example
 * Wishbone Driver and Monitor - see https://github.com/potentialventures/cocotb/pull/439
 * Visual debugging in PyCharm - http://blog.patfarley.org/pages/cocotb-pycharm
-
+* nMigen-cocotb extension: https://github.com/andresdemski/nmigen-cocotb
+* cocotb benchmark tool: https://github.com/andresdemski/cocotb-performance
 
 # Non-cocotb but Related
 ## Python and Other HDL/HVL Languages
