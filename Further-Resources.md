@@ -70,6 +70,11 @@ Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
 * Visual debugging in PyCharm - http://blog.patfarley.org/pages/cocotb-pycharm
 * nMigen-cocotb extension: https://github.com/andresdemski/nmigen-cocotb
 * cocotb benchmark tool: https://github.com/andresdemski/cocotb-performance
+* OpenSocDebug:
+  * https://github.com/opensocdebug/osd-hw/blob/master/test/cocotb/osdtestlib/debug_interconnect.py
+  * https://github.com/opensocdebug/osd-hw/blob/master/modules/dem_uart/test/test_dem_uart.py
+  * https://github.com/opensocdebug/osd-hw/blob/master/blocks/regaccess/test/test_regaccess.py
+  * ...etc.
 
 # Non-cocotb but Related
 ## Python and Other HDL/HVL Languages
