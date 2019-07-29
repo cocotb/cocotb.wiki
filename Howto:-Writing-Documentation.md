@@ -24,5 +24,43 @@
 ## Open Points
 * How to document kwargs where some are consumed and some not
 
-## Misc
-* Daniele Procida (Divio) about documentation: https://www.divio.com/blog/documentation/, https://ep2018.europython.eu/media/conference/slides/get-your-documentation-right.pdf, https://www.youtube.com/watch?v=t4vKPhjcMZg
+## Daniele Procida (Divio) about Documentation
+* https://www.divio.com/blog/documentation/
+* https://ep2018.europython.eu/media/conference/slides/get-your-documentation-right.pdf
+* https://www.youtube.com/watch?v=t4vKPhjcMZg
+
+### Tutorials - lessons that take the reader by the hand through a series of steps to complete a project
+(Example: kid cooking; learning-oriented)
+* learning by doing 
+* getting started 
+* inspiring confidence 
+* repeatability 
+* immediate sense of achievement 
+* concreteness, not abstraction 
+* minimum necessary explanation 
+* no distractions
+
+### How-To Guides - guides that take the reader through the steps required to solve a common problem
+(Example: recipe; problem-oriented)
+* a series of steps 
+* a focus on the goal 
+* addressing a specific question 
+* no unnecessary explanation 
+* a little flexibility 
+* practical usability 
+* good naming 
+
+### Reference - technical descriptions of the machinery and its operation
+(Example: Wikipedia pages of ingredients; information-oriented)
+* structure 
+* consistency 
+* description 
+* accuracy
+
+### Explanation (Background, Discussions) - discussions that clarify and illuminate a particular topic
+(Example: history of cooking; understanding-oriented)
+* giving context 
+* explaining why 
+* multiple examples, alternative approaches 
+* making connections 
+* no instruction or technical description
