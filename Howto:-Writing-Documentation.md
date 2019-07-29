@@ -25,4 +25,4 @@
 * How to document kwargs where some are consumed and some not
 
 ## Misc
-* https://www.divio.com/blog/documentation/, https://www.youtube.com/watch?v=t4vKPhjcMZg
+* Daniele Procida (Divio) about documentation: https://www.divio.com/blog/documentation/, https://ep2018.europython.eu/media/conference/slides/get-your-documentation-right.pdf, https://www.youtube.com/watch?v=t4vKPhjcMZg
