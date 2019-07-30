@@ -28,6 +28,7 @@
 * https://www.divio.com/blog/documentation/
 * https://ep2018.europython.eu/media/conference/slides/get-your-documentation-right.pdf
 * https://www.youtube.com/watch?v=t4vKPhjcMZg
+  * Good example: http://docs.django-cms.org/en/latest/contributing/documentation.html#contributing-documentation
 
 ### Tutorials - lessons that take the reader by the hand through a series of steps to complete a project
 (Example: kid cooking; learning-oriented)
