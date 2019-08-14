@@ -23,6 +23,10 @@ import cocotb
 
 # Working with a Bidirectional Signal
 
+# Accessing a signal inside a VHDL generate loop
+
+Use `mylabel[X].mysignal` where `X` is the loop index.
+
 # Using a Matlab/Simulink Reference Model
 
 # Stimulus from Oscilloscope Capture
