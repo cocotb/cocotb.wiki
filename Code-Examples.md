@@ -29,4 +29,28 @@ Use `mylabel[X].mysignal` where `X` is the loop index.
 
 # Using a Matlab/Simulink Reference Model
 
+You can use the Matlab Engine for Python to essentially call Matlab from a cocotb test. Sometimes you might have models already written in Matlab, or someone insisting that Matlab is the golden truth ;)  
+Works both way, can be used for data generation too. You only need to convert the python data types to what the engine wants to see.  
+There might be more efficient ways to do this than what is shown below but this shows the idea.
+
+[Matlab Engine Doc - Need to install first.](https://www.mathworks.com/help/matlab/matlab-engine-for-python.html)
+
+For Example: 
+```python
+#Start engine
+import matlab.engine
+eng = matlab.engine.start_matlab()
+eng.addpath('c:\cocotb\examples\adder\model',nargout=0) #make sure myModel.m file is in the current path or add it to the path.
+
+#Run test, collect input/output values in numpy array.
+#...
+
+#Call Matlab Model with Matlab friendly datatype
+testPassed = eng.myModel(matlab.double(din.tolist()), matlab.double(dout.tolist()), settings)
+
+if testPassed:
+    dut._log.info("MATLAB MODEL MATCH!")
+else:
+    dut._log.info("MATLAB MODEL DOES NOT MATCH!")`
+```
 # Stimulus from Oscilloscope Capture
