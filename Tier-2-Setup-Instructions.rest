@@ -55,6 +55,7 @@ Follow the official guide at http://cocotb.readthedocs.io/
 Execute the endian_swapper example with additional ARCH switch:
 
 .. code-block:: bash
+
  cd cocotb/examples/endian_swapper/tests
  make SIM=aldec ARCH=i686 TOP_LEVEL=VHDL GUI=1
 
