@@ -51,7 +51,9 @@ Cocotb at Aldec Riviera PRO 32 bit Windows 64 bit system
 -------------------------
 
 To get the cocotb working with Riviera-PRO 32-bit you have to provide additional steps:
+
 1. Follow the official guide at http://cocotb.readthedocs.io/ 
+
 2. Execute the endian_swapper example with additional ARCH switch:
 
 .. code-block:: bash
@@ -66,8 +68,11 @@ As a result libvhpi.dll is generated but Riviera-PRO simulation ends with warnin
 The libvhpi.dll exists so the problem is caused rather by some not linked procedures.
 
 Workaround: 
+
 3. Set the Riviera-PRO/bin paths as a first one at Windows System PATH environment variable.
+
 4. Execute Riviera-PRO directly from Windows (without installed mingw/msys environment)
+
 5. Set the 'usr' and 'pyt' paths and then recompile all dll files using gcc from Riviera-PRO distribution. Just execute following script in Riviera-PRO console:
 
 .. code-block:: bash
