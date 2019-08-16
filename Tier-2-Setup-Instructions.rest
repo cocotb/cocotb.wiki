@@ -51,8 +51,8 @@ Cocotb at Aldec Riviera PRO 32 bit Windows 64 bit system
 -------------------------
 
 To get the cocotb working with Riviera-PRO 32-bit you have to provide additional steps:
-Follow the official guide at http://cocotb.readthedocs.io/ 
-Execute the endian_swapper example with additional ARCH switch:
+1. Follow the official guide at http://cocotb.readthedocs.io/ 
+2. Execute the endian_swapper example with additional ARCH switch:
 
 .. code-block:: bash
 
