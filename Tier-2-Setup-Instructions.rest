@@ -46,3 +46,6 @@ test.
     $> export PATH=/opt/pym32/bin
     $> cd <cocotb_dir>
     $> ARCH=i686 make
+
+Cocotb at Aldec Riviera PRO 32 bit Windows 64 bit system
+-------------------------
