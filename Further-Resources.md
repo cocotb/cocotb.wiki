@@ -101,3 +101,8 @@ Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
     An example of using the above model in a cocotb testbench
 * http://www.amiq.com/consulting/2015/12/09/c-register-modeling-framework/
   * https://github.com/amiq-consulting/amiq_rm
+
+## Miscellaneous
+
+* fixed-point, arbitrary-precision arithmetic: https://github.com/rwpenney/spfpm
+* working with physical quantities: https://pint.readthedocs.io
