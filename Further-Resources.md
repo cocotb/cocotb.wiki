@@ -75,6 +75,7 @@ Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
   * https://github.com/opensocdebug/osd-hw/blob/master/modules/dem_uart/test/test_dem_uart.py
   * https://github.com/opensocdebug/osd-hw/blob/master/blocks/regaccess/test/test_regaccess.py
   * ...etc.
+* USB: https://github.com/xobs/valentyusb/tree/tri-fifo/sim
 
 # Non-cocotb but Related
 ## Python and Other HDL/HVL Languages
