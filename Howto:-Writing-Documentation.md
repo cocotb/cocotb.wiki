@@ -5,8 +5,8 @@
 * coroutines, being a decorated method, must get their signature documented in ReST
 * mention "This is a coroutine." in docstring of coroutines
 * Gotcha: "The ``Returns`` section may span multiple lines and paragraphs. Following lines should be indented to match the first line." (i.e. not be indented relative to the line before)
-* Use ``.. versionadded:: 1.1`` for new features.
-* Use ``.. versionchanged:: 1.1`` for changed features.
+* Use ``.. versionadded:: 1.3`` for new features.
+* Use ``.. versionchanged:: 1.3`` for changed features.
 * add/update "Release Notes"
 * when you are not successful producing a hyperlinked reference for ``Foo``, try`` :any:`.Foo` ``
 * to give something an alternative name, use ``:any:`Alt Name <.cocotb.OriginalName>` ``
