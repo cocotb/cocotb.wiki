@@ -7,6 +7,7 @@
 * Gotcha: "The ``Returns`` section may span multiple lines and paragraphs. Following lines should be indented to match the first line." (i.e. not be indented relative to the line before)
 * Use ``.. versionadded:: 1.3`` for new features.
 * Use ``.. versionchanged:: 1.3`` for changed features.
+* Use ``.. deprecated:: 1.3`` for deprecated features.
 * add/update "Release Notes"
 * when you are not successful producing a hyperlinked reference for ``Foo``, try`` :any:`.Foo` ``
 * to give something an alternative name, use ``:any:`Alt Name <.cocotb.OriginalName>` ``
