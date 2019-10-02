@@ -6,8 +6,16 @@ import cocotb
 ```
 
 # Setting Bits of a Vector
+```python
+myvec = BinaryValue(...)
+myvec[0] <= 1
+```
 
 # Extracting Bits from a Vector
+```python
+myvec = BinaryValue(...)
+mybit0 = myvec[0]
+```
 
 # Serializing 
 
@@ -19,7 +27,10 @@ import cocotb
 
 # Sign-extending a Vector
 
-# Not Driving a Signal
+# Not Driving a Signal; Tri-stating a Signal
+```python
+mysig = BinaryValue('z')
+```
 
 # Working with a Bidirectional Signal
 
@@ -37,15 +48,15 @@ There might be more efficient ways to do this than what is shown below but this 
 
 For Example: 
 ```python
-#Start engine
+# Start engine
 import matlab.engine
 eng = matlab.engine.start_matlab()
-eng.addpath('c:\cocotb\examples\adder\model',nargout=0) #make sure myModel.m file is in the current path or add it to the path.
+eng.addpath('c:\cocotb\examples\adder\model', nargout=0)  # make sure myModel.m file is in the current path or add it to the path
 
-#Run test, collect input/output values in numpy array.
-#...
+# Run test, collect input/output values in numpy array
+# ...
 
-#Call Matlab Model with Matlab friendly datatype
+# Call Matlab Model with Matlab friendly datatype
 testPassed = eng.myModel(matlab.double(din.tolist()), matlab.double(dout.tolist()), settings)
 
 if testPassed:
@@ -53,4 +64,5 @@ if testPassed:
 else:
     dut._log.info("MATLAB MODEL DOES NOT MATCH!")`
 ```
+
 # Stimulus from Oscilloscope Capture
