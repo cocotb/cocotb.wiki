@@ -1,5 +1,8 @@
 # Talks and Papers
 
+Philipp Wagner (FOSSi Foundation, lowRISC) "News from cocotb land" (ORConf 2019)
+* [Video](https://youtu.be/9kZrlsv0fF4) 
+
 Philipp Wagner (FOSSi Foundation, lowRISC) "Cocotb: Python-powered hardware verification" (WOSH 2019)
 * [Video](https://www.youtube.com/watch?v=GUcKJ5zXgPA)
 
