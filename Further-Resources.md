@@ -9,6 +9,9 @@ Philipp Wagner (FOSSi Foundation, lowRISC) "Cocotb: Python-powered hardware veri
 Andres Demski (Satellogic) "COCOTB: Testbenchs in Python" (spanish) (SPL 2019)
 * [Slides](https://andresdemski.github.io/spl2019_cocotb/)
 
+Smith, Andrew Michael; Mayo, Jackson; Armstrong, Robert C.; Schiek, Richard; Sholander, Peter E.; Mei, Ting (Sandia National Lab): "Digital/Analog Cosimulation using CocoTB and Xyce"
+* https://www.osti.gov/biblio/1488489
+
 Ben Rosser (University of Pennsylvania) "Cocotb: a Python-based digital logic verification framework" (CERN 2018)
 * [PDF](https://indico.cern.ch/event/776422/attachments/1769690/2874927/cocotb_talk.pdf)
 
