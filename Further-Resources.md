@@ -1,4 +1,7 @@
-# Talks and Papers
+# Talks, Papers, Blogposts...
+
+Antmicro "Testing open source USB IP cores with Python and Cocotb" (2019-12)
+* https://antmicro.com/blog/2019/12/testing-usb-cores-with-python-and-cocotb/
 
 Philipp Wagner (FOSSi Foundation, lowRISC) "News from cocotb land" (ORConf 2019)
 * [Video](https://youtu.be/9kZrlsv0fF4) 
