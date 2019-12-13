@@ -73,3 +73,10 @@ else:
 ```
 
 # Stimulus from Oscilloscope Capture
+
+# Checking whether a coroutine is still active
+For instance, at the end of a simulation.
+```
+if coroutine:
+    do_something()
+```
