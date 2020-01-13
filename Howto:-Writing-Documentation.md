@@ -21,6 +21,7 @@
 * use ``make linkcheck`` from time to time
 * write "cocotb" lowercase (except as the first word in a sentence), but "DUT", "HDL", "RTL" etc. uppercase (and "Python" like "Python")
 * do not update the copyright year (see https://github.com/potentialventures/cocotb/issues/804)
+* For markup languages like ReST where single line breaks do not matter in rendered output, put in line breaks at least after every period so that later diffs are small. (https://rhodesmill.org/brandon/2012/one-sentence-per-line/)
 
 ## Open Points
 * How to document kwargs where some are consumed and some not
