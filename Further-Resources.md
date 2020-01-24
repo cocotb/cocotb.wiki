@@ -73,7 +73,7 @@ Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
 * JTAG Master - https://gitlab.com/Chips4Makers/c4m_jtag/tree/master/sim/cocotb
   * https://gitlab.com/Chips4Makers/Retro-uC/tree/master/sim/cocotb
 * Simple testbench for a RAM block - https://www.edaplayground.com/s/example/106
-* OpenCores jpegencode with Cocotb testbench - https://github.com/chiggs/oc_jpegencode
+* OpenCores jpegencode with Cocotb testbench - https://github.com/chiggs/oc_jpegencode, https://opencores-jpegencoder.readthedocs.io/en/latest/
 * Functional Coverage and Constrained Randomization Extensions - https://github.com/mciepluc/cocotb-coverage
   * APB/I2C Example using the Coverage Extension - https://github.com/mciepluc/apbi2c_cocotb_example
 * Wishbone Driver and Monitor - see https://github.com/potentialventures/cocotb/pull/439
