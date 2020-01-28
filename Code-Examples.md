@@ -80,3 +80,39 @@ For instance, at the end of a simulation.
 if coroutine:
     do_something()
 ```
+
+# Monitoring an asynchronous bus
+The BusMonitor class expects a clocked synchronous interface but sometimes you'll have simple asynchronous interfaces that you want to monitor.  In this case you can use the fact that you can specify a list of signals to a trigger to watch all the signals of a bus.
+
+For example, imagine a Bus defined with n signals, in this case I'll use 8 vectors:
+```
+class ControlBus(Bus):
+   '''Models a bunch of common signals.'''
+   _signals = ['ctrl0',
+               'ctrl1',
+               'ctrl2',
+               'ctrl3',
+               'ctrl4',
+               'ctrl5',
+               'ctrl6',
+               'ctrl7' ]
+   
+   def __init__(self,entity,name):
+      Bus.__init__(self,entity,name,self._signals)
+```
+
+then the monitor would look like:
+```
+class ControlMonitor(Monitor):
+
+   def __init__(self,name,bus,callback=None,event=None):
+      self.name = name
+      self.bus  = bus
+      Monitor.__init__(self,callback,event)
+
+   @cocotb.coroutine
+   def _monitor_recv(self):
+      while True:
+         trig = yield [ Edge(hdl) for name,hdl in self.bus._signals.items() ]
+         self.log.info("trigger was %s"%trig)
+```
