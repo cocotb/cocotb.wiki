@@ -6,7 +6,10 @@ This document is a work-in-progress documentation of our release process. (The g
    a. Use the Sphinx ``versionadded``/``versionchanged``/``deprecated`` directives in the documentation (https://www.sphinx-doc.org/en/2.0/usage/restructuredtext/directives.html?highlight=version#directive-versionadded)
 
    b. Optionally run ``make changes`` in ``documentation/`` to get a file ``build/changes/changes.html`` which has these directives extracted
-3. Tag release candidate release
-4. Test RC release (test plan TBD)
-5. Tag final release + update github releases page
-6. Announce on the mailing list
+
+3. Run ``towncrier`` (in the root directory) which pull the newsfragments into ``release_notes.rst``,
+delete the newsfragments, and create new commits.
+4. Tag release candidate release
+5. Test RC release (test plan TBD)
+6. Tag final release + update github releases page
+7. Announce on the mailing list
