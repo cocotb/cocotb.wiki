@@ -2,7 +2,8 @@
 * useful: https://sphinx-tutorial.readthedocs.io/cheatsheet/
 * document according to PEP-8, PEP-257
 * use American English 
-* use Google style (https://www.sphinx-doc.org/en/2.0/usage/extensions/napoleon.html#google-vs-numpy)
+* use "Google style" in docstrings (https://www.sphinx-doc.org/en/2.0/usage/extensions/napoleon.html#google-vs-numpy)
+* helpful https://devguide.python.org/documenting/#restructuredtext-primer
 * coroutines, being a decorated method, must get their signature documented in ReST
 * Gotcha: "The ``Returns`` section may span multiple lines and paragraphs. Following lines should be indented to match the first line." (i.e. not be indented relative to the line before)
 * Use ``.. versionadded:: 1.3`` for new features.
