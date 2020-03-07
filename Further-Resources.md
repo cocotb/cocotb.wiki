@@ -19,7 +19,7 @@ Ben Rosser (University of Pennsylvania) "Cocotb: a Python-based digital logic ve
 * [PDF](https://indico.cern.ch/event/776422/attachments/1769690/2874927/cocotb_talk.pdf)
 
 Luke Darnell (Broadcom) "Another Introduction to Cocotb" (ORConf 2018)
-* [Video](https://www.youtube.com/watch?v=T9NioUyaZNM)
+* [Video](https://www.youtube.com/watch?v=T9NioUyaZNM), [Slides and Code](https://github.com/lukedarnell/cocotb/tree/master/tests/test_cases/orconf2018)
 
 Marek Ciepłucha (TDK) "Cocotb as a comprehensive verification platform" (ORConf 2018)
 * [Video](https://www.youtube.com/watch?v=TDY1JqSyPos)
