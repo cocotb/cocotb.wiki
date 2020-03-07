@@ -1,4 +1,6 @@
 Note: this is reStructuredText, not Markdown like the rest of the wiki
+
+Idea in #1477: "several partitions according to the consumer/owner of the variable: GPI, Python/GPI interface, the regression manager, the scheduler, and the makefile-based test scripts, etc."
 ```
 GUI                       Set this to 1 to enable the GUI mode in the simulator
 SIM                       Selects which simulator Makefile to use
