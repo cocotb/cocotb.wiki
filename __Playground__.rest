@@ -1,3 +1,4 @@
+Note: this is reStructuredText, not Markdown like the rest of the wiki
 ```
 GUI                       Set this to 1 to enable the GUI mode in the simulator
 SIM                       Selects which simulator Makefile to use
