@@ -11,7 +11,7 @@ None of these seem to be documented?
 SINGLETON_HANDLES
 VERILATOR_SIM_DEBUG - TODO: should merge this and COCOTB_NVC_TRACE into a new COCOTB_SIM_DEBUG, issue is #669
 PYTHON_SO_LIB
-simulator sim defines
+simulator sim defines - here you mean things like ASIM_ARGS in the Aldec Makefile? (Colin)
 
 GPI
 ---
