@@ -1,12 +1,15 @@
 Note: this is reStructuredText, not Markdown like the rest of the wiki
 
 Idea in #1477: "several partitions according to the consumer/owner of the variable: GPI, Python/GPI interface, the regression manager, the scheduler, and the makefile-based test scripts, etc."
+
+I have marked things that I would mention in beginner tutorial with ``(__common__)`` - anything I missed or that's too much? (Colin)
+
 ```
 Build Defines
 -------------
 None of these seem to be documented?
 SINGLETON_HANDLES
-VERILATOR_SIM_DEBUG
+VERILATOR_SIM_DEBUG - TODO: should merge this and COCOTB_NVC_TRACE into a new COCOTB_SIM_DEBUG, issue is #669
 PYTHON_SO_LIB
 simulator sim defines
 
@@ -17,14 +20,14 @@ GPI_USERS (tba?)
 
 Cocotb
 ------
-TOPLEVEL                  Instance in the hierarchy to use as the DUT
+TOPLEVEL                  Instance in the hierarchy to use as the DUT (__common__)
 RANDOM_SEED               Random seed, to recreate a previous test stimulus
 COCOTB_ANSI_OUTPUT        Force cocotb to print or not print in color
 COCOTB_REDUCED_LOG_FMT    Display log lines shorter
 COCOTB_ATTACH             Pause time value in seconds before the simulator start
 COCOTB_ENABLE_PROFILING   Performance analysis of the Python portion of cocotb
 COCOTB_HOOKS              Comma-separated module list to be executed before test
-COCOTB_LOG_LEVEL          Default logging level (default INFO)
+COCOTB_LOG_LEVEL          Default logging level (default INFO) (__common__)
 COCOTB_RESOLVE_X          How to resolve X, Z, U, W on integer conversion
 MEMCHECK                  HTTP port to use for debugging Python memory usage
 COCOTB_ENTRY_POINT        (tba)
@@ -32,8 +35,8 @@ COCOTB_ENTRY_POINT        (tba)
 Regression Manager
 ------------------
 COCOTB_PDB_ON_EXCEPTION   Drop into the Python debugger (pdb) on exception
-MODULE                    Modules to search for test functions (comma-separated)
-TESTCASE                  Test function(s) to run (comma-separated list)
+MODULE                    Modules to search for test functions (comma-separated) (__common__)
+TESTCASE                  Test function(s) to run (comma-separated list) (__common__)
 COCOTB_RESULTS_FILE       File name for xUnit XML tests results
 COVERAGE                  Report Python coverage (also HDL for some simulators)
 
@@ -44,15 +47,15 @@ COCOTB_SCHEDULER_DEBUG    Enable additional output of coroutine scheduler
 Makefile-based Test Scripts
 ---------------------------
 
-GUI                       Set this to 1 to enable the GUI mode in the simulator
-SIM                       Selects which simulator Makefile to use
+GUI                       Set this to 1 to enable the GUI mode in the simulator (__common__)
+SIM                       Selects which simulator Makefile to use (__common__)
 WAVES                     Enable wave traces dump for Riviera-PRO and Questa
-VERILOG_SOURCES           A list of the Verilog source files to include
-VHDL_SOURCES              A list of the VHDL source files to include
+VERILOG_SOURCES           A list of the Verilog source files to include (__common__)
+VHDL_SOURCES              A list of the VHDL source files to include (__common__)
 VHDL_SOURCES_<lib>        VHDL source files to include in *lib* (GHDL only)
-COMPILE_ARGS              Arguments to pass to compile stage of simulation
-SIM_ARGS                  Arguments to pass to execution of compiled simulation
-EXTRA_ARGS                Arguments for compile and execute phases
+COMPILE_ARGS              Arguments to pass to compile stage of simulation (__common__)
+SIM_ARGS                  Arguments to pass to execution of compiled simulation (__common__)
+EXTRA_ARGS                Arguments for compile and execute phases (__common__)
 PLUSARGS                  Plusargs to pass to the simulator
 COCOTB_HDL_TIMEUNIT       Default time unit for simulation
 COCOTB_HDL_TIMEPRECISION  Default time precision for simulation
