@@ -4,6 +4,8 @@ Idea in #1477: "several partitions according to the consumer/owner of the variab
 
 I have marked things that I would mention in beginner tutorial with ``(__common__)`` - anything I missed or that's too much? (Colin)
 
+Looks good. I added RANDOM_SEED, I use it all the time for reiterating on a design once the testbench is in place, TDD basically. It does seem like a lot, but it's somewhat hard to make the tutorials small and easily-digestible because cocotb is *everything*. It might be a good idea to start with a template project, then have them modify it as the tutorial, so that each section can end with success (Kaleb)
+
 ```
 Build Defines
 -------------
@@ -21,7 +23,7 @@ GPI_USERS (tba?)
 Cocotb
 ------
 TOPLEVEL                  Instance in the hierarchy to use as the DUT (__common__)
-RANDOM_SEED               Random seed, to recreate a previous test stimulus
+RANDOM_SEED               Random seed, to recreate a previous test stimulus (__common__)
 COCOTB_ANSI_OUTPUT        Force cocotb to print or not print in color
 COCOTB_REDUCED_LOG_FMT    Display log lines shorter
 COCOTB_ATTACH             Pause time value in seconds before the simulator start
