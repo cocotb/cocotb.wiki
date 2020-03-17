@@ -6,12 +6,13 @@ I have marked things that I would mention in beginner tutorial with ``(__common_
 
 Looks good. I added RANDOM_SEED, I use it all the time for reiterating on a design once the testbench is in place, TDD basically. It does seem like a lot, but it's somewhat hard to make the tutorials small and easily-digestible because cocotb is *everything*. It might be a good idea to start with a template project, then have them modify it as the tutorial, so that each section can end with success (Kaleb)
 
+Removed variables that we want to deprecate. (Colin)
+
 ```
 Build Defines
 -------------
 None of these seem to be documented?
 SINGLETON_HANDLES
-VERILATOR_SIM_DEBUG - TODO: should merge this and COCOTB_NVC_TRACE into a new COCOTB_SIM_DEBUG, issue is #669
 PYTHON_SO_LIB
 simulator sim defines - here you mean things like ASIM_ARGS in the Aldec Makefile? (Colin)
 
@@ -63,7 +64,6 @@ COCOTB_HDL_TIMEUNIT       Default time unit for simulation
 COCOTB_HDL_TIMEPRECISION  Default time precision for simulation
 CUSTOM_COMPILE_DEPS       Add additional dependencies to the compilation target
 CUSTOM_SIM_DEPS           Add additional dependencies to the simulation target
-COCOTB_NVC_TRACE          Set this to 1 to enable display of VHPI traces for NVC
 SIM_BUILD                 Define a scratch directory for use by the simulator
 SCRIPT_FILE               Simulator script to run (for e.g. wave traces)
 ```
