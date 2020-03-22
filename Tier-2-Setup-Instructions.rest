@@ -6,6 +6,29 @@ cocotb has built-in support for many simulators and operating systems, some are 
 Additional development libraries are needed for building 32-bit Python on 64-bit
 systems.
 
+Conda based installation (all OS)
+---------------------------------
+
+Download and install miniconda from https://docs.conda.io/en/latest/miniconda.html
+
+On Linux based operating systems:
+
+.. code-block:: bash
+
+    $> conda create -n py3_32
+    $> conda activate py3_32
+    $> conda config --env --set subdir linux-32
+    $> conda install python=3 gxx_linux-32
+
+On Windows:
+
+.. code-block:: bash
+
+    $> conda create -n py3_32
+    $> conda activate py3_32
+    $> conda config --env --set subdir win-32
+    $> conda install -c msys2 python=3 m2-base m2-make m2w64-toolchain libpython
+
 Ubuntu based installation
 -------------------------
 
