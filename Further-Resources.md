@@ -1,5 +1,8 @@
 # Talks, Papers, Blogposts...
 
+Tomasz Hemeprek "Testing "the Python way" with cocotb and pytest" (WOSDV 2019)
+* [Slides](https://github.com/cocotb/cocotb/files/3908378/cocotb-test_WOSDV2019.pdf)
+
 Antmicro "Testing open source USB IP cores with Python and Cocotb" (2019-12)
 * https://antmicro.com/blog/2019/12/testing-usb-cores-with-python-and-cocotb/
 
