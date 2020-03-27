@@ -18,8 +18,7 @@ simulator sim defines - here you mean things like ASIM_ARGS in the Aldec Makefil
 
 GPI
 ---
-GPI_EXTRA (tba)
-GPI_USERS (tba?)
+GPI_EXTRA
 
 Cocotb
 ------
