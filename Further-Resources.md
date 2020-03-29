@@ -1,6 +1,6 @@
 # Talks, Papers, Blogposts...
 
-Tomasz Hemeprek "Testing 'the Python way' with cocotb and pytest" (WOSDV 2019)
+Tomasz Hemperek "Testing 'the Python way' with cocotb and pytest" (WOSDV 2019)
 * [Slides](https://github.com/cocotb/cocotb/files/3908378/cocotb-test_WOSDV2019.pdf)
 
 Antmicro "Testing open source USB IP cores with Python and Cocotb" (2019-12)
@@ -79,6 +79,8 @@ Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
 * OpenCores jpegencode with Cocotb testbench - https://github.com/chiggs/oc_jpegencode, https://opencores-jpegencoder.readthedocs.io/en/latest/
 * Functional Coverage and Constrained Randomization Extensions - https://github.com/mciepluc/cocotb-coverage
   * APB/I2C Example using the Coverage Extension - https://github.com/mciepluc/apbi2c_cocotb_example
+* Python package providing a library for Verification Stimulus and Coverage - https://github.com/fvutils/pyvsc
+  * http://bitsbytesgates.blogspot.com/2020/03/modeling-random-stimulus-and-functional.html
 * Wishbone Driver and Monitor - see https://github.com/potentialventures/cocotb/pull/439
 * Visual debugging in PyCharm - http://blog.patfarley.org/pages/cocotb-pycharm
 * nMigen-cocotb extension: https://github.com/andresdemski/nmigen-cocotb
