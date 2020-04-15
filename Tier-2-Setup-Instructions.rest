@@ -70,8 +70,50 @@ test.
     $> cd <cocotb_dir>
     $> ARCH=i686 make
 
+
+Windwows installation using MSYS2
+=================================
+
+Download and install MSYS2 from https://www.msys2.org. 
+
+Start mingw32/64.exe from MSYS2 installation directory.
+
+Update msys:
+
+.. code-block:: bash
+
+    $> pacman -Syu
+
+
+Installed needed packages:
+
+For 32-bit version:
+
+.. code-block:: bash
+
+    $> Pacman -S --needed make mingw-w64-i686-gcc mingw-w64-i686-python3-pip
+
+For 64-bit version:
+
+.. code-block:: bash
+
+    $> pacman -S --needed make mingw-w64-x86_64-gcc mingw-w64-x86_64-python3-pip
+
+Install stable cocotb version:
+
+.. code-block:: bash
+
+    $> pip3 install cocotb
+
+or development version:
+
+.. code-block:: bash
+
+    $> pip3 install https://github.com/cocotb/cocotb/archive/master.zip
+
+
 Cocotb at Aldec Riviera PRO 32 bit Windows 64 bit system
--------------------------
+---------------------------------------------------------
 
 To get the cocotb working with Riviera-PRO 32-bit you have to provide additional steps:
 
