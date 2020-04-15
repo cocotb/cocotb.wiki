@@ -71,45 +71,47 @@ test.
     $> ARCH=i686 make
 
 
-Windwows installation using MSYS2
-=================================
+Windows installation using MSYS2
+================================
 
-Download and install MSYS2 from https://www.msys2.org. 
+#. Download and install MSYS2 from https://www.msys2.org. 
 
-Start mingw32/64.exe from MSYS2 installation directory.
+#. Start mingw32/64.exe from MSYS2 installation directory.
 
-Update msys:
+#. Update msys:
 
-.. code-block:: bash
+   .. code-block:: bash
 
-    $> pacman -Syu
+       $> pacman -Syu
 
 
-Installed needed packages:
+#. Installed needed packages:
 
-For 32-bit version:
+   * For 32-bit version:
 
-.. code-block:: bash
+     .. code-block:: bash
 
-    $> Pacman -S --needed make mingw-w64-i686-gcc mingw-w64-i686-python3-pip
+         $> Pacman -S --needed make mingw-w64-i686-gcc mingw-w64-i686-python3-pip
 
-For 64-bit version:
+   * For 64-bit version:
 
-.. code-block:: bash
+     .. code-block:: bash
+  
+         $> pacman -S --needed make mingw-w64-x86_64-gcc mingw-w64-x86_64-python3-pip
 
-    $> pacman -S --needed make mingw-w64-x86_64-gcc mingw-w64-x86_64-python3-pip
+#. Install cocotb:
 
-Install stable cocotb version:
+   * stable version:
 
-.. code-block:: bash
+     .. code-block:: bash
 
-    $> pip3 install cocotb
+        $> pip3 install cocotb
 
-or development version:
+   * development version:
 
-.. code-block:: bash
-
-    $> pip3 install https://github.com/cocotb/cocotb/archive/master.zip
+     .. code-block:: bash
+ 
+        $> pip3 install https://github.com/cocotb/cocotb/archive/master.zip
 
 
 Cocotb at Aldec Riviera PRO 32 bit Windows 64 bit system
@@ -117,28 +119,28 @@ Cocotb at Aldec Riviera PRO 32 bit Windows 64 bit system
 
 To get the cocotb working with Riviera-PRO 32-bit you have to provide additional steps:
 
-1. Follow the official guide at http://cocotb.readthedocs.io/ 
+#. Follow the official guide at http://cocotb.readthedocs.io/ 
 
-2. Execute the endian_swapper example with additional ARCH switch:
+#. Execute the endian_swapper example with additional ARCH switch:
 
-.. code-block:: bash
+   .. code-block:: bash
 
- cd cocotb/examples/endian_swapper/tests
- make SIM=aldec ARCH=i686 TOP_LEVEL=VHDL GUI=1
+       cd cocotb/examples/endian_swapper/tests
+       make SIM=aldec ARCH=i686 TOP_LEVEL=VHDL GUI=1
 
-As a result libvhpi.dll is generated but Riviera-PRO simulation ends with warning:
-  PLI: Loading library 'libvhpi.dll'
-  PLI: Cannot load the "libvhpi.dll" library. The library does not exist or is corrupted.
-  PLI: The specified procedure could not be found.
-The libvhpi.dll exists so the problem is caused rather by some not linked procedures.
+   As a result libvhpi.dll is generated but Riviera-PRO simulation ends with warning:
+     PLI: Loading library 'libvhpi.dll'
+     PLI: Cannot load the "libvhpi.dll" library. The library does not exist or is corrupted.
+     PLI: The specified procedure could not be found.
+   The libvhpi.dll exists so the problem is caused rather by some not linked procedures.
 
-Workaround: 
+   Workaround: 
 
-3. Set the Riviera-PRO/bin paths as a first one at Windows System PATH environment variable.
+#. Set the Riviera-PRO/bin paths as a first one at Windows System PATH environment variable.
 
-4. Execute Riviera-PRO directly from Windows (without installed mingw/msys environment)
+#. Execute Riviera-PRO directly from Windows (without installed mingw/msys environment)
 
-5. Set the 'usr' and 'pyt' paths and then recompile all dll files using gcc from Riviera-PRO distribution. Just execute following script in Riviera-PRO console:
+#. Set the 'usr' and 'pyt' paths and then recompile all dll files using gcc from Riviera-PRO distribution. Just execute following script in Riviera-PRO console:
 
 .. code-block:: bash
 
