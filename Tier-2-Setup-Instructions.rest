@@ -34,41 +34,31 @@ Ubuntu based installation
 
 .. code-block:: bash
 
-    $> sudo apt-get install libx32gcc1 gcc-4.8-multilib lib32stdc++-4.8-dev
-
-Replace 4.8 with the version of GCC that was installed on the system in the step
-above. Unlike on RedHat where 32-bit Python can co-exist with native Python,
-Ubuntu requires the source to be downloaded and built.
+    $> sudo dpkg --add-architecture i386
+    $> sudo apt-get update
+    $> sudo apt-get install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev libncurses5-dev libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python-openssl git xz-utils wget curl llvm
+    $> sudo apt-get install -y make gcc-multilib g++-multilib libssl-dev:i386 zlib1g-dev:i386 libbz2-dev:i386 libreadline-dev:i386 libsqlite3-dev:i386 libncurses5-dev:i386 libncursesw5-dev:i386 libffi-dev:i386 liblzma-dev:i386 
+    $> curl https://pyenv.run | bash
+    $> # follow instructions
+    $> env PYTHON_CONFIGURE_OPTS="--enable-shared" CFLAGS="-m32" LDFLAGS="-m32" pyenv install 3.7.7
+    $> env pyenv global 3.7.7
+    $> python3 -V
 
 RedHat based installation
 -------------------------
 
 .. code-block:: bash
 
-    $> sudo yum install glibc.i686 glibc-devel.i386 libgcc.i686 libstdc++-devel.i686
-
-
-Specific releases can be downloaded from https://www.python.org/downloads/ .
-
-.. code-block:: bash
-
-    $> wget https://www.python.org/ftp/python/2.7.9/Python-2.7.9.tgz
-    $> tar xvf Python-2.7.9.tgz
-    $> cd Python-2.7.9
-    $> export PY32_DIR=/opt/pym32
-    $> ./configure CC="gcc -m32" LDFLAGS="-L/lib32 -L/usr/lib32 -Lpwd/lib32 -Wl,-rpath,/lib32 -Wl,-rpath,$PY32_DIR/lib" --prefix=$PY32_DIR --enable-shared
-    $> make
-    $> sudo make install
-
-Cocotb can now be built against 32-bit Python by setting the architecture and
-placing the 32-bit Python ahead of the native version in the path when running a
-test.
-
-.. code-block:: bash
-
-    $> export PATH=/opt/pym32/bin
-    $> cd <cocotb_dir>
-    $> ARCH=i686 make
+    $> yum update
+    $> yum groupinstall "Development Tools"
+    $> sudo yum install zlib-devel bzip2 bzip2-devel readline-devel sqlite sqlite-devel openssl-devel xz xz-devel libffi-devel findutils git
+    $> sudo yum install glibc.i686 glibc-devel.i386  libgcc.i686 libstdc++-devel.i686 ncurses-devel.i686 libstdc++-devel.i686 zlib-devel.i686 bzip2-devel.i686 readline-devel.i686 sqlite-devel.i686 openssl-devel.i686 xz-devel.i686 libffi-devel.i686
+    $> curl https://pyenv.run | bash
+    $> # follow instructions
+    $> env PYTHON_CONFIGURE_OPTS="--enable-shared" CFLAGS="-m32" LDFLAGS="-m32" pyenv install 3.7.7
+    $> env pyenv global 3.7.7
+    $> # install cocotb
+    $> CFLAGS="-I/usr/include/c++/4.8.5/i686-redhat-linux" pip3 install cocotb # you may need to adjust the path
 
 
 Windows installation using MSYS2
@@ -114,8 +104,8 @@ Windows installation using MSYS2
         $> pip3 install https://github.com/cocotb/cocotb/archive/master.zip
 
 
-Cocotb at Aldec Riviera PRO 32 bit Windows 64 bit system
----------------------------------------------------------
+Cocotb at Aldec Riviera PRO 32 bit Windows 64 bit system (OUTDATED)
+-------------------------------------------------------------------
 
 To get the cocotb working with Riviera-PRO 32-bit you have to provide additional steps:
 
