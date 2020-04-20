@@ -14,43 +14,27 @@ Smith, Andrew Michael; Mayo, Jackson; Armstrong, Robert C.; Schiek, Richard; Sho
 
 Ben Rosser (University of Pennsylvania) ["Cocotb: a Python-based digital logic verification framework"](https://indico.cern.ch/event/776422/attachments/1769690/2874927/cocotb_talk.pdf) (CERN 2018) (pdf)
 
-Luke Darnell (Broadcom) "Another Introduction to Cocotb" (ORConf 2018)
-* [Video](https://www.youtube.com/watch?v=T9NioUyaZNM), [Slides and Code](https://github.com/lukedarnell/cocotb/tree/master/tests/test_cases/orconf2018)
+Luke Darnell (Broadcom) "Another Introduction to Cocotb" (ORConf 2018) [Video](https://www.youtube.com/watch?v=T9NioUyaZNM), [Slides and Code](https://github.com/lukedarnell/cocotb/tree/master/tests/test_cases/orconf2018)
 
-Marek Ciepłucha (TDK) "Cocotb as a comprehensive verification platform" (ORConf 2018)
-* [Video](https://www.youtube.com/watch?v=TDY1JqSyPos)
+Marek Ciepłucha (TDK) "Cocotb as a comprehensive verification platform" (ORConf 2018) [Video](https://www.youtube.com/watch?v=TDY1JqSyPos)
 
-Torbjørn Viem Ness (NTNU) "Low Power Floating-Point Unit for RISC-V" (2018)
-* [PDF](https://brage.bibsys.no/xmlui/bitstream/handle/11250/2564801/19493_FULLTEXT.pdf?sequence=1&isAllowed=y)
+Torbjørn Viem Ness (NTNU) ["Low Power Floating-Point Unit for RISC-V"](https://brage.bibsys.no/xmlui/bitstream/handle/11250/2564801/19493_FULLTEXT.pdf?sequence=1&isAllowed=y) (2018) [PDF]
 
-Aldec Inc. "Writing a Python Testbench" (2017/2018)
-* [Video, 2018](https://www.youtube.com/watch?v=91lY--lQ0A4)
-* [Video, 2017](https://www.youtube.com/watch?v=DtzD2UM-Dzg)
+Aldec Inc. "Writing a Python Testbench" (2017/2018) [Video, 2018](https://www.youtube.com/watch?v=91lY--lQ0A4), [Video, 2017](https://www.youtube.com/watch?v=DtzD2UM-Dzg)
 
-Marek Ciepłucha, Witold Pleskacz "New Constrained Random and Metric-Driven Verification Methodology using Python" (DVCon 2017) 
-* [Paper](http://events.dvcon.org/2017/proceedings/papers/02_3.pdf), [Slides](http://events.dvcon.org/2017/proceedings/slides/02_3.pdf)
+Marek Ciepłucha, Witold Pleskacz "New Constrained Random and Metric-Driven Verification Methodology using Python" (DVCon 2017) [Paper](http://events.dvcon.org/2017/proceedings/papers/02_3.pdf), [Slides](http://events.dvcon.org/2017/proceedings/slides/02_3.pdf)
 
-Andrey Filippov (Elphel) "I will not have to learn SystemVerilog" (2016)
-* [Blog](https://www.elphel.com/blog/2016/07/i-will-not-have-to-learn-systemverilog/)
+Andrey Filippov (Elphel) ["I will not have to learn SystemVerilog"](https://www.elphel.com/blog/2016/07/i-will-not-have-to-learn-systemverilog/) (2016) [Blog]
 
-Chris Higgs (Potential Ventures) "Applying agile techniques to FPGA development"
-* [Video](https://www.youtube.com/watch?v=Wi_1bUgHl8s)
-* [Paper](http://www.testandverification.com/conferences/verification-futures/2015-europe/speaker-chris-higgs-potential-ventures/)
+Chris Higgs (Potential Ventures) "Applying agile techniques to FPGA development" [Video](https://www.youtube.com/watch?v=Wi_1bUgHl8s), [Paper](http://www.testandverification.com/conferences/verification-futures/2015-europe/speaker-chris-higgs-potential-ventures/)
 
-Chris Higgs (Potential Ventures) "Cocotb" (ORConf 2015)
-* [Video](https://youtu.be/CMhimp7SxrI)
-* [Slides](https://docs.google.com/presentation/d/13t7_3r2tidKQptPKM-9XvEn80m8Dru7V8HO-9OxlNBc/edit)
+Chris Higgs (Potential Ventures) "Cocotb" (ORConf 2015) [Video](https://youtu.be/CMhimp7SxrI), [Slides](https://docs.google.com/presentation/d/13t7_3r2tidKQptPKM-9XvEn80m8Dru7V8HO-9OxlNBc/edit)
 
-Chris Higgs (Potential Ventures) "Exploitation for Fun and Profit" (Verification Futures 2016)
-* [Video](https://www.youtube.com/watch?v=CgrM1IQm9IM)
-* [Paper](http://www.testandverification.com/conferences/verification-futures/vf2016/exploitation-for-fun-and-profit/)
+Chris Higgs (Potential Ventures) "Exploitation for Fun and Profit" (Verification Futures 2016) [Video](https://www.youtube.com/watch?v=CgrM1IQm9IM), [Paper](http://www.testandverification.com/conferences/verification-futures/vf2016/exploitation-for-fun-and-profit/)
 
-Chris Higgs (Potential Ventures) "Management sans frontiers: Removing the roadblocks in FPGA projects" (NMI 2015)
-* [Slides](https://docs.google.com/presentation/d/1FzvRn60szMABrbBY7LpQJKeWvdXqlaFxukzbrKync04/edit#slide=id.gd985d8d31_0_148)
-* [PDF](https://nmi.org.uk/wp-content/uploads/2015/12/Management-Sans-Frontiers-NMI-25th-Nov-2015.pdf)
+Chris Higgs (Potential Ventures) "Management sans frontiers: Removing the roadblocks in FPGA projects" (NMI 2015) [Slides](https://docs.google.com/presentation/d/1FzvRn60szMABrbBY7LpQJKeWvdXqlaFxukzbrKync04/edit#slide=id.gd985d8d31_0_148), [PDF](https://nmi.org.uk/wp-content/uploads/2015/12/Management-Sans-Frontiers-NMI-25th-Nov-2015.pdf)
 
-Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
-* [Slides](https://docs.google.com/presentation/d/1U22Y_yyQRAecXXvOKFbHU8p_pGsB-u7iaK57Tw92U_A/embed?start=false&loop=false&delayms=3000)
+Chris Higgs (Potential Ventures) ["Rapid FPGA Verification"](https://docs.google.com/presentation/d/1U22Y_yyQRAecXXvOKFbHU8p_pGsB-u7iaK57Tw92U_A/embed?start=false&loop=false&delayms=3000) (NMI, February 2014) [Slides]
 
 # Extension modules (cocotbext)
 
