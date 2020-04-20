@@ -52,6 +52,15 @@ Chris Higgs (Potential Ventures) "Management sans frontiers: Removing the roadbl
 Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
 * [Slides](https://docs.google.com/presentation/d/1U22Y_yyQRAecXXvOKFbHU8p_pGsB-u7iaK57Tw92U_A/embed?start=false&loop=false&delayms=3000)
 
+# Extension modules (cocotbext)
+
+A list of cocotb extensions module packaged as described in [documentation](https://github.com/cocotb/cocotb/blob/master/documentation/source/extensions.rst).
+
+* [cocotbext-wishbone](https://github.com/wallento/cocotbext-wishbone): Drive and monitor Wishbone bus.
+* [cocotbext-uart](https://github.com/wallento/cocotbext-uart): For testing UART
+* [cocotbext-spi](https://github.com/Martoni/cocotbext-spi): Drive SPI bus
+* [cocomod-fifointerface](https://github.com/wallento/cocomod-fifointerface): fifo testing
+
 # Libraries and Examples
 * Port of UVM 1.2 to Python and cocotb - https://github.com/tpoikela/uvm-python
 * https://github.com/VLSI-EDA/PoC
@@ -74,7 +83,6 @@ Chris Higgs (Potential Ventures) "Rapid FPGA Verification" (NMI, February 2014)
   * APB/I2C Example using the Coverage Extension - https://github.com/mciepluc/apbi2c_cocotb_example
 * Python package providing a library for Verification Stimulus and Coverage - https://github.com/fvutils/pyvsc
   * http://bitsbytesgates.blogspot.com/2020/03/modeling-random-stimulus-and-functional.html
-* Wishbone Driver and Monitor - see https://github.com/potentialventures/cocotb/pull/439
 * Visual debugging in PyCharm - http://blog.patfarley.org/pages/cocotb-pycharm
 * nMigen-cocotb extension: https://github.com/andresdemski/nmigen-cocotb
 * cocotb benchmark tool: https://github.com/andresdemski/cocotb-performance
