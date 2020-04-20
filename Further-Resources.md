@@ -1,25 +1,18 @@
 # Talks, Papers, Blogposts...
 
-Tomasz Hemperek "Testing 'the Python way' with cocotb and pytest" (WOSDV 2019)
-* [Slides](https://github.com/cocotb/cocotb/files/3908378/cocotb-test_WOSDV2019.pdf)
+Tomasz Hemperek ["Testing 'the Python way' with cocotb and pytest"](https://github.com/cocotb/cocotb/files/3908378/cocotb-test_WOSDV2019.pdf) (WOSDV 2019) (slides)
 
-Antmicro "Testing open source USB IP cores with Python and Cocotb" (2019-12)
-* https://antmicro.com/blog/2019/12/testing-usb-cores-with-python-and-cocotb/
+Antmicro ["Testing open source USB IP cores with Python and Cocotb"](https://antmicro.com/blog/2019/12/testing-usb-cores-with-python-and-cocotb/) (2019-12) (blog)
 
-Philipp Wagner (FOSSi Foundation, lowRISC) "News from cocotb land" (ORConf 2019)
-* [Video](https://youtu.be/9kZrlsv0fF4) 
+Philipp Wagner (FOSSi Foundation, lowRISC) ["News from cocotb land"](https://youtu.be/9kZrlsv0fF4) (ORConf 2019) (video)
 
-Philipp Wagner (FOSSi Foundation, lowRISC) "Cocotb: Python-powered hardware verification" (WOSH 2019)
-* [Video](https://www.youtube.com/watch?v=GUcKJ5zXgPA)
+Philipp Wagner (FOSSi Foundation, lowRISC) ["Cocotb: Python-powered hardware verification"](https://www.youtube.com/watch?v=GUcKJ5zXgPA) (WOSH 2019) (video)
 
-Andres Demski (Satellogic) "COCOTB: Testbenchs in Python" (spanish) (SPL 2019)
-* [Slides](https://andresdemski.github.io/spl2019_cocotb/)
+Andres Demski (Satellogic) ["COCOTB: Testbenchs in Python"](https://andresdemski.github.io/spl2019_cocotb/) (spanish) (SPL 2019) (slides)
 
-Smith, Andrew Michael; Mayo, Jackson; Armstrong, Robert C.; Schiek, Richard; Sholander, Peter E.; Mei, Ting (Sandia National Lab): "Digital/Analog Cosimulation using CocoTB and Xyce"
-* https://www.osti.gov/biblio/1488489
+Smith, Andrew Michael; Mayo, Jackson; Armstrong, Robert C.; Schiek, Richard; Sholander, Peter E.; Mei, Ting (Sandia National Lab): ["Digital/Analog Cosimulation using CocoTB and Xyce"](https://www.osti.gov/biblio/1488489) (paper)
 
-Ben Rosser (University of Pennsylvania) "Cocotb: a Python-based digital logic verification framework" (CERN 2018)
-* [PDF](https://indico.cern.ch/event/776422/attachments/1769690/2874927/cocotb_talk.pdf)
+Ben Rosser (University of Pennsylvania) ["Cocotb: a Python-based digital logic verification framework"](https://indico.cern.ch/event/776422/attachments/1769690/2874927/cocotb_talk.pdf) (CERN 2018) (pdf)
 
 Luke Darnell (Broadcom) "Another Introduction to Cocotb" (ORConf 2018)
 * [Video](https://www.youtube.com/watch?v=T9NioUyaZNM), [Slides and Code](https://github.com/lukedarnell/cocotb/tree/master/tests/test_cases/orconf2018)
