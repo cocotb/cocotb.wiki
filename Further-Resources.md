@@ -102,7 +102,7 @@ A list of cocotb extensions module packaged as described in [documentation](http
 * http://www.amiq.com/consulting/2015/12/09/c-register-modeling-framework/
   * https://github.com/amiq-consulting/amiq_rm
 
-## Miscellaneous
+## Other useful python libraries
 
-* fixed-point, arbitrary-precision arithmetic: https://github.com/rwpenney/spfpm
-* working with physical quantities: https://pint.readthedocs.io
+* [`spfpm`](https://github.com/rwpenney/spfpm): fixed-point, arbitrary-precision arithmetic
+* [`pint`](https://pint.readthedocs.io): working with physical quantities
