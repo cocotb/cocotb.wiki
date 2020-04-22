@@ -49,6 +49,7 @@ Please add yours here! If you publish to PyPI, consider replying to https://gith
 
 # Libraries and Examples
 * Port of UVM 1.2 to Python and cocotb - https://github.com/tpoikela/uvm-python
+* https://gitlab.cern.ch/tmrg/cocotb_fault_injection
 * https://github.com/VLSI-EDA/PoC
 * https://github.com/SiLab-Bonn/basil ([Paper](https://pos.sissa.it/313/084))
 * https://git.elphel.com/Elphel/x393/blob/master/py393/x393_mem.py
@@ -93,6 +94,7 @@ Please add yours here! If you publish to PyPI, consider replying to https://gith
   * https://bitbucket.org/GordonMcGregor/pluvm/src/default/
 * http://pyhvl.sourceforge.net/
 * https://community.cadence.com/cadence_blogs_8/b/fv/posts/specman-python
+* https://github.com/Kuree/kratos
 
 ## Register Models
 
