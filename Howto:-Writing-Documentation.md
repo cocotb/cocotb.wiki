@@ -1,7 +1,7 @@
 * we mostly use http://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html
 * useful: https://sphinx-tutorial.readthedocs.io/cheatsheet/
 * document according to PEP-8, PEP-257
-* use American English 
+* use American English (see "spelling" below)
 * use "Google style" in docstrings (https://www.sphinx-doc.org/en/2.0/usage/extensions/napoleon.html#google-vs-numpy)
 * helpful https://devguide.python.org/documenting/#restructuredtext-primer
 * coroutines, being a decorated method, must get their signature documented in ReST
@@ -19,13 +19,22 @@
 * older versions of Sphinx may not render more complex markup correctly, e.g. https://github.com/sphinx-doc/sphinx/issues/2688
 * https://www.sphinx-doc.org/en/master/usage/restructuredtext/domains.html#python-roles, https://www.sphinx-doc.org/en/master/usage/restructuredtext/roles.html#xref-syntax
     * do leave out the ``:py:``, the Python domain is the default
-* use ``make linkcheck`` from time to time
 * write "cocotb" lowercase (except as the first word in a sentence), but "DUT", "HDL", "RTL" etc. uppercase (and "Python" like "Python")
 * do not update the copyright year (see https://github.com/potentialventures/cocotb/issues/804)
 * For markup languages like ReST where single line breaks do not matter in rendered output, put in line breaks at least after every period so that later diffs are small. (https://rhodesmill.org/brandon/2012/one-sentence-per-line/)
 
-## Open Points
-* How to document kwargs where some are consumed and some not
+## Checkers
+* In order to find undocumented Python objects, run ``make clean html -b coverage``.
+  The result will be in ``build/coverage/python.txt``.
+  See also https://www.sphinx-doc.org/en/master/usage/extensions/coverage.html
+* In order to find spelling mistakes, run ``make clean spelling``.
+  The result will be in ``build/spelling/output.txt``.
+  Add correct words that are not recognized to ``source/spelling_wordlist.txt``.
+* ``make linkcheck``
+* ``make doctest``
+
+
+# Restructuring, early 2020
 
 ## Daniele Procida (Divio) about Documentation
 * https://www.divio.com/blog/documentation/
