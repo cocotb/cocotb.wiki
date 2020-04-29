@@ -16,7 +16,7 @@
 * Library Reference - is a bit "didactic", so not merely a list  of automodules
 * describe ``__init__`` in docstring of its class
 * use ``:synopsis:`` for descriptions (only shows up in the Module Index)
-* older versions of Sphinx may not render more complex markup correctly, e.g. https://github.com/sphinx-doc/sphinx/issues/2688
+* use explicitly anchored references (``.. _rotating-logger:``/``:ref:`rotating-logger` ``) instead of ``:doc:`...` `` references to be robust against documentation restructuring
 * https://www.sphinx-doc.org/en/master/usage/restructuredtext/domains.html#python-roles, https://www.sphinx-doc.org/en/master/usage/restructuredtext/roles.html#xref-syntax
     * do leave out the ``:py:``, the Python domain is the default
 * write "cocotb" lowercase (except as the first word in a sentence), but "DUT", "HDL", "RTL" etc. uppercase (and "Python" like "Python")
