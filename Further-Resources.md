@@ -110,3 +110,4 @@ Please add yours here! If you publish to PyPI, consider replying to https://gith
 
 * [`spfpm`](https://github.com/rwpenney/spfpm): fixed-point, arbitrary-precision arithmetic
 * [`pint`](https://pint.readthedocs.io): working with physical quantities
+* [`fixedpoint`](https://fixedpoint.readthedocs.io): fixed-point arithmetic 
