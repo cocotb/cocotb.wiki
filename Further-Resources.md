@@ -46,6 +46,7 @@ Please add yours here! If you publish to PyPI, consider replying to https://gith
 * [cocotbext-uart](https://github.com/wallento/cocotbext-uart): For testing UART
 * [cocotbext-spi](https://github.com/Martoni/cocotbext-spi): Drive SPI bus
 * [cocomod-fifointerface](https://github.com/wallento/cocomod-fifointerface): fifo testing
+* [cocotbext-interfaces](https://github.com/nredd/cocotbext-interfaces): "generalization of digital interfaces and their associated behavioral models"; Avalon ST
 
 # Libraries and Examples
 * Port of UVM 1.2 to Python and cocotb - https://github.com/tpoikela/uvm-python
