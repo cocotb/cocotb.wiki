@@ -22,6 +22,7 @@
 * write "cocotb" lowercase (except as the first word in a sentence), but "DUT", "HDL", "RTL" etc. uppercase (and "Python" like "Python")
 * do not update the copyright year (see https://github.com/potentialventures/cocotb/issues/804)
 * For markup languages like ReST where single line breaks do not matter in rendered output, put in line breaks at least after every period so that later diffs are small. (https://rhodesmill.org/brandon/2012/one-sentence-per-line/)
+* the sources for the diagrams are in https://github.com/cocotb/cocotb/tree/master/documentation/source/diagrams/xml (the SVG files in svg/ are exported) and can be edited with https://app.diagrams.net/
 
 ## Checkers
 * In order to find undocumented Python objects, run ``make clean html -b coverage``.
