@@ -1,24 +1,22 @@
-Cocotb's documentation system is Sphinx, http://www.sphinx-doc.org/, and thus the documentation format is restructuredText. See https://devguide.python.org/documenting/#restructuredtext-primer and https://sphinx-tutorial.readthedocs.io/cheatsheet/ for details. 
+Cocotb's documentation system is Sphinx, http://www.sphinx-doc.org/, and thus the documentation format is restructuredText (ReST). See https://devguide.python.org/documenting/#restructuredtext-primer and https://sphinx-tutorial.readthedocs.io/cheatsheet/ for details. 
 
 Please document according to PEP-8 and PEP-257, and use "Google style" in docstrings (see https://www.sphinx-doc.org/en/master/usage/extensions/napoleon.html#google-vs-numpy). (A gotcha: "The ``Returns`` section may span multiple lines and paragraphs. Following lines should be indented to match the first line.", i.e. not be indented relative to the line before.) 
 
 * use American English (see "spelling" below). 
 * we mostly use http://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html
 
-
 * Use ``.. versionadded:: 1.3`` for new features, ``.. versionchanged:: 1.3`` for changed features, ``.. deprecated:: 1.3`` for deprecated features.
 * "Release Notes" are handled by newsfragments in the directory of the same name (see the README there). 
 * when you are not successful producing a hyperlinked reference for ``Foo``, try`` :any:`.Foo` ``
 * to give something an alternative name, use ``:any:`Alt Name <.cocotb.OriginalName>` ``
 * End each sentence with a period.
-* Library Reference - is a bit "didactic", so not merely a list  of automodules
-* describe ``__init__`` in docstring of its class
+* describe ``__init__`` in the docstring of its class
 * use ``:synopsis:`` for descriptions (only shows up in the Module Index)
 * use explicitly anchored references (``.. _rotating-logger:``/``:ref:`rotating-logger` ``) instead of ``:doc:`...` `` references to be robust against documentation restructuring
 * https://www.sphinx-doc.org/en/master/usage/restructuredtext/domains.html#python-roles, https://www.sphinx-doc.org/en/master/usage/restructuredtext/roles.html#xref-syntax
     * do leave out the ``:py:``, the Python domain is the default
 * write "cocotb" lowercase (except as the first word in a sentence), but "DUT", "HDL", "RTL" etc. uppercase (and "Python" like "Python")
-* For markup languages like ReST where single line breaks do not matter in rendered output, put in line breaks at least after every period so that later diffs are small. (https://rhodesmill.org/brandon/2012/one-sentence-per-line/)
+* put in line breaks at least after every period so that later diffs are small (https://rhodesmill.org/brandon/2012/one-sentence-per-line/)
 * the sources for the diagrams are in https://github.com/cocotb/cocotb/tree/master/documentation/source/diagrams/xml (the SVG files in svg/ are exported) and can be edited with https://app.diagrams.net/
 
 ## Checkers
