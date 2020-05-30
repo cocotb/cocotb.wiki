@@ -1,6 +1,6 @@
 Cocotb's documentation system is Sphinx, http://www.sphinx-doc.org/, and thus the documentation format is restructuredText (ReST). See https://devguide.python.org/documenting/#restructuredtext-primer and https://sphinx-tutorial.readthedocs.io/cheatsheet/ for details. 
 
-Please document according to PEP-8 and PEP-257, and use "Google style" in docstrings (see https://www.sphinx-doc.org/en/master/usage/extensions/napoleon.html#google-vs-numpy). (A gotcha: "The ``Returns`` section may span multiple lines and paragraphs. Following lines should be indented to match the first line.", i.e. not be indented relative to the line before.) 
+Please document according to PEP-8 and PEP-257, and use "Google style" in docstrings (see https://www.sphinx-doc.org/en/master/usage/extensions/napoleon.html#google-vs-numpy).
 
 * use American English (see "spelling" below). 
 * we mostly use http://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html
