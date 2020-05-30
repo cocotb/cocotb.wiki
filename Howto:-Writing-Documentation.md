@@ -18,7 +18,6 @@ The docstrings will be referenced from the Python Library Reference section wher
 
 * Use ``.. versionadded:: 1.3`` for new features, ``.. versionchanged:: 1.3`` for changed features, ``.. deprecated:: 1.3`` for deprecated features.
 * describe ``__init__`` in the docstring of its class
-* use ``:synopsis:`` for descriptions (only shows up in the Module Index)
 * https://www.sphinx-doc.org/en/master/usage/restructuredtext/domains.html#python-roles, https://www.sphinx-doc.org/en/master/usage/restructuredtext/roles.html#xref-syntax
     * do leave out the ``:py:``, the Python domain is the default
 
