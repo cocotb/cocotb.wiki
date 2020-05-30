@@ -26,6 +26,7 @@ The docstrings will be referenced from the Python Library Reference section wher
 This will show up in the C/C++ Library Reference section. 
 
 # Sphinx Checkers
+Sphinx provides checkers that can be run from the ``documentation/`` directory:
 * In order to find undocumented Python objects, run ``make clean html -b coverage``.
   The result will be in ``build/coverage/python.txt``.
   See also https://www.sphinx-doc.org/en/master/usage/extensions/coverage.html
