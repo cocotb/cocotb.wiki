@@ -4,14 +4,23 @@ Primarily, this document should provide details of what/how, and discussions of 
 
 Note: Because this is at the moment an informal document, this data should not be considered complete or necessarily completely up-to-date.
 
-# GPI
-## Pseudo-regions
-### Overview
+***
+GPI
+***
+
+Pseudo-regions
+==============
+
+Overview
+--------
+
 cocotb provides a hierarchy abstraction for **VHDL** `for ... generate` and **Verilog** `generate` blocks.
 When compiled, these constructs unroll the loop and generate several distinct instances of the components defined inside the loop.
 These instances replace the loop inside the parent module, and each instance has a language-specific suffix added based on the loop variable.
 
-### HDL
+HDL
+---
+
 In **VHDL**:
 ```vhdl
 gen_input_assignment: for i in 3 downto 0 generate
@@ -45,7 +54,10 @@ genblk1[1]
 genblk1[2]
 genblk1[3]
 ```
-### Python Handles
+
+Python Handles
+--------------
+
 For convenience, cocotb provides a fictional intermediate level of hierarchy encapsulating the generated instances. So:
 ```python3
 dut.gen_input_assignment #<class 'cocotb.handle.HierarchyArrayObject'>
@@ -62,7 +74,9 @@ dut.genblk1[3] #<class 'cocotb.handle.HierarchyObject'>
 ```
 These `HierarchyArrayObject` objects don't exist in the actual simulator hierarchy model. Instead they are inventions of the GPI code referred to as *pseudo-regions*.
 
-### GPI Handles
+GPI Handles
+-----------
+
 The GPI code uses the type `GPI_GENARRAY` (Generate Array) to represent pseudo-regions.
 
 Because there is no actual object to represent this intermediate hierarchy level, the `GpiObjHdl` for *pseudo-regions* **re-uses the simulator handle for the parent hierarchy object** containing the `generate` statement. This has implications for how simulator handles are used and freed/released.
