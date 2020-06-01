@@ -10,6 +10,8 @@ Table of Contents
 
 - `GPI`_
 
+  - `Pseudo-regions`_
+
 ***
 GPI
 ***
