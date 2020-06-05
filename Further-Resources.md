@@ -80,6 +80,7 @@ Please add yours here! If you publish to PyPI, consider replying to https://gith
   * https://github.com/opensocdebug/osd-hw/blob/master/blocks/regaccess/test/test_regaccess.py
   * ...etc.
 * USB: https://github.com/xobs/valentyusb/tree/tri-fifo/sim
+* A simple example for cocotb+GnuRadio (see gr_test), a combination which may be helpful for DSP applications: https://github.com/zinka/DSP-BB/blob/master/test/cocotb/signed_adder_tb.py
 
 # Non-cocotb but Related
 ## Python and Other HDL/HVL Languages
