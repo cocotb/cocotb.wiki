@@ -1,5 +1,7 @@
 # Talks, Papers, Blogposts...
 
+Symbiotic EDA ["Useful tools: pyfda and cocotb"](https://www.youtube.com/watch?v=dtK-4JZ4Cwc) (September 2020) (video)
+
 Tomasz Hemperek ["Testing 'the Python way' with cocotb and pytest"](https://github.com/cocotb/cocotb/files/3908378/cocotb-test_WOSDV2019.pdf) (WOSDV 2019) (slides)
 
 Antmicro ["Testing open source USB IP cores with Python and Cocotb"](https://antmicro.com/blog/2019/12/testing-usb-cores-with-python-and-cocotb/) (2019-12) (blog)
