@@ -1,0 +1,4 @@
+Debugging Cocotb
+================
+
+Included below are several how-to guides on how to debug several common issues in cocotb for users, and also how to debug certain codebases for developement and curious users.
