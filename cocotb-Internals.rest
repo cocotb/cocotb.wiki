@@ -96,13 +96,13 @@ dut.genblk1[1] #<class 'cocotb.handle.HierarchyObject'>
 dut.genblk1[2] #<class 'cocotb.handle.HierarchyObject'>
 dut.genblk1[3] #<class 'cocotb.handle.HierarchyObject'>
 ```
-These ``HierarchyArrayObject`` objects don't exist in the actual simulator hierarchy model. Instead they are inventions of the GPI code referred to as *pseudo-regions*.
+In **VHDL**, these ``HierarchyArrayObject`` objects don't exist in the actual simulator hierarchy model. Instead they are inventions of the GPI code referred to as *pseudo-regions*. In **Verilog** pseudo-regions correspond to a **gen scope array** (``vpiGenScopeArray``) object, but due to inconsistent tool support for iteration, cocotb provides a *pseudo-region* object.
 
 GPI Handles
 -----------
 
 The GPI code uses the type ``GPI_GENARRAY`` (Generate Array) to represent pseudo-regions.
 
-Because there is no actual object to represent this intermediate hierarchy level, the ``GpiObjHdl`` for *pseudo-regions* **re-uses the simulator handle for the parent hierarchy object** containing the ``generate`` statement. This has implications for how simulator handles are used and freed/released.
+The ``GpiObjHdl`` for *pseudo-regions* **re-uses the simulator handle for the parent hierarchy object** containing the ``generate`` statement. This has implications for how simulator handles are used and freed/released.
 
 The GPI code has special-case handling for *pseudo-regions* to map the cocotb hierarchy to the actual simulator hierarchy.
