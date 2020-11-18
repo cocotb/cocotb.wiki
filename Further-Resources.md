@@ -44,6 +44,9 @@ A list of cocotb extensions module packaged as described in [documentation](http
 
 Please add yours here! If you publish to PyPI, consider replying to https://github.com/pypa/trove-classifiers/pull/24 to get a `Framework :: cocotb` classifier approved.
 
+* [cocotbext-eth](https://github.com/alexforencich/cocotbext-eth): Ethernet
+* [cocotbext-pcie](https://github.com/alexforencich/cocotbext-pcie): PCIe
+* [cocotbext-axi](https://github.com/alexforencich/cocotbext-axi): AXI, AXI lite, and AXI stream
 * [cocotbext-wishbone](https://github.com/wallento/cocotbext-wishbone): Drive and monitor Wishbone bus.
 * [cocotbext-uart](https://github.com/wallento/cocotbext-uart): For testing UART
 * [cocotbext-spi](https://github.com/Martoni/cocotbext-spi): Drive SPI bus
