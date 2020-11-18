@@ -71,6 +71,7 @@ Please add yours here! If you publish to PyPI, consider replying to https://gith
 * OpenCores jpegencode with Cocotb testbench - https://github.com/chiggs/oc_jpegencode, https://opencores-jpegencoder.readthedocs.io/en/latest/
 * Functional Coverage and Constrained Randomization Extensions - https://github.com/mciepluc/cocotb-coverage
   * APB/I2C Example using the Coverage Extension - https://github.com/mciepluc/apbi2c_cocotb_example
+  * Coverage Visualisation: https://github.com/JoseIuri/cocoTBCoverageView
 * Python package providing a library for Verification Stimulus and Coverage - https://github.com/fvutils/pyvsc
   * http://bitsbytesgates.blogspot.com/2020/03/modeling-random-stimulus-and-functional.html
 * Visual debugging in PyCharm - http://blog.patfarley.org/pages/cocotb-pycharm
