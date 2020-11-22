@@ -1,5 +1,8 @@
 Welcome to the cocotb wiki!
 
-* [Further Resources](https://github.com/potentialventures/cocotb/wiki/Further-Resources)
-* [Tier-2 Setup Instructions](https://github.com/potentialventures/cocotb/wiki/Tier-2-Setup-Instructions)
-* [Release Process](https://github.com/potentialventures/cocotb/wiki/Release-Process)
+* [Tier-2 Setup Instructions](https://github.com/cocotb/cocotb/wiki/Tier-2-Setup-Instructions)
+* [Internal Documentation](https://github.com/cocotb/cocotb/wiki/cocotb-Internals)
+* [Debugging Guides](https://github.com/cocotb/cocotb/wiki/Debugging-HOW-TOs)
+* [Documentation Guides](https://github.com/cocotb/cocotb/wiki/Howto:-Writing-Documentation)
+* [Further Resources](https://github.com/cocotb/cocotb/wiki/Further-Resources)
+* [Release Process](https://github.com/cocotb/cocotb/wiki/Release-Process)
