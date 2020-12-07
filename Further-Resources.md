@@ -48,9 +48,9 @@ Please add yours here! If you publish to PyPI, consider replying to https://gith
 * [cocotbext-pcie](https://github.com/alexforencich/cocotbext-pcie): PCI Express (PCIe), and hard IP core models for UltraScale and UltraScale+
 * [cocotbext-axi](https://github.com/alexforencich/cocotbext-axi): AXI, AXI lite, and AXI stream
 * [cocotbext-wishbone](https://github.com/wallento/cocotbext-wishbone): Drive and monitor Wishbone bus.
-* [cocotbext-uart](https://github.com/wallento/cocotbext-uart): For testing UART
+* [cocotbext-uart](https://github.com/wallento/cocotbext-uart): UART testing
 * [cocotbext-spi](https://github.com/Martoni/cocotbext-spi): Drive SPI bus
-* [cocomod-fifointerface](https://github.com/wallento/cocomod-fifointerface): fifo testing
+* [cocomod-fifointerface](https://github.com/wallento/cocomod-fifointerface): FIFO testing
 * [cocotbext-interfaces](https://github.com/nredd/cocotbext-interfaces): "generalization of digital interfaces and their associated behavioral models"; Avalon ST
 
 # Libraries and Examples
