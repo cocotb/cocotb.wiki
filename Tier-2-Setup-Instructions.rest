@@ -173,7 +173,7 @@ Installation on Restricted Systems
 
 If you find yourself wanting to use cocotb on a computer that does not have unrestricted access to the internet, for instance you are behind a corporate firewall or working on a closed network, you can still install cocotb with a few additional steps.
 
-You have the same set of pre-requisites laid out for your OS as described in the installation section of the documentation (*LINK*). Work with your IT department to get the prerequisites installed on your system.
+You have the same set of pre-requisites laid out for your OS as described in the installation section of the documentation (https://docs.cocotb.org/en/stable/install.html#installation-of-prerequisites). Work with your IT department to get the prerequisites installed on your system.
 
 The easiest way to install cocotb at this point is using a snapshot (or the full history via a clone) of the repo. There is one hitch:
 
