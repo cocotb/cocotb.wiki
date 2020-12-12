@@ -8,7 +8,7 @@ This document is a work-in-progress documentation of our release process. (The g
    b. Optionally run ``make changes`` in ``documentation/`` to get a file ``build/changes/changes.html`` which has these directives extracted
 
 3. Run ``towncrier`` (in the root directory) which pull the newsfragments into ``release_notes.rst``,
-delete the newsfragments, and create new commits.
+delete the newsfragments themselves, and create new commits.
 4. Tag release candidate release
 5. Test RC release (test plan TBD)
 6. Tag final release + update github releases page
