@@ -1,4 +1,4 @@
-This document is intended to provide details and notes on the internals of cocotb. The goal is to provide context, explanation, and analysis of how cocotb works, with a view towards informing developers of cocotb.
+This document is intended to provide details and notes on the internals of cocotb. The aim is to provide context, explanation, and analysis of how cocotb works, with a view towards informing developers of cocotb.
 
 Primarily, this document should provide details of what/how, and discussions of proposed changes/improvements should take place in issues or other wiki documents.
 
