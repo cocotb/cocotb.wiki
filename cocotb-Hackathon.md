@@ -6,4 +6,4 @@ Hackathon will take place online using a platform like Zoom/Webex (better sugges
 Agenda:
  - Realase 1.6
  - Future of cocotb 
- - Resolves Issues and PR (**please propose topics bello**w)
+ - Resolves Issues and PR (**please propose topics bellow**)
