@@ -66,7 +66,7 @@ Windows installation using MSYS2
 
 #. Download and install MSYS2 from https://www.msys2.org. 
 
-#. Start mingw32/64.exe from MSYS2 installation directory.
+#. Start **mingw32/64.exe** from MSYS2 installation directory.
 
 #. Update msys:
 
