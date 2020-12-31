@@ -1,5 +1,7 @@
 # Talks, Papers, Blogposts...
 
+Alex Forencich ["FPGA Dev Live Stream: Working with cocotb"](https://www.youtube.com/watch?v=3vYi3EMo0TI) (December 2020) (video)
+
 Symbiotic EDA ["Useful tools: pyfda and cocotb"](https://www.youtube.com/watch?v=dtK-4JZ4Cwc) (September 2020) (video)
 
 Tomasz Hemperek ["Testing 'the Python way' with cocotb and pytest"](https://github.com/cocotb/cocotb/files/3908378/cocotb-test_WOSDV2019.pdf) (WOSDV 2019) (slides)
