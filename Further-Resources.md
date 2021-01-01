@@ -49,7 +49,9 @@ Please add yours here! If you publish to PyPI, consider replying to https://gith
 * [cocotbext-eth](https://github.com/alexforencich/cocotbext-eth): Ethernet (GMII, RGMII, XGMII,  PTP clock)
 * [cocotbext-pcie](https://github.com/alexforencich/cocotbext-pcie): PCI Express (PCIe), and hard IP core models for UltraScale and UltraScale+
 * [cocotbext-axi](https://github.com/alexforencich/cocotbext-axi): AXI, AXI lite, and AXI stream
-* [cocotbext-wishbone](https://github.com/wallento/cocotbext-wishbone): Drive and monitor Wishbone bus.
+* [cocotbext-i2c](https://github.com/alexforencich/cocotbext-i2c): I2C interface modules
+* [cocotbext-uart](https://github.com/alexforencich/cocotbext-uart): UART interface modules
+* [cocotbext-wishbone](https://github.com/wallento/cocotbext-wishbone): Drive and monitor Wishbone bus
 * [cocotbext-uart](https://github.com/wallento/cocotbext-uart): UART testing
 * [cocotbext-spi](https://github.com/Martoni/cocotbext-spi): Drive SPI bus
 * [cocomod-fifointerface](https://github.com/wallento/cocomod-fifointerface): FIFO testing
