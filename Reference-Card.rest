@@ -22,7 +22,7 @@ Triggers (``cocotb.triggers.*``)
 ================================
 ``await Timer(123, "ns")``
 
-``clk = Clock(dut.clk, 123, "ns").start()``
+``clk = cocotb.fork(Clock(dut.clk, 123, "ns").start())``
 
 ``await RisingEdge(dut.mysignal)  # FallingEdge(), Edge()``
 
@@ -30,21 +30,21 @@ Triggers (``cocotb.triggers.*``)
 
 ``task_1 = fork(coro_1())``
 
-``result = await Join(task_0)``
+``result = await task_0``
 
-``result = await task_0.join()``
-
-``kill(task_0)``
+``task_0.kill()``
 
 ``First(task_0, task_1)  # task_0 or task_1``
 
 ``Combine(task_0, task_1)  # task_0 and task_1``
 
-``Event.set()``
+``e = Event()``
 
-``Event.wait()``
+``e.set()``
 
-``Event.clear()``
+``e.wait()``
+
+``e.clear()``
 
 Handles (``cocotb.handle.*``)
 =============================
