@@ -9,6 +9,8 @@ Agenda:
  - Mention major changes in 1.5
  - Future of cocotb 
  - Resolve Issues and PRs (**please propose topics below**)
+---
  - What would we like to see changed in cocotb 2.0?
  - What should the release process of 2.0 be?
  - When are you going to replace those awful makefiles; and what with?
+ - GPI extensions/plugin system?
