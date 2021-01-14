@@ -1,7 +1,7 @@
 
 We will organize an online Hackathon on **Friday 15th of January 2021 16:00-20:00 CET**.
 
-Hackathon will take place online using a platform like Google Meet/Jitsi/BBB/Zoom/Webex TBA (suggestions welcome, should be able to be recorded for upload (YT?)).
+Hackathon will take place online using Zoom (will hopefully be recorded for upload (YT?)).
 We should have a few maintainers around.
 
 Agenda:
