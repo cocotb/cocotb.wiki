@@ -1,1 +1,0 @@
-This content has moved to https://github.com/cocotb/cocotb/pull/2321
