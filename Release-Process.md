@@ -5,7 +5,7 @@ This document is a work-in-progress documentation of our release process. (The g
 
    a. Use the Sphinx `versionadded`/`versionchanged`/`deprecated` directives in the documentation (https://www.sphinx-doc.org/en/2.0/usage/restructuredtext/directives.html?highlight=version#directive-versionadded)
 
-   b. Optionally run `tox -e docs-changes` (https://github.com/cocotb/cocotb/pull/2411) to get a file `.tox/docs_out/changes.html` which has these directives extracted
+   b. Optionally run `tox -e docs-changes` to get a file `.tox/docs_out/changes.html` which has these directives extracted
 
 3. Run `towncrier` (in the root directory) which pull the newsfragments into `release_notes.rst`,
 delete the newsfragments themselves, and create new commits.
