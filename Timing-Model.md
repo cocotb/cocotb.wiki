@@ -16,13 +16,15 @@ These triggers will cause the current cocotb coroutine to block until the condit
 
 ## The Time Step
 
-A high-level description of the time step according to cocotb's timing model:
+A visual description of the time step according to cocotb's timing model:
 ```
 Beginning of Time Step ---> Value Change ---> Values Settle ---> End of Time Step
                             ^                            /
                              \__________________________/
 ```
 
+The time step starts in the "beginning of time step" state and ends in the "end of time step" state.
+There is a cycle between the "value change" and "value settle" states that are the delta cycles.
 We will go into detail in the sections below about each stage of the time step.
 
 ### Beginning of Time Step
@@ -58,7 +60,7 @@ These writes may cause a new wave of [value changes](#value-change), creating a 
 There are potentially many of these states in a time step and they are not distinguishable.
 There is no way to jump to any particular one of these states in a time step.
 In this stage, you can read and write values on any signal.
-__(TODO What happens to writes?)__
+__(TODO What happens to writes? Do they get cached for the next cycle, or are they applied immediately?)__
 You can register [`NextTimeStep`](#nexttimestep) trigger to move you to the next time step;
 [`Timer`](#timer) to move to any arbitrary later time step;
 [`Edge`, `RisingEdge`, or `FallingEdge`](#edge--risingedge--fallingedge) to move you to the next value change state where the requested value changes;
@@ -67,6 +69,10 @@ Registering [`ReadWrite`](#readwrite) in this stage *is not* well defined behavi
 
 ### End of Time Step
 
+The state where the [`ReadOnly`](#readonly) trigger leaves the user after it returns.
+It is more or less equivalent to the [values settle](#values-settle) state, except no writes are allowed in this state;
+meaning no new delta cycles will occur in this time step.
+You can still freely read in this state.
 You can register [`NextTimeStep`](#nexttimestep) trigger to move you to the next time step;
 [`Timer`](#timer) to move to any arbitrary later time step;
 [`Edge`, `RisingEdge`, or `FallingEdge`](#edge--risingedge--fallingedge) to move you to the next value change state where the requested value changes;
@@ -74,12 +80,24 @@ Registering [`ReadWrite`](#readwrite) or [`ReadOnly`](#readonly) in this stage *
 
 ## Timing Triggers
 
+
+
 ### `Timer`
 
-* No rewinding time
-* Cannot move in delta cycles
+The `Timer` trigger allows the user to jump forward in simulation time arbitrarily.
+It will always leave the user at a [beginning of time step](#beginning-of-time-step).
+You cannot move backwards in time, meaning negative and `0` time values are not permissible.
+`Timer(0)` warns but does not raise because it has been used in many tests in the past.
+It is only *potentially* valid while in the [beginning of time step](#beginning-of-time-step) state, effectively becoming a no-op.
+Other uses result in undefined behavior (including simulator crashes!).
+`Timer` cannot be used to move between delta cycles, only between time steps.
 
 ### `NextTimeStep`
+
+`NextTimeStep` is like [`Timer`](#timer), except that it always leaves you at the beginning of the *next* time step.
+The next time step could be any time afterwards, ***or never***.
+It is only safe to use if there is a some scheduled behavior that will cause another time step to occur.
+Use in other situations will result in undefined behavior.
 
 ### `Edge` / `RisingEdge` / `FallingEdge`
 
