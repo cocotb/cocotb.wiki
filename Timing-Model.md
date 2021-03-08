@@ -134,14 +134,14 @@ while True:
 ```
 Which is susceptible to glitches on `dut.ready`.
 
-Waiting on `ReadWrite` again after a `ReadWrite` will result in undefined behavior.
+Waiting on `ReadWrite` again after a `ReadWrite` will result in undefined behavior and may one day result in a Python exception.
 
 ### `ReadOnly`
 
 `ReadOnly` allows to user to jump to the [end of the time step](#end-of-time-step);
 viewing the final values before simulation time is consumed.
 This may be necessary if you wish to sample a signal whose value glitches (changes value in multiple delta cycles).
-Waiting on `ReadWrite` or `ReadOnly` after a `ReadOnly` will result in undefined behavior.
+Waiting on `ReadWrite` or `ReadOnly` after a `ReadOnly` will result in undefined behavior and may one day result in a Python exception.
 
 ## State Transitions
 
