@@ -10,6 +10,8 @@ There are more time steps if you have delayed assignments.
 Like the other timing models, each time step is comprised of multiple "delta cycles".
 Delta cycles are are when values change and sympathetic values are updated; themselves causing sympathetic values to change.
 Each step of this repeated value resolving loop is a delta cycle.
+Delta cycles take "no" simulation time, they are instantaneous;
+while moving between time steps will increase simulation time.
 
 cocotb provides Python timing "triggers" allowing the user to traverse simulation time and the time steps.
 These triggers will cause the current cocotb coroutine to block until the condition becomes true by using the `await` syntax.
@@ -80,7 +82,7 @@ Registering [`ReadWrite`](#readwrite) or [`ReadOnly`](#readonly) in this stage *
 
 ## Timing Triggers
 
-
+__TODO Overview__
 
 ### `Timer`
 
@@ -97,15 +99,49 @@ Other uses result in undefined behavior (including simulator crashes!).
 `NextTimeStep` is like [`Timer`](#timer), except that it always leaves you at the beginning of the *next* time step.
 The next time step could be any time afterwards, ***or never***.
 It is only safe to use if there is a some scheduled behavior that will cause another time step to occur.
-Use in other situations will result in undefined behavior.
+Using `NextTimeStep` in other situations will result in undefined behavior.
 
 ### `Edge` / `RisingEdge` / `FallingEdge`
 
+The edge triggers, `Edge`, `RisingEdge`, and `FallingEdge` allow the user to block a cocotb coroutine until a signal changes value at some point in the future.
+An edge trigger leaves the user at the [beginning of a delta cycle](#value-change), *before* sympathetic signals change.
+That point in the future *may* be in a different delta cycle in the same time step, in a different time step, ***or never***.
+Using an edge trigger on a signal that will never change value will result in undefined behavior.
+Using a flip-flop as example, after an `await RisingEdge(dut.clk)`, `dut.clk` will be `1`, but the output will remain the previous value.
+If you want to see the updated output, wait until [`ReadWrite`](#readwrite) or [`ReadOnly`](#readonly) before reading the values.
+
 ### `ReadWrite`
 
-* cached writes always occur before cocotb code is run
+`ReadWrite` allows the user to synchronize with the [end of the current delta cycle](#values-settle).
+At the end of the delta cycle, all value changes will be in their fully resolved state since the last value change.
+This can be useful when trying to react combinationally to a registered signal; see the example below
+
+```python
+while True:
+    await RisingEdge(dut.clk)
+    await ReadWrite()
+    dut.valid.value = 0
+    if dut.ready.value == 1:
+        dut.valid.value = 1
+```
+As an alternative to 
+```python
+while True:
+    await RisingEdge(dut.ready)
+    dut.valid.value = 1
+    await FallingEdge(dut.ready)
+    dut.valid.value = 0
+```
+Which is susceptible to glitches on `dut.ready`.
+
+Waiting on `ReadWrite` again after a `ReadWrite` will result in undefined behavior.
 
 ### `ReadOnly`
+
+`ReadOnly` allows to user to jump to the [end of the time step](#end-of-time-step);
+viewing the final values before simulation time is consumed.
+This may be necessary if you wish to sample a signal whose value glitches (changes value in multiple delta cycles).
+Waiting on `ReadWrite` or `ReadOnly` after a `ReadOnly` will result in undefined behavior.
 
 ## State Transitions
 
@@ -138,4 +174,4 @@ END{N} ->
 
 ## Verilator
 
-Verilator is different. Expand on how that is...
+__TODO Verilator is different. Expand on how that is...__
