@@ -24,6 +24,6 @@ Listed as a single effort since they will likely have to be done all at once to 
 * `First` and `Combine` take unstarted coros
 * remove regression manager code from scheduler
 
-## BinaryValue Replacement - everyone
+## BinaryValue Replacement
 
 TODO expand
