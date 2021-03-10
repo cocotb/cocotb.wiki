@@ -28,3 +28,15 @@ Listed as a single effort since they will likely have to be done all at once to 
 ## BinaryValue Replacement
 
 TODO expand
+
+## GPI Enhancements
+
+* Better presentation and handling of GPI errors (https://github.com/cocotb/cocotb/issues/1844)
+* Allow multiple user callbacks mapped to GPI callback (https://github.com/cocotb/cocotb/issues/2208)
+* Better document GPI external API (gpi.h)
+* GPI-layer tests?
+
+## HDL support
+
+* Custom VHDL types (https://github.com/cocotb/cocotb/issues/2014)
+* Packages (https://github.com/cocotb/cocotb/issues/1833)
