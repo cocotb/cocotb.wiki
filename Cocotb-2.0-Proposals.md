@@ -8,6 +8,9 @@ Allow reuse of core components in non-idiomatic-cocotb ways. For example, altern
 
 * `GPI_USERS` (or commandeer `GPI_EXTRA`), loaded from the GPI, points to multiple GPI extensions (e.g. the `gpi_embed` library)
 * `PYGPI_ENTRY_POINT` or `COCOTB_ENTRY_POINT`, loaded from `gpi_embed` points to Python entry point (e.g. `cocotb:_initialize_testbench`)
+
+## GPI Extensions
+* C++ layer event trigger for communication between GPI extensions and cocotb?
 * GPI extension for clock generator (https://github.com/cocotb/cocotb/pull/2293)
 
 ## Scheduler Refactor
@@ -23,8 +26,8 @@ Listed as a single effort since they will likely have to be done all at once to 
 * `coro.kill()` throws `asyncio.CancelledError`
 * `cocotb.shield` to mimic `asyncio.shield`
 * `First` and `Combine` take unstarted coros
-* remove regression manager code from scheduler
-* run cocotb without a simulator (discussion in https://github.com/cocotb/cocotb/pull/1332)
+* Remove regression manager code from scheduler
+* Run cocotb without a simulator (discussion in https://github.com/cocotb/cocotb/pull/1332)
 
 ## BinaryValue Replacement
 
