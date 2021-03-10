@@ -8,12 +8,13 @@ Allow reuse of core components in non-idiomatic-cocotb ways. For example, altern
 
 * `GPI_USERS` (or commandeer `GPI_EXTRA`), loaded from the GPI, points to multiple GPI extensions (e.g. the `gpi_embed` library)
 * `PYGPI_ENTRY_POINT` or `COCOTB_ENTRY_POINT`, loaded from `gpi_embed` points to Python entry point (e.g. `cocotb:_initialize_testbench`)
+* GPI extension for clock generator (https://github.com/cocotb/cocotb/pull/2293)
 
 ## Scheduler Refactor
 
 TODO expand
 
-Listed as a single effort since they will likely have to be done all at once to work. They will also radically effect existing tests/examples/documentation.
+Listed as a single effort since they will likely have to be done all at once to work. They will also radically affect existing tests/examples/documentation.
 
 * `await cocotb.start(coro)`
 * `cocotb.start_soon(coro)`
