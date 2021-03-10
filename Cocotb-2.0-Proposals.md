@@ -23,6 +23,7 @@ Listed as a single effort since they will likely have to be done all at once to 
 * `cocotb.shield` to mimic `asyncio.shield`
 * `First` and `Combine` take unstarted coros
 * remove regression manager code from scheduler
+* run cocotb without a simulator (discussion in https://github.com/cocotb/cocotb/pull/1332)
 
 ## BinaryValue Replacement
 
