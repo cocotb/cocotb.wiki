@@ -42,5 +42,6 @@ TODO expand
 
 ## HDL support
 
+* `time` type support (https://github.com/cocotb/cocotb/issues/1233)
 * Custom VHDL types (https://github.com/cocotb/cocotb/issues/2014)
 * Packages (https://github.com/cocotb/cocotb/issues/1833)
