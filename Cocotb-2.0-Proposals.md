@@ -2,8 +2,6 @@ List of proposed changes to go in 2.0. Not all of these have to be breaking chan
 
 ## Custom Entry Points
 
-TODO expand
-
 Allow reuse of core components in non-idiomatic-cocotb ways. For example, alternative language implementations, alternative regression managers, startup customization (logging, test discovery, adding hooks, etc.).
 
 * `GPI_USERS` (or commandeer `GPI_EXTRA`), loaded from the GPI, points to multiple GPI extensions (e.g. the `gpi_embed` library)
@@ -13,7 +11,7 @@ Allow reuse of core components in non-idiomatic-cocotb ways. For example, altern
 * C++ layer event trigger for communication between GPI extensions and cocotb?
 * GPI extension for clock generator (https://github.com/cocotb/cocotb/pull/2293)
 
-## Scheduler Refactor
+## Scheduler Refactor - **BREAKING**
 
 TODO expand
 
@@ -27,9 +25,9 @@ Listed as a single effort since they will likely have to be done all at once to 
 * `cocotb.shield` to mimic `asyncio.shield`
 * `First` and `Combine` take unstarted coros
 * Remove regression manager code from scheduler
-* Run cocotb without a simulator (discussion in https://github.com/cocotb/cocotb/pull/1332)
+* Run scheduler without a simulator (discussion in https://github.com/cocotb/cocotb/pull/1332)
 
-## BinaryValue Replacement
+## BinaryValue Replacement - **BREAKING**
 
 TODO expand
 
