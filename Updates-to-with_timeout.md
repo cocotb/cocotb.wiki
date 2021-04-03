@@ -25,5 +25,5 @@ Changes to with_timeout do not have any known issues. The changes should be full
 
 Implementing a timeout context manager is more tricky. The basic mechanics would be to create and fork a timeout coroutine that awaits the timeout trigger upon the ```__enter__`` method. Upon ```__exit__``` the timeout coroutine is then killed. In order to allow that ```SimTimeoutError`` exception it was suggested that the parent coroutine (the one invoking the context manager) could have it's pending triggers modified to be a NullTrigger with SimTimeOutError. 
 
-Questions from jwprice100:
+### Questions from jwprice100:
 As I understand, use ```_resume_coro_upon``` to alter the trigger of a given task. However if the parent coroutine was the only one waiting on a given trigger, then the trigger needs to be cleaned up. Did I miss anything? Are there special considerations for GPI triggers?
