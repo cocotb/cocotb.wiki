@@ -27,3 +27,37 @@ Implementing a timeout context manager is more tricky. The basic mechanics would
 
 ### Questions from jwprice100:
 As I understand, use ``_resume_coro_upon`` to alter the trigger of a given task. However if the parent coroutine was the only one waiting on a given trigger, then the trigger needs to be cleaned up. Did I miss anything? Are there special considerations for GPI triggers?
+
+### ktbarrett
+
+This is definitely a good use case for Github Discussions... That being said. 1 is a good idea, I will try to finish that out soon. Waiting for comments from Eric. 2 is also a good idea. A good use case:
+
+```python
+await with_timeout(RisingEdge(dut.done), ClockCycles(dut.clk, 100))
+```
+
+3 I'm not a fan of at all. It is "weird" for the scheduler. I know we found a way to go about it, but I think there are other syntaxes that don't violate the current simulator assumption that a coroutine is only even waiting on one trigger (which is shared with asyncio AFAICT). We could introduce a short syntax for forking coroutines:
+
+```python
+@run
+async def a():
+    # do stuff...
+    await stuff()
+    # yep...
+
+await a  # wait until task is finished
+```
+
+And extend it with timeouts:
+
+```python
+@run_with_timeout(10, 'ns')
+async def a():
+    # do stuff...
+    await stuff()
+    # yep...
+
+await a
+```
+
+This is the kind of stuff that belongs in a utility library. Things that exist in the main repo are common-enough features that could be reimplemented in C++ at some point. `run` and `run_with_timeout` can be implemented as abstractions on top of `fork` and `with_timeout` and don't *need* to be the main repo.
