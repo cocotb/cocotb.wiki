@@ -110,7 +110,7 @@ Windows installation using MSYS2
 
      .. code-block:: bash
 
-         $> pacman -S --neededmingw-w64-i686-iverilog mingw-w64-i686-ghdl mingw-w64-i686-verilator
+         $> pacman -S --needed mingw-w64-i686-iverilog mingw-w64-i686-ghdl mingw-w64-i686-verilator
 
    * For 64-bit version:
 
