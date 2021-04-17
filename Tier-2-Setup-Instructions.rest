@@ -89,6 +89,7 @@ Windows installation using MSYS2
   
          $> pacman -S --needed make mingw-w64-x86_64-gcc mingw-w64-x86_64-python3-pip
 
+
 #. Install cocotb:
 
    * stable version:
@@ -103,6 +104,19 @@ Windows installation using MSYS2
  
         $> pip3 install https://github.com/cocotb/cocotb/archive/master.zip
 
+#. [Optional] Install simulators:
+
+   * For 32-bit version:
+
+     .. code-block:: bash
+
+         $> pacman -S --neededmingw-w64-i686-iverilog mingw-w64-i686-ghdl mingw-w64-i686-verilator
+
+   * For 64-bit version:
+
+     .. code-block:: bash
+
+         $> pacman -S --needed mingw-w64-x86_64-iverilog mingw-w64-x86_64-ghdl mingw-w64-x86_64-verilator
 
 Cocotb at Aldec Riviera PRO 32 bit Windows 64 bit system (OUTDATED)
 -------------------------------------------------------------------
