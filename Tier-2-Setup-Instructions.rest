@@ -199,3 +199,41 @@ The easiest way to install cocotb at this point is using a snapshot (or the full
 Without the ``--no-build-isolation`` flag, ``pip`` will attempt to download build prerequisites freshly for build isolation, likely leading to a failure to install. 
 
 cocotb 1.5.X depends on setuptools_scm and cocotb-bus, if you do not have these dependencies you can remove them by using the following short patch.
+
+```diff
+diff --git a/cocotb/_version.py b/cocotb/_version.py
+new file mode 100644
+index 00000000..ff42969a
+--- /dev/null
++++ b/cocotb/_version.py
+@@ -0,0 +1 @@
++__version__="1.5.1"
+diff --git a/setup.py b/setup.py
+index a9d4e188..96514270 100755
+--- a/setup.py
++++ b/setup.py
+@@ -84,11 +84,7 @@ log.addHandler(handler)
+ setup(
+     name='cocotb',
+     cmdclass={'build_ext': build_ext},
+-    use_scm_version=dict(
+-        write_to='cocotb/_version.py',
+-        write_to_template='__version__ = {version!r}',
+-        version_scheme='release-branch-semver'
+-    ),
++    version="1.5.1",
+     description='cocotb is a coroutine based cosimulation library for writing VHDL and Verilog testbenches in Python.',
+     url='https://docs.cocotb.org',
+     license='BSD',
+@@ -97,8 +93,8 @@ setup(
+     author='Chris Higgs, Stuart Hodgson',
+     maintainer='cocotb contributors',
+     maintainer_email='cocotb@lists.librecores.org',
+-    setup_requires=['setuptools_scm'],
+-    install_requires=['cocotb-bus<1.0'],
++    setup_requires=[],
++    install_requires=[],
+     python_requires='>=3.5',
+     packages=find_packages(),
+     package_data={
+```
