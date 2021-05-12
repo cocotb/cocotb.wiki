@@ -24,6 +24,7 @@ Listed as a single effort since they will likely have to be done all at once to 
 * `First` and `Combine` take unstarted coros
 * Remove regression manager code from scheduler
 * Run scheduler without a simulator (discussion in https://github.com/cocotb/cocotb/pull/1332)
+* Change GPI to use cbNBASynch and cbAtEndOfSimTime
 
 # BinaryValue Replacement - BREAKING
 
