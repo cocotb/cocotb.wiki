@@ -95,7 +95,8 @@ Please add yours here! If you publish to PyPI, consider replying to https://gith
 # Non-cocotb but Related
 ## Python and Other HDL/HVL Languages
 
-* https://www.slideshare.net/KaushalModi4/nim-and-dpic-and-systemverilog
+* https://github.com/kaushalmodi/nim-systemverilog-dpic
+* https://github.com/kaushalmodi/nim-systemverilog-vpi
 * https://bitsbytesgates.blogspot.com/2019/06/py-hpi-procedural-hdlpython-integration.html
   * https://github.com/fvutils/py-hpi
 * https://www.amiq.com/consulting/2019/05/17/how-to-connect-e-language-with-python/
