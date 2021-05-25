@@ -1,5 +1,7 @@
 # Talks, Papers, Blogposts...
 
+Philipp Wagner/FOSSi Dial-Up ["The long path to a sustainable cocotb community"](https://www.youtube.com/watch?v=TJubaJGANk4) (May 2021) (video)
+
 Alex Forencich ["FPGA Dev Live Stream: Working with cocotb"](https://www.youtube.com/watch?v=3vYi3EMo0TI) (December 2020) (video)
 
 Symbiotic EDA ["Useful tools: pyfda and cocotb"](https://www.youtube.com/watch?v=dtK-4JZ4Cwc) (September 2020) (video)
