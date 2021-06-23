@@ -6,3 +6,4 @@ Welcome to the cocotb wiki!
 * [Documentation Guides](https://github.com/cocotb/cocotb/wiki/Howto:-Writing-Documentation)
 * [Further Resources](https://github.com/cocotb/cocotb/wiki/Further-Resources)
 * [Release Process](https://github.com/cocotb/cocotb/wiki/Release-Process)
+* [Proposals](https://github.com/cocotb/cocotb/wiki/Cocotb-Proposals)
