@@ -40,7 +40,7 @@ You can register the following triggers in this stage:
 * [`Timer`](#timer) to move to the [beginning of any following time step](#beginning-of-time-step).
 * [`Edge`, `RisingEdge`, or `FallingEdge`](#edge--risingedge--fallingedge) to move you to the next [value change](#value-change) state where the requested value changes.
 * [`ReadWrite`](#readwrite) to move to the [end of the first delta cycle](#values-settle).
-* [`Readonly`](#readonly) to move to the [end of the current time step](#end-of-time-step).
+* [`ReadOnly`](#readonly) to move to the [end of the current time step](#end-of-time-step).
 
 ### Value Change
 
