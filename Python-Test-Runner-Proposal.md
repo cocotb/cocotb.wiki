@@ -85,6 +85,24 @@ Which options are supported is up for debate, and will be different for each com
     * has interface source files
     * has interface simulation args
 
+## Python API
+
+```python3
+from cocotb.runners import Runner # Default based on `SIM` environment?
+
+runner = Runner(sim_build="sim_build")
+runner.build_lib(verilog_sources = ["a.v","b.v"], defines=["A=1"],  force=False, ...) 
+runner.build(verilog_sources = ["c.v","d.v"], defines=["B=1"], force=True, ...)
+runner.test(module="dff", toplevel="dff", seed=1, ...)
+
+#
+from cocotb.runners import Icarus
+
+runner = Icarus()
+...
+
+```
+
 ## CLI
 
 There should be a root level application and each command supported should follow it as such:
@@ -110,3 +128,6 @@ There are several possibilities.
     * Will likely make model description more verbose
     * May make syntax for describing models different for each format
     * Supporting dynamic features in declarative formats is an unbounded problem
+
+
+
