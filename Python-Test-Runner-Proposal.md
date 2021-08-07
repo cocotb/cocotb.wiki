@@ -93,7 +93,7 @@ from cocotb.runners import Runner # Default based on `SIM` environment?
 runner = Runner(sim_build="sim_build")
 runner.build_lib(verilog_sources = ["a.v","b.v"], defines=["A=1"],  force=False, ...) 
 runner.build(verilog_sources = ["c.v","d.v"], defines=["B=1"], force=True, ...)
-runner.test(module="dff", toplevel="dff", seed=1, ...)
+results_xml = runner.test(module="dff", toplevel="dff", seed=1, ...) # rise extpion on simulation error, missing results.xml or failed test 
 
 #
 from cocotb.runners import Icarus
