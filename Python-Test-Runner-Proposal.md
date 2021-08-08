@@ -47,7 +47,7 @@ Which options are supported is up for debate, and will be different for each com
 * `WAVES`, `GUI`, and debug options (for simulate)
 * working directory (for build and simulate)
 * force recompile (for build and simulate)
-** in make, this would be the `--always-make` option, maybe calling this "always" or "always_run" is more expressive and leaves the term "force" usable for something else
+    * in make, this would be the `--always-make` option, maybe calling this "always" or "always_run" is more expressive and leaves the term "force" usable for something else
 * environment management, like isolation and passthru (for build and simulate)
 * `MODULE`, `TESTCASE`, `SEED`, etc. overrides (for simulate)
 
@@ -89,12 +89,12 @@ Which options are supported is up for debate, and will be different for each com
 ## Python API
 
 ```python3
-from cocotb.runners import Runner # Default based on `SIM` environment?
+from cocotb.runners import Runner  # Default based on `SIM` environment? Auto-discover?
 
-runner = Runner(sim_build="sim_build")
-runner.build_lib(verilog_sources = ["a.v","b.v"], defines=["A=1"],  force=False, ...) 
-runner.build(verilog_sources = ["c.v","d.v"], defines=["B=1"], force=True, ...)
-results_xml = runner.test(module="dff", toplevel="dff", seed=1, ...) # rise extpion on simulation error, missing results.xml or failed test 
+runner = Runner(build_dir="sim_build")
+runner.build_lib(verilog_sources = ["a.v", "b.v"], defines=["A=1"], always=False, ...) 
+runner.build(verilog_sources = ["c.v", "d.v"], defines=["B=1"], always=True, ...)
+results_xml = runner.test(hdl_module="dff", hdl_toplevel="dff", seed=1, ...) # raise exception on simulation error, missing results.xml or failed test 
 
 #
 from cocotb.runners import Icarus
