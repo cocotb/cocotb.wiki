@@ -47,6 +47,7 @@ Which options are supported is up for debate, and will be different for each com
 * `WAVES`, `GUI`, and debug options (for simulate)
 * working directory (for build and simulate)
 * force recompile (for build and simulate)
+** in make, this would be the `--always-make` option, maybe calling this "always" or "always_run" is more expressive and leaves the term "force" usable for something else
 * environment management, like isolation and passthru (for build and simulate)
 * `MODULE`, `TESTCASE`, `SEED`, etc. overrides (for simulate)
 
