@@ -14,6 +14,7 @@
 * *will not* support running any other kind of simulation
 * *shall* support "cleaning" a project
 * *will not* support any other tasks, EDA tool related or otherwise, outside of building, simulating, and cleaning
+* *will* support ability for users to extend the flow
 * *shall* support both an API and CLI
 * *shall* support any simulator supported by the cocotb runtime
 * *shall* be written entirely in Python, to avoid any additional dependencies outside of those provided by the simulators
@@ -35,9 +36,9 @@ Building and simulating a particular design must be done with the same simulator
 therefor, it makes sense to associate each step with a particular simulator.
 Simulators are resources that are acquired by instantiating a simulator class.
 
-Users will run build and simulation process by feeding the task models of the design and testbench they want the behavior to run on.
+Users will run build and simulation process by feeding the tasks models of the design and testbench they want the behavior to run on.
 These models will be written as Python dataclasses and shall be sufficiently decomposed for reuse.
-Models will be serializable and deserializable, so that users can describe and dump designs/tests using formats like JSON or YAML.
+Models will be serializable and de-serializable, so that users can describe and dump designs/tests using formats like JSON or YAML.
 Models must be aware of the simulator being used to understand capability and generate the correct simulator-specific options.
 
 The API will support additional options that are specified at the top-level in the call to the command to customize behavior.
@@ -56,7 +57,7 @@ Which options are supported is up for debate, and will be different for each com
 * A `Testbench`
     * has a name
     * has a design
-    * has a `MODULE`, possibily `TESTCASE`, possibly `SEED`, etc.
+    * has a `MODULE`, possibly `TESTCASE`, possibly `SEED`, etc.
     * has interface simulation args
     * has transitive compilation args
 
@@ -71,7 +72,7 @@ Which options are supported is up for debate, and will be different for each com
     * has interface compile args
     * has interface simulation args
 
-* A `SourceLibrary`: compilation handled by current flow
+* A `SourceLibrary`: library compilation handled by current flow
     * has a name
     * has sources
         * private Verilog/VHDL files
@@ -89,9 +90,9 @@ Which options are supported is up for debate, and will be different for each com
 ## Python API
 
 ```python3
-from cocotb.runners import Runner  # Default based on `SIM` environment? Auto-discover?
+from cocotb.runners import get_simulator_class
 
-runner = Runner(build_dir="sim_build")
+runner = get_simulator_class(simulator_name)(build_dir="sim_build")
 runner.build_lib(verilog_sources = ["a.v", "b.v"], defines=["A=1"], always=False, ...) 
 runner.build(verilog_sources = ["c.v", "d.v"], defines=["B=1"], always=True, ...)
 results_xml = runner.test(hdl_module="dff", hdl_toplevel="dff", seed=1, ...) # raise exception on simulation error, missing results.xml or failed test 
@@ -123,12 +124,9 @@ Which formats will be supported for deserialization are up for debate and will n
 
 There are several possibilities.
 
-1. Make the current simulator available by name in a particular module (say, `SIM_NAME`?)
-    * Only supports Python files for description
-2. Models can specify options based on condition and this becomes a part of the data
+1. Make the current simulator available by name in a particular module (say, `cocotb.SIM_NAME`?)
+    * Only supports Python files for design description
+2. Models can specify options based on condition and this becomes a part of the data (`sim_args: {"icarus": "-v2005", "vcs": ...}`)
     * Will likely make model description more verbose
     * May make syntax for describing models different for each format
     * Supporting dynamic features in declarative formats is an unbounded problem
-
-
-
