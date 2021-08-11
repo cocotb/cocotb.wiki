@@ -90,9 +90,9 @@ Which options are supported is up for debate, and will be different for each com
 ## Python API
 
 ```python3
-from cocotb.runners import get_simulator_class
+from cocotb.runners import get_runner
 
-runner = get_simulator_class(simulator_name)(build_dir="sim_build")
+runner = get_runner(simulator_name)(build_dir="sim_build")
 runner.build_lib(verilog_sources = ["a.v", "b.v"], defines=["A=1"], always=False, ...) 
 runner.build(verilog_sources = ["c.v", "d.v"], defines=["B=1"], always=True, ...)
 results_xml = runner.test(py_module="dff", hdl_toplevel="dff", seed=1, ...) # raise exception on simulation error, missing results.xml or failed test 
