@@ -46,7 +46,7 @@ Chris Higgs (Potential Ventures) ["Rapid FPGA Verification"](https://docs.google
 
 A list of cocotb extensions module packaged as described in [documentation](https://github.com/cocotb/cocotb/blob/master/documentation/source/extensions.rst).
 
-Please add yours here! If you publish to PyPI, consider replying to https://github.com/pypa/trove-classifiers/pull/24 to get a `Framework :: cocotb` classifier approved.
+Please add yours here! If you publish to PyPI, please add the `Framework :: cocotb` classifier.
 
 * [cocotbext-eth](https://github.com/alexforencich/cocotbext-eth): Ethernet (GMII, RGMII, XGMII,  PTP clock)
 * [cocotbext-pcie](https://github.com/alexforencich/cocotbext-pcie): PCI Express (PCIe), and hard IP core models for UltraScale and UltraScale+
