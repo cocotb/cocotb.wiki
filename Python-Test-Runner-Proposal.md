@@ -103,6 +103,40 @@ from cocotb.runners import Icarus
 runner = Icarus()
 ...
 
+
+#
+
+def __init__(
+    sim_build="sim_build",
+    work_dir=None
+)
+
+def build(
+    verilog_sources=[],
+    vhdl_sources=[],
+    includes=[],
+    defines=[],
+    parameters={},
+    extra_args=[],
+    force=False,
+)
+
+def test(
+    py_module,
+    hdl_toplevel,
+    rtl_library=None,
+    toplevel_lang="verilog",
+    testcase=None,
+    seed=None,
+    python_search=[],
+    extra_args=[],
+    plus_args=[],
+    extra_env=None,
+    waves=None,
+    gui=False,
+)
+
+
 ```
 
 ## CLI
