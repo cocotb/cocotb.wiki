@@ -93,8 +93,8 @@ Which options are supported is up for debate, and will be different for each com
 from cocotb.runners import get_runner
 
 runner = get_runner(simulator_name)(build_dir="sim_build")
-# runner.build_lib(verilog_sources = ["a.v", "b.v"], defines=["A=1"], always=False, ...) 
-runner.build(verilog_sources = ["c.v", "d.v"], defines=["B=1"], always=True, ...)
+# runner.build_lib() # May be not needed
+runner.build(verilog_sources = ["c.v", "d.v"], defines=["B=1"], force=True, ...)
 results_xml = runner.test(py_module="dff", hdl_toplevel="dff", seed=1, ...) # raise exception on simulation error, missing results.xml or failed test 
 
 
@@ -105,7 +105,7 @@ runner = Icarus()
 
 # Runner API
 def __init__(
-    sim_build="sim_build",
+    build_dir="sim_build",
     work_dir=None
 )
 
