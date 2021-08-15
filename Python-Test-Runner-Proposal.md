@@ -94,7 +94,7 @@ from cocotb.runners import get_runner
 
 runner = get_runner(simulator_name)(build_dir="sim_build")
 # runner.build_lib() # May be not needed
-runner.build(verilog_sources = ["c.v", "d.v"], defines=["B=1"], force=True, ...)
+runner.build(verilog_sources = ["c.v", "d.v"], defines=["B=1"], always=True, ...)
 results_xml = runner.test(py_module="dff", hdl_toplevel="dff", seed=1, ...) # raise exception on simulation error, missing results.xml or failed test 
 
 
@@ -118,7 +118,7 @@ def build(
     defines=[],
     parameters={},
     extra_args=[],
-    force=False,
+    always=False,
 )
 
 # Run the test(s) 
