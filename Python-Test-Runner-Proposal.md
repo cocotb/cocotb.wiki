@@ -98,7 +98,7 @@ runner.build(verilog_sources = ["c.v", "d.v"], defines=["B=1"], always=True, ...
 results_xml = runner.test(py_module="dff", hdl_toplevel="dff", seed=1, ...) # raise exception on simulation error, missing results.xml or failed test 
 
 
-# Alterntaive to get the unner 
+# Alterntaive to get the runner 
 from cocotb.runners import Icarus
 runner = Icarus()
 
