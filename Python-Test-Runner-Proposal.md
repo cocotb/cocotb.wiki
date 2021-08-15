@@ -97,15 +97,13 @@ runner = get_runner(simulator_name)(build_dir="sim_build")
 runner.build(verilog_sources = ["c.v", "d.v"], defines=["B=1"], always=True, ...)
 results_xml = runner.test(py_module="dff", hdl_toplevel="dff", seed=1, ...) # raise exception on simulation error, missing results.xml or failed test 
 
-#
-from cocotb.runners import Icarus
 
+# Alterntaive to get the unner 
+from cocotb.runners import Icarus
 runner = Icarus()
-...
 
 
 # Runner API
-
 def __init__(
     sim_build="sim_build",
     work_dir=None
