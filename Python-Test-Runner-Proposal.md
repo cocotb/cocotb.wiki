@@ -133,7 +133,7 @@ def test(
     plus_args=[],
     extra_env=None,
     waves=None,
-    gui=False,
+    gui=False
 )
 
 
