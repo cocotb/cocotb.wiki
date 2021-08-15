@@ -111,8 +111,9 @@ def __init__(
     work_dir=None
 )
 
+# Build (elaborate) if given a library  
 def build(
-    rtl_library=None,
+    library=None,
     verilog_sources=[],
     vhdl_sources=[],
     includes=[],
@@ -122,6 +123,7 @@ def build(
     force=False,
 )
 
+# Run the test(s) 
 def test(
     py_module,
     hdl_toplevel,
