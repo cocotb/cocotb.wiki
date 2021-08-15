@@ -112,6 +112,7 @@ def __init__(
 )
 
 def build(
+    rtl_library=None,
     verilog_sources=[],
     vhdl_sources=[],
     includes=[],
@@ -124,7 +125,6 @@ def build(
 def test(
     py_module,
     hdl_toplevel,
-    rtl_library=None,
     toplevel_lang="verilog",
     testcase=None,
     seed=None,
