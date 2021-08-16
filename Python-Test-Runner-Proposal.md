@@ -109,16 +109,16 @@ def __init__(
     work_dir=None
 )
 
-# Build (elaborate) if given a library  
+# Build (elaborate), if given a library  
 def build(
-    library=None,  # or hdl_library?
+    library_name=None,  # or hdl_library?
     verilog_sources=[],
     vhdl_sources=[],
     includes=[],
     defines=[],
     parameters={},
     extra_args=[],
-    always=False,
+    always=False
 )
 
 # Run the test(s) 
@@ -128,7 +128,7 @@ def test(
     toplevel_lang="verilog",
     testcase=None,
     seed=None,
-    python_search=[],
+    python_path=[],
     extra_args=[],
     plus_args=[],
     extra_env=None,
