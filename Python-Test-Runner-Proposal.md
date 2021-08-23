@@ -124,7 +124,7 @@ def build(
 # Run the test(s) 
 def test(
     py_module,
-    hdl_toplevel,
+    hdl_topmodule,
     toplevel_lang="verilog",
     testcase=None,
     seed=None,
