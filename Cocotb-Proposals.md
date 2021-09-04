@@ -4,8 +4,8 @@ List of major proposed changes to go into the next major version of cocotb. Not 
 
 Allow reuse of core components in non-idiomatic-cocotb ways. For example, alternative language implementations, alternative regression managers, startup customization (logging, test discovery, adding hooks, etc.).
 
-* `GPI_USERS` (or commandeer `GPI_EXTRA`), loaded from the GPI, points to multiple GPI extensions (e.g. the `gpi_embed` library)
-* `PYGPI_ENTRY_POINT` or `COCOTB_ENTRY_POINT`, loaded from `gpi_embed` points to Python entry point (e.g. `cocotb:_initialize_testbench`)
+- [ ] `GPI_USERS` (or commandeer `GPI_EXTRA`), loaded from the GPI, points to multiple GPI extensions (e.g. the `gpi_embed` library)
+- [X] `PYGPI_ENTRY_POINT` or `COCOTB_ENTRY_POINT`, loaded from `gpi_embed` points to Python entry point (e.g. `cocotb:_initialize_testbench`) ([#2484](https://github.com/cocotb/cocotb/pull/2484)).
 
 # GPI Extensions
 * C++ layer event trigger for communication between GPI extensions and cocotb?
