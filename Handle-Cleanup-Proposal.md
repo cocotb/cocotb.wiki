@@ -26,6 +26,10 @@ Add a special case for the hierarchy object for Verilog modules, VHDL entities, 
 
 Perform introspection on enums and physical types and provide Python types to model the VHDL types. Users shouldn't have to understand how their simulator encodes VHDL enums to be able to set a value.
 
+### Move object introspection into `lazy_property`s
+
+Object properties like definition name and file, name, type, and everything dependent on that into `lazy_property`s to speed up object creation.
+
 ### Cleanup type hierarchy
 
 ```python
