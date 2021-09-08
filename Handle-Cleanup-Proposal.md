@@ -12,7 +12,7 @@ This requires us to provide an attribute that tells the user whether the value i
 
 ### Remove `NonConstantObject`
 
-All this class defines is `drivers` and `loads` which can be integrated into the base unit value object class. Arrays do not have these, only unit values.
+All this class defines is `drivers` and `loads` which can be integrated into the base unit value object class. Arrays do not have these, only unit values. This is fairly straightforward and can be done without the other modifications.
 
 ### Provide a record value object
 
@@ -31,6 +31,10 @@ Perform introspection on enums and physical types and provide Python types to mo
 Object properties like definition name and file, name, type, and everything dependent on that into `lazy_property`s to speed up object creation.
 
 ### Cleanup type hierarchy
+
+Currently `NonHIerarchyIndexableObject` is the base class of the other value objects. This means that all value objects are indexable, which is a falsehood. This object should be split into another branch from `NonHierarchyObject`.
+
+Similarly `ModifiableObject` is not just a base class for all unit value types, it acts as the class for Verilog nets and VHDL std_logic_vector meaning all other unit types will have the same interfaces as net types, which is a falsehood. `ModifiableObject` should be a base class that makes no assumptions about the type of values it handles, and logic handles should be split out into another type: `LogicObject`.
 
 ```python
 class SimHandleBase:
