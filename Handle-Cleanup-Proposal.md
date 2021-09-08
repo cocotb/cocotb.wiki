@@ -33,60 +33,60 @@ Object properties like definition name and file, name, type, and everything depe
 ### Cleanup type hierarchy
 
 ```python
-class SimObject:
+class SimHandleBase:
     """None-instantiable. Base class for all simulator objects. Provides common info about handle: path, file/line of declaration, etc."""
 
-class HeirarchyObject(SimObject):
+class RegionObject(SimHandleBase):
     """Non-instantiable. Base class for all purely hierarchical objects.
 
-class IndexableHierarchyObject(HierarchyObject):
-    """Generate loops and the like"""
-
-class NamedHierarchyObject(HierarchyObject):
+class HierarchyObject(RegionObject):
     """Scopes and the like"""
 
-class ModuleHandle(NamedHierarchyObject):
+class HierarchyArrayObject(RegionObject):
+    """Generate loops and the like"""
+
+class ModuleObject(HierarchyArrayObject):
     """
-    Special case of NameHierarchyObject for modules/entities. Provides ports.
+    Special case of HierarchyArrayObject for modules/entities. Provides ports.
  
     Does not currently exist, can be left out of the initial refactor
     """
 
-class ValueObject(SimObject):
+class NonHierarchyObject(SimHandleBase):
     """Non-instantiable. Base class for all value objects. Provides interface for getting/setting values, checking constness."""
 
-class NamedValueObject(ValueObject):
+class RecordObject(NonHierarchyObject):
     """Class, interface, and record values"""
 
-class IndexableValueObject(ValueObject):
+class NonHierarchyIndexableObject(NonHierarchyObject):
     """Array values"""
 
-class UnitValueObject(ValueObject):
-    """Non-instantiable. Provides driver and loads"""
+class ModifiableObject(NonHierarchyObject):
+    """Non-instantiable. Provides driver and loads. For unit values"""
 
-class StringValueObject(UnitValueObject):
+class StringObject(ModifiableObject):
     ...
 
-class IntValueObject(UnitValueObject):
+class IntegerObject(ModifiableObject):
     ...
 
-class FloatValueObject(UnitValueObject):
+class FloatObject(ModifiableObject):
     ...
 
-class EnumValueObject(UnitValueObject):
+class EnumObject(ModifiableObject):
     """
     Ideally provides values as a Python enum using the enum names
 
     This doesn't exist yet and can be left out of the initial refactor
     """
 
-class PhysicalValueObject(UnitValueObject):
+class PhysicalObject(ModifiableObject):
     """
     Ideally provides value and units
 
     This doesn't exist yet and can be left out of the initial refactor
     """
 
-class NetValueObject(UnitValueObject):
+class LogicObject(ModifiableObject):
     """Special cases VPI NET and REGs, and VHPI std_logic_vectors"""
 ```
