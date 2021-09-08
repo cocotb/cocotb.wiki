@@ -37,7 +37,7 @@ class SimHandleBase:
     """None-instantiable. Base class for all simulator objects. Provides common info about handle: path, file/line of declaration, etc."""
 
 class RegionObject(SimHandleBase):
-    """Non-instantiable. Base class for all purely hierarchical objects.
+    """Non-instantiable. Base class for all purely hierarchical objects."""
 
 class HierarchyObject(RegionObject):
     """Scopes and the like"""
