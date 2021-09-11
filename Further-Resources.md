@@ -94,6 +94,7 @@ Please add yours here! If you publish to PyPI, please add the [`Framework :: coc
   * ...etc.
 * USB: https://github.com/xobs/valentyusb/tree/tri-fifo/sim
 * A simple example for cocotb+GnuRadio (see gr_test), a combination which may be helpful for DSP applications: https://github.com/zinka/DSP-BB/blob/master/test/cocotb
+* https://github.com/avidan-efody/wave_rerunner
 
 # Non-cocotb but Related
 ## Python and Other HDL/HVL Languages
