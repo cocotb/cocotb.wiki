@@ -13,3 +13,4 @@ delete the newsfragments themselves, and create new commits.
 5. Test RC release (test plan TBD)
 6. Tag final release + update github releases page
 7. Announce on the mailing list
+8. Bump master branch version number
