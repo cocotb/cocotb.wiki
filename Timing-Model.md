@@ -1,3 +1,5 @@
+(See also: https://github.com/cocotb/cocotb/wiki/cocotb-Internals)
+
 There are fundamentally 4 states in the cocotb timing model.
 These states are usually repeated millions of times in a simulation.
 They are a simplification of the VPI, VHPI, and FLI's timing model by choosing the common subset of the most important states in those models.
