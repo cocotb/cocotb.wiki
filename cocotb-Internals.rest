@@ -4,6 +4,8 @@ Primarily, this document should provide details of what/how, and discussions of 
 
 Note: Because this is at the moment an informal document, this data should not be considered complete or necessarily completely up-to-date.
 
+See also: https://github.com/cocotb/cocotb/wiki/Timing-Model
+
 *****************
 Table of Contents
 *****************
