@@ -1,5 +1,9 @@
 # Talks, Papers, Blogposts...
 
+Ahmed Alsawi ["Cocotb Internals - Cocotb Startup VPI bootstrap to Python"](https://ahmedalsawi.github.io/posts/2022/01/cocotb-internals-cocotb-startup-vpi-bootstrap-to-python/) (January 2022) (blogpost)
+
+Ahmed Alsawi ["Cocotb Deepdive - Test discovery"](https://ahmedalsawi.github.io/posts/2021/11/cocotb-deepdive-test-discovery/) (November 2021) (blogpost)
+
 Philipp Wagner/FOSSi Dial-Up ["The long path to a sustainable cocotb community"](https://www.youtube.com/watch?v=TJubaJGANk4) (May 2021) (video)
 
 Alex Forencich ["FPGA Dev Live Stream: Working with cocotb"](https://www.youtube.com/watch?v=3vYi3EMo0TI) (December 2020) (video)
