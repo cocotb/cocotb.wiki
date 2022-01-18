@@ -103,6 +103,7 @@ Please add yours here! If you publish to PyPI, please add the [`Framework :: coc
 # Non-cocotb but Related
 ## Python and Other HDL/HVL Languages
 
+* https://github.com/gsmecher/pyxsi - "C/RTL Cosimulation with Vivado and Python"
 * https://github.com/kaushalmodi/nim-systemverilog-dpic
 * https://github.com/kaushalmodi/nim-systemverilog-vpi
 * https://bitsbytesgates.blogspot.com/2019/06/py-hpi-procedural-hdlpython-integration.html
