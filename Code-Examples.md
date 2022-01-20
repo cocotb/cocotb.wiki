@@ -22,15 +22,20 @@ my_vector = BinaryValue(value=0xC0DE)
 my_bit_0 = my_vector[0]
 ```
 
-# Serializing 
+# Serializing
+TBD
 
 # Deserializing
+TBD
 
 # Reversing a Vector
+TBD
 
 # Resizing a Vector
+TBD
 
 # Sign-extending a Vector
+TBD
 
 # Not Driving a Signal; Tri-stating a Signal
 ```python
@@ -40,6 +45,7 @@ my_signal = BinaryValue('z')
 ```
 
 # Working with a Bidirectional Signal
+TBD
 
 # Accessing a signal inside a VHDL generate loop
 
@@ -73,6 +79,7 @@ else:
 ```
 
 # Stimulus from Oscilloscope Capture
+TBD
 
 # Checking whether a coroutine is still active
 For instance, at the end of a simulation.
