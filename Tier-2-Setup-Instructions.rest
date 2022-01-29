@@ -81,13 +81,13 @@ Windows installation using MSYS2
 
      .. code-block:: bash
 
-         $> Pacman -S --needed make mingw-w64-i686-gcc mingw-w64-i686-python3-pip
+         $> Pacman -S --needed make mingw-w64-i686-gcc mingw-w64-i686-python3-pip  mingw-w64-i686-python3-setuptools mingw-w64-i686-python3-wheel
 
    * For 64-bit version:
 
      .. code-block:: bash
   
-         $> pacman -S --needed make mingw-w64-x86_64-gcc mingw-w64-x86_64-python3-pip
+         $> pacman -S --needed make mingw-w64-x86_64-gcc mingw-w64-x86_64-python3-pip mingw-w64-x86_64-python3-setuptools mingw-w64-x86_64-python3-wheel
 
 
 #. Install cocotb:
@@ -96,13 +96,13 @@ Windows installation using MSYS2
 
      .. code-block:: bash
 
-        $> pip3 install cocotb
+        $> pip3 install --no-build-isolation cocotb
 
    * development version:
 
      .. code-block:: bash
  
-        $> pip3 install https://github.com/cocotb/cocotb/archive/master.zip
+        $> pip3 install --no-build-isolation https://github.com/cocotb/cocotb/archive/master.zip
 
 #. [Optional] Install simulators:
 
