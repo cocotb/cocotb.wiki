@@ -15,6 +15,8 @@ Table of Contents
 
   - `Pseudo-regions`_
 
+- `Scheduler`_
+
 ********
 Overview
 ********
@@ -36,9 +38,6 @@ GPI
 
 Pseudo-regions
 ==============
-
-Overview
---------
 
 cocotb provides a hierarchy abstraction for **VHDL** ``for ... generate`` and **Verilog** ``generate`` blocks.
 When compiled, these constructs unroll the loop and generate several distinct instances of the components defined inside the loop.
@@ -108,3 +107,77 @@ The GPI code uses the type ``GPI_GENARRAY`` (Generate Array) to represent pseudo
 The ``GpiObjHdl`` for *pseudo-regions* **re-uses the simulator handle for the parent hierarchy object** containing the ``generate`` statement. This has implications for how simulator handles are used and freed/released.
 
 The GPI code has special-case handling for *pseudo-regions* to map the cocotb hierarchy to the actual simulator hierarchy.
+
+*********
+Scheduler
+*********
+The scheduler manages scheduling of coroutines, externals, functions, writes, and tests.
+
+Some cocotb-scheduler-specific terminology:
+* A "coroutine" is a ``RunningTask`` object.
+* A coroutine "yields" when the task ``await``s a trigger.
+* "Scheduling" a coroutine runs the coroutine until the next yield.
+* A "trigger" is something the user can wait for that represents a future event.
+* A trigger "fires" when the future event has occured.
+* A trigger is "primed" with a callback to run when the trigger fires.
+
+The regression manager runs a test in the scheduler by calling ``_add_test``.
+That function schedules the test to run when a ``NullTrigger`` fires (which is immediately).
+This is done to ensure that the test run enters through the main scheduler loop, ``_event_loop``.
+
+All triggers primed by the scheduler go through the ``_react`` stub,
+which exists to ensure that the event loop is not re-entered.
+There is a guard such that if the event loop is already running,
+the trigger is appended to a list (``_pending_triggers``) for the event loop to handle later.
+If the event loop is not running, the event loop is run to handle that trigger.
+This happens only at the start of a test, and when a simulator trigger fires.
+
+The main event loop handles each trigger, one at a time.
+For each trigger it handles, it schedules (``_schedule``) each coroutine waiting on that trigger.
+The scheduler maintains an ordered mapping of triggers to the coroutines waiting on that trigger (``_triggers2coros``).
+When a coroutine is scheduled, the coroutine body is run until the next yield.
+The coroutine yield a trigger, or end.
+If the coroutine ends, it is unscheduled (``_unschedule``).
+If the corourint yields a trigger, that trigger/coroutine is registered in the trigger/coroutine mapping (``_resume_coro_upon``).
+
+When a coroutine is unscheduled it is removed from the list of pending coroutines to run.
+Any unfired triggers the coroutine is waiting on are unprimed.
+A ``Join`` trigger is fired to awaken any coroutines waiting for the unscheduled coroutine to finish.
+This adds a new trigger to the current event loop.
+The scheduler checks to see if the unscheduling causes the test to end.
+This occurs when the unscheduled coroutine is the test coroutine,
+or when the coroutine finishes with an exception when no one was waiting for that result (no Join on that coroutine was registered).
+If the test was ended, the scheduler is put in a "terminating" state.
+
+Once the event loop has finished running all coroutines waiting on the trigger,
+it runs through all pending coroutines (``_pending_coros``).
+The pending coroutines are coroutines that are queued to run by coroutines that were run when the trigger fired.
+The most common reasons a coroutine is queued is that a coroutine calls ``cocotb.start_soon`` or yields on another coroutine.
+
+When the scheduler is put into a terminating state, it endevours to not run any more user code.
+However it does a poor job at this in several respects.
+
+1. ``cocotb.fork`` calls ``_schedule``, causing the scheduler to be re-entered.
+   Even if the scheduler did an impeccable job of shutting itself down, user code is still on the stack.
+
+2. The scheduler does not do an impeccable job of shutting down.
+   Every scheduling of a task can result in termination.
+   So, after every scheduling the event loop should check to see if it needs to shut down.
+   However, it does not do this and lets user code continue to run instead.
+
+3. The user can kill the test task at any time.
+   ``kill()`` does not require a return to the simulator, so user code will continue to run after the test has been killed.
+
+After all triggers have been handled by the event loop, it checks to see if the test has terminated (``_check_termination``).
+If the test has terminated, it cleans the scheduler up and schedules the `_test_completed` action for the next available start of time step.
+The ``_test_completed`` action calls into the regression manager to handle the result of the current test and schedule the next test, if there is one.
+
+In addition to handling triggers, coroutines, and the test, the scheduler handles simulator handle writes.
+When a user writes ``dut.handle.value = 0`` it eventually calls ``_schedule_write``.
+This function adds the write to a queue and ensures a coroutine is started which performs all the writes at the very start of the ReadWrite step.
+This is ensured to be the first coroutine in that step by a special case in `_resume_upon_coro`.
+
+In addition to the described behavior there is a lot of code for handling cocotb.functions (``_queue_function``) and cocotb.externals (``_run_in_executor``, ``external_waiter``), logging, profiling, convenience methods for adding coroutines to the scheduler (``add``, ``start_soon``, ``create_task``), ending the test or regression in a simulator callback (``finish_test``, ``finish_scheduler``).
+
+There is a certainly a lot of cleanup possible with the schedule;
+but without a better set of tests, making significant changes is risky.
