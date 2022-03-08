@@ -114,12 +114,13 @@ Scheduler
 The scheduler manages scheduling of coroutines, externals, functions, writes, and tests.
 
 Some cocotb-scheduler-specific terminology:
-* A "coroutine" is a ``RunningTask`` object.
-* A coroutine "yields" when the task ``await``s a trigger.
-* "Scheduling" a coroutine runs the coroutine until the next yield.
-* A "trigger" is something the user can wait for that represents a future event.
-* A trigger "fires" when the future event has occured.
-* A trigger is "primed" with a callback to run when the trigger fires.
+
+- A "coroutine" is a ``RunningTask`` object.
+- A coroutine "yields" when the task ``await``\ s a trigger.
+- "Scheduling" a coroutine runs the coroutine until the next yield.
+- A "trigger" is something the user can wait for that represents a future event.
+- A trigger "fires" when the future event has occured.
+- A trigger is "primed" with a callback to run when the trigger fires.
 
 The regression manager runs a test in the scheduler by calling ``_add_test``.
 That function schedules the test to run when a ``NullTrigger`` fires (which is immediately).
