@@ -91,8 +91,6 @@ You can register the following triggers in this stage:
 
 ## Timing Triggers
 
-__TODO Overview__
-
 ### `Timer`
 
 The `Timer` trigger allows the user to jump forward in simulation time arbitrarily.
@@ -182,6 +180,10 @@ SETTLE{N}{M} ->
 END{N} ->
     BEGIN{>N} : Timer/NextTimeStep
 ```
+
+## `setimmediatevalue`
+
+Normal writes in cocotb of the form `dut.handle.value = 1` are cached until the start of the [value change](#value-change) state. Using `setimmediatevalue` to set a signal's value changes the value immediately, such that if you performed a read on the handle directly following a call to `setimmediatevalue`, you would read the value you just wrote. Using `setimmediatevalue` to set signal values can lead to race conditions and should be avoided in general. It is most useful at the beginning of a test to initialize signals with no initial value to prevent asserts or warnings associated with non-0/1 signal values.
 
 ## Verilator
 
