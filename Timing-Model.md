@@ -183,7 +183,7 @@ END{N} ->
 
 ## `setimmediatevalue`
 
-Normal writes in cocotb of the form `dut.handle.value = 1` are cached until the start of the [value change](#value-change) state. Using `setimmediatevalue` to set a signal's value changes the value immediately, such that if you performed a read on the handle directly following a call to `setimmediatevalue`, you would read the value you just wrote. Using `setimmediatevalue` to set signal values can lead to race conditions and should be avoided in general. It is most useful at the beginning of a test to initialize signals with no initial value to prevent asserts or warnings associated with non-0/1 signal values.
+Normal writes in cocotb of the form `dut.handle.value = 1` are cached until the start of the [value change](#value-change) state, such that if you read the signal value immediately following a normal value set, you would read the previous value. Using `setimmediatevalue` to set a signal's value changes the value immediately, such that if you read the signal value immediately following a call to `setimmediatevalue`, you would read the value you just wrote. Using `setimmediatevalue` to set signal values can lead to race conditions and should be avoided in general. It is most useful at the beginning of a test to initialize signals with no initial value to prevent asserts or warnings associated with non-0/1 signal values.
 
 ## Verilator
 
