@@ -26,7 +26,7 @@ A good place to start is the `official documentation <https://docs.cocotb.org/en
 Cocotb is broken up into multiple pieces. Besides the pieces that are often interacted with by the user, there are several notable pieces that purely internal. They include:
 
 - VPI/VHPI/FLI: libraries that implement a GPI interface with a specific simulator interface.
-- GPI: The Generalized Procedural Interface. An abstraction layer on top of a VPI, VHPI, or FLI interface implementation.
+- GPI: "Generic Procedural Interface". An abstraction layer on top of a VPI, VHPI, or FLI interface implementation.
 - gpi_embed: The library that embeds a Python interpreter into the running simulator process. Loaded by the GPI to start the Python environment in which cocotb tests run.
 - simulator module: A Python extension module which wraps the GPI that allow the Python environment to use some of the GPI features.
 - Regression Manager: Handles running cocotb tests and recording the result.
