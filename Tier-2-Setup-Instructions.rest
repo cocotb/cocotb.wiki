@@ -40,8 +40,8 @@ Ubuntu based installation
     $> sudo apt-get install -y make gcc-multilib g++-multilib libssl-dev:i386 zlib1g-dev:i386 libbz2-dev:i386 libreadline-dev:i386 libsqlite3-dev:i386 libncurses5-dev:i386 libncursesw5-dev:i386 libffi-dev:i386 liblzma-dev:i386 
     $> curl https://pyenv.run | bash
     $> # follow instructions
-    $> env PYTHON_CONFIGURE_OPTS="--enable-shared" CFLAGS="-m32" LDFLAGS="-m32" pyenv install 3.7.7
-    $> env pyenv global 3.7.7
+    $> env PYTHON_CONFIGURE_OPTS="--enable-shared" CC="gcc -m32" CFLAGS="-m32" LDFLAGS="-m32" pyenv install 3.10.1
+    $> env pyenv global 3.10.1
     $> python3 -V
 
 RedHat based installation
@@ -55,8 +55,8 @@ RedHat based installation
     $> sudo yum install glibc.i686 glibc-devel.i386  libgcc.i686 libstdc++-devel.i686 ncurses-devel.i686 libstdc++-devel.i686 zlib-devel.i686 bzip2-devel.i686 readline-devel.i686 sqlite-devel.i686 openssl-devel.i686 xz-devel.i686 libffi-devel.i686
     $> curl https://pyenv.run | bash
     $> # follow instructions
-    $> env PYTHON_CONFIGURE_OPTS="--enable-shared" CFLAGS="-m32" LDFLAGS="-m32" pyenv install 3.7.7
-    $> env pyenv global 3.7.7
+    $> env PYTHON_CONFIGURE_OPTS="--enable-shared" CC="gcc -m32" CFLAGS="-m32" LDFLAGS="-m32" pyenv install 3.10.1
+    $> env pyenv global 3.10.1
     $> # install cocotb
     $> CFLAGS="-I/usr/include/c++/4.8.5/i686-redhat-linux" pip3 install cocotb # you may need to adjust the path
 
