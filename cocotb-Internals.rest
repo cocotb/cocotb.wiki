@@ -115,7 +115,7 @@ The scheduler manages scheduling of coroutines, externals, functions, writes, an
 
 Some cocotb-scheduler-specific terminology:
 
-- A "coroutine" is a ``RunningTask`` object.
+- A "coroutine" is a ``Task`` object.
 - A coroutine "yields" when the task ``await``\ s a trigger.
 - "Scheduling" a coroutine runs the coroutine until the next yield.
 - A "trigger" is something the user can wait for that represents a future event.
