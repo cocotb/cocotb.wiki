@@ -1,5 +1,7 @@
 # Talks, Papers, Blogposts...
 
+Vijayvithal Jahagirdar ["cocotb tutorial"](https://www.youtube.com/playlist?list=PL3Z0z1uoFF-CElbEpGoRa5ph-TJUzuKnm) (October 2022) (Videos)
+
 Rodrigo A. Melo ["cocotb Tutorial"](https://rodrigomelo9.github.io/FOSS-for-FPGAs/cocotb.html) (March 2022) (slides)
 
 Ahmed Alsawi ["Cocotb Internals - Cocotb Startup VPI bootstrap to Python"](https://ahmedalsawi.github.io/posts/2022/01/cocotb-internals-cocotb-startup-vpi-bootstrap-to-python/) (January 2022) (blogpost)
