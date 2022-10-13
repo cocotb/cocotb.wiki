@@ -69,6 +69,7 @@ Please add yours here! If you publish to PyPI, please add the [`Framework :: coc
 * [cocomod-fifointerface](https://github.com/wallento/cocomod-fifointerface): FIFO testing
 * [cocotbext-interfaces](https://github.com/nredd/cocotbext-interfaces): "generalization of digital interfaces and their associated behavioral models"; Avalon ST
 * [cocotbext-ral](https://github.com/SystematIC-Design/cocotbext-ral): A port of the [uvm-python](https://github.com/tpoikela/uvm-python) RAL to use BusDrivers
+* [cocotbext-apb](https://github.com/SystematIC-Design/cocotbext-apb): AMPBA APB (Transaction, Master, Slave, Monitor)
 
 # Libraries and Examples
 * Port of UVM 1.2 to Python and cocotb - https://github.com/tpoikela/uvm-python
