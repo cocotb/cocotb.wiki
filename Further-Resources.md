@@ -1,4 +1,6 @@
-# Talks, Papers, Blogposts...
+# Talks, Papers, Books, Blogposts...
+
+Ray Salemj [*Python for RTL Verificaction: A complete course in Python, cocotb, and pyuvm*](https://amzn.to/3SaQ98z)
 
 Vijayvithal Jahagirdar ["cocotb tutorial"](https://www.youtube.com/playlist?list=PL3Z0z1uoFF-CElbEpGoRa5ph-TJUzuKnm) (October 2022) (Videos)
 
