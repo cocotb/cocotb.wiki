@@ -1,6 +1,6 @@
 # Talks, Papers, Books, Blogposts...
 
-Ray Salem [*Python for RTL Verificaction: A complete course in Python, cocotb, and pyuvm*](https://amzn.to/3SaQ98z)
+Ray Salemi [Python for RTL Verification: A complete course in Python, cocotb, and pyuvm](https://www.amazon.com/Python-RTL-Verification-complete-course/dp/B0BCZ1JM3P) (Book, ISBN 979-8582338147)
 
 Vijayvithal Jahagirdar ["cocotb tutorial"](https://www.youtube.com/playlist?list=PL3Z0z1uoFF-CElbEpGoRa5ph-TJUzuKnm) (October 2022) (Videos)
 
