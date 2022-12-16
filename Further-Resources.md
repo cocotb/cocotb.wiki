@@ -1,8 +1,8 @@
 # Talks, Papers, Books, Blogposts...
 
-Ray Salemi [Python for RTL Verification: A complete course in Python, cocotb, and pyuvm](https://www.amazon.com/Python-RTL-Verification-complete-course/dp/B0BCZ1JM3P) (Book, ISBN 979-8582338147)
-
 Vijayvithal Jahagirdar ["cocotb tutorial"](https://www.youtube.com/playlist?list=PL3Z0z1uoFF-CElbEpGoRa5ph-TJUzuKnm) (October 2022) (Videos)
+
+Ray Salemi [Python for RTL Verification: A complete course in Python, cocotb, and pyuvm](https://www.amazon.com/Python-RTL-Verification-complete-course/dp/B0BCZ1JM3P) (September 2022) (Book, ISBN 979-8582338147)
 
 Rodrigo A. Melo ["cocotb Tutorial"](https://rodrigomelo9.github.io/FOSS-for-FPGAs/cocotb.html) (March 2022) (slides)
 
