@@ -40,7 +40,7 @@ Torbjørn Viem Ness (NTNU) ["Low Power Floating-Point Unit for RISC-V"](https://
 
 Aldec Inc. "Writing a Python Testbench" (2017/2018) [Video, 2018](https://www.youtube.com/watch?v=91lY--lQ0A4), [Video, 2017](https://www.youtube.com/watch?v=DtzD2UM-Dzg)
 
-Marek Ciepłucha, Witold Pleskacz "New Constrained Random and Metric-Driven Verification Methodology using Python" (DVCon 2017) [Paper](http://events.dvcon.org/2017/proceedings/papers/02_3.pdf), [Slides](http://events.dvcon.org/2017/proceedings/slides/02_3.pdf)
+Marek Ciepłucha, Witold Pleskacz "New Constrained Random and Metric-Driven Verification Methodology using Python" (DVCon 2017) [Paper](https://dvcon-proceedings.org/wp-content/uploads/new-constrained-random-and-metric-driven-verification-methodology-using-python.pdf), [Slides](https://dvcon-proceedings.org/wp-content/uploads/new-constrained-random-and-metric-driven-verification-methodology-using-python-presentation.pdf)
 
 Andrey Filippov (Elphel) ["I will not have to learn SystemVerilog"](https://www.elphel.com/blog/2016/07/i-will-not-have-to-learn-systemverilog/) (2016) [Blog]
 
