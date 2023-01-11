@@ -11,7 +11,7 @@ There are more time steps if you have delayed assignments.
 Moving between time steps will increase simulation time.
 
 Like the other timing models, each time step is comprised of multiple "delta cycles".
-Delta cycles are are when values change and sympathetic values are updated; themselves causing sympathetic values to change.
+Delta cycles are when values change and sympathetic values are updated; themselves causing sympathetic values to change.
 Each step of this repeated value resolving loop is a delta cycle.
 Delta cycles take no simulation time, they are instantaneous.
 
