@@ -1,5 +1,7 @@
 # Talks, Papers, Books, Blogposts...
 
+Philipp Wagner (FOSSi Foundation, IBM) ["Make Verification Fun Again with Python and cocotb"](https://www.youtube.com/watch?v=EK7yvowRngQ) (DVClub Europe, January 2023) (video)
+
 Vijayvithal Jahagirdar ["cocotb tutorial"](https://www.youtube.com/playlist?list=PL3Z0z1uoFF-CElbEpGoRa5ph-TJUzuKnm) (October 2022) (Videos)
 
 Ray Salemi [Python for RTL Verification: A complete course in Python, cocotb, and pyuvm](https://www.amazon.com/Python-RTL-Verification-complete-course/dp/B0BCZ1JM3P) (September 2022) (Book, ISBN 979-8582338147)
