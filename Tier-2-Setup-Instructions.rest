@@ -52,7 +52,7 @@ RedHat based installation
     $> yum update
     $> yum groupinstall "Development Tools"
     $> sudo yum install zlib-devel bzip2 bzip2-devel readline-devel sqlite sqlite-devel openssl-devel xz xz-devel libffi-devel findutils git
-    $> sudo yum install glibc.i686 glibc-devel.i386  libgcc.i686 libstdc++-devel.i686 ncurses-devel.i686 libstdc++-devel.i686 zlib-devel.i686 bzip2-devel.i686 readline-devel.i686 sqlite-devel.i686 openssl-devel.i686 xz-devel.i686 libffi-devel.i686
+    $> sudo yum install glibc.i686 glibc-devel.i686  libgcc.i686 libstdc++-devel.i686 ncurses-devel.i686 libstdc++-devel.i686 zlib-devel.i686 bzip2-devel.i686 readline-devel.i686 sqlite-devel.i686 openssl-devel.i686 xz-devel.i686 libffi-devel.i686
     $> curl https://pyenv.run | bash
     $> # follow instructions
     $> env PYTHON_CONFIGURE_OPTS="--enable-shared" CC="gcc -m32" CFLAGS="-m32" LDFLAGS="-m32" pyenv install 3.10.1
