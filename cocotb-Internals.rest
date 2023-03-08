@@ -108,6 +108,30 @@ The ``GpiObjHdl`` for *pseudo-regions* **re-uses the simulator handle for the pa
 
 The GPI code has special-case handling for *pseudo-regions* to map the cocotb hierarchy to the actual simulator hierarchy.
 
+GPI Callback States
+-------------------
+
+- ``GPI_PRIMED`` - Callback is registered/enabled in simulator.
+- ``GPI_CALL`` - Event which caused callback to fired has occurred and is currently executing.
+- ``GPI_DELETE`` - Callback is deregistered/disabled in simulator.
+- ``GPI_FREE`` - Callback resources have been deallocated and the callback object cannot be reused without reinitialization.
+
+General flow:
+
+1. When a Python Trigger is awaited (yielded to the scheduler), it is "primed" and a ``GpiCdHdl`` object is allocated, initialized, and enters the ``GPI_PRIMED`` state.
+
+2. When the event occurs, the simulator calls the registered callback (which is always the ``handle_{interface}_callback`` function for each interface). The associated user data with the callback is the ``GpiCbHdl`` object. The GPI callback object should be in the ``GPI_PRIMED`` state at this point (this is checked, sort of...).
+
+3. The GPI callback object enters the ``GPI_CALL`` state and the GPI `user` callback is called (``GpiCbHdl.run_callback``, which defaults to running the user-configured callback set via ``GpiCbHdl.set_user_data``) (this is always the ``handle_gpi_callback`` function in the simulator module in cocotb's PyGPI).
+
+4. Before the callback has finished the user will move the callback into either the ``GPI_DELETE`` state to "deprime" the trigger (using ``gpi_deregister_callback``, which calls ``GpiCbHdl.cleanup_callback``) or into the ``GPI_PRIMED`` state to "re-prime" the trigger (using ``gpi_register_callback`` on certain types of triggers which are singletons, which calls ``GpiCbHdl.arm_callback``).
+
+5. When the call stack unravels back to the interface-level callback handler the GPI callback object should be in either the ``GPI_DELETE`` state or the ``GPI_PRIMED`` state (this is not checked). If the GPI callback object is in the ``GPI_DELETE`` state at this point, it is moved into the ``GPI_FREE`` state, and potentially deallocates the GPI callback object (by calling ``GpiCbHdl.cleanup_callback``).
+
+Notes:
+
+- The ``GpiCbHdl.cleanup_callback`` method is called by *both* the GPI user to move the the object into the ``GPI_DELETE`` state, as well as by the GPI itself to move the object into the ``GPI_FREE`` state and decide whether to deallocate the GPI callback object, or not.
+
 *********
 Scheduler
 *********
