@@ -118,7 +118,7 @@ GPI Callback States
 
 General flow:
 
-1. When a Python Trigger is awaited (yielded to the scheduler), it is "primed" and a ``GpiCdHdl`` object is allocated, initialized, and enters the ``GPI_PRIMED`` state.
+1. When a Python Trigger is awaited (yielded to the scheduler), it is "primed" and a ``GpiCbHdl`` object is allocated, initialized, and enters the ``GPI_PRIMED`` state.
 
 2. When the event occurs, the simulator calls the registered callback (which is always the ``handle_{interface}_callback`` function for each interface). The associated user data with the callback is the ``GpiCbHdl`` object. The GPI callback object should be in the ``GPI_PRIMED`` state at this point (this is checked, sort of...).
 
