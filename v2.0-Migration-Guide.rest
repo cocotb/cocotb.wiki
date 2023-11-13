@@ -6,6 +6,7 @@ This is a **draft** version of a migration guide for updating a project from coc
 
 cocotb 2.0 removes code that threw deprecation warnings for at least 2 minor releases.
 
+The pull request that removed the deprecations: https://github.com/cocotb/cocotb/pull/3455
 
 Helpful Tools
 =============
