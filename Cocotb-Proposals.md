@@ -15,16 +15,16 @@ Allow reuse of core components in non-idiomatic-cocotb ways. For example, altern
 
 Listed as a single effort since they will likely have to be done all at once to work. They will also radically affect existing tests/examples/documentation.
 
-* `await cocotb.start(coro)`
-* `cocotb.start_soon(coro)`
-* Tasks no longer cause test end when failing
-* Deprecate or alias (with change in behavior) `cocotb.fork` to `cocotb.start_soon`
-* `coro.kill()` throws `asyncio.CancelledError`
-* `cocotb.shield` to mimic `asyncio.shield`
-* `First` and `Combine` take unstarted coros
-* Remove regression manager code from scheduler
-* Run scheduler without a simulator (discussion in https://github.com/cocotb/cocotb/pull/1332)
-* Change GPI to use cbNBASynch and cbAtEndOfSimTime
+* [X] `await cocotb.start(coro)`
+* [X] `cocotb.start_soon(coro)`
+* [ ] Tasks no longer cause test end when failing
+* [X] Deprecate or alias (with change in behavior) `cocotb.fork` to `cocotb.start_soon`
+* [ ] `coro.kill()` throws `asyncio.CancelledError`
+* [ ] `cocotb.shield` to mimic `asyncio.shield`
+* [ ] `First` and `Combine` take unstarted coros
+* [X] Remove regression manager code from scheduler
+* [ ] Run scheduler without a simulator (discussion in https://github.com/cocotb/cocotb/pull/1332)
+* [ ] Change GPI to use cbNBASynch and cbAtEndOfSimTime
 
 # BinaryValue Replacement - BREAKING
 
