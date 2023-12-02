@@ -12,6 +12,7 @@ Pull requests that remove deprecations:
 * https://github.com/cocotb/cocotb/pull/3509
 * https://github.com/cocotb/cocotb/pull/3543
 
+``BinaryValue`` to ``LogicArray``: https://github.com/cocotb/cocotb/issues/3448#issuecomment-1834279217
 
 Helpful Tools
 =============
