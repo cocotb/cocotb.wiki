@@ -82,11 +82,26 @@ else:
 TBD
 
 # Checking whether a coroutine is still active
-For instance, at the end of a simulation.
-```
-if coroutine:
+
+```python
+# my coroutine
+async def my_coroutine():
     do_something()
+    return something
+
+# my test
+async def my_test(dut):
+    (...)
+    my_task = await cocotb.start(my_coroutine())
+
+    # wait for coroutine to finish
+    while not my_task.done():
+        await RisingEdge(dut.clk)
+
+    # get return value
+    corou_return = my_task.result()
 ```
+See more: [coroutines-and-tasks](https://docs.cocotb.org/en/stable/coroutines.html#coroutines-and-tasks), [cocotb.task.Task](https://docs.cocotb.org/en/stable/library_reference.html#cocotb.task.Task).
 
 # Monitoring an asynchronous bus
 The BusMonitor class expects a clocked synchronous interface but sometimes you'll have simple asynchronous interfaces that you want to monitor.  In this case you can use the fact that you can specify a list of signals to a trigger to watch all the signals of a bus.
