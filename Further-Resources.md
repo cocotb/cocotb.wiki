@@ -1,7 +1,7 @@
 # Talks, Papers, Books, Blogposts...
 
 Miikka Sinervä (University of Oulo) - ["Master's Thesis: UVM Testbench In Python: Feature And Performance Comparison With SystemVerilog Implementation"](
-https://oulurepo.oulu.fi/bitstream/handle/10024/42326/nbnfioulu-202307042828.pdf) (paper)
+https://oulurepo.oulu.fi/bitstream/handle/10024/42326/nbnfioulu-202307042828.pdf) (June 2023) (paper)
 
 Philipp Wagner (FOSSi Foundation, IBM) ["How cocotb made Python-powered verification mainstream -- and what comes next"](https://www.youtube.com/watch?v=Jp-x2cWK8oQ) (ORConf, September 2023) (video)
 
