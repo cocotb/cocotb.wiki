@@ -83,7 +83,10 @@ Please add yours here! If you publish to PyPI, please add the [`Framework :: coc
 * [cocotb-tilelink](https://github.com/antmicro/cocotb-tilelink) TileLink UL bus functional model
 
 # Libraries and Examples
-* Port of UVM 1.2 to Python and cocotb - https://github.com/tpoikela/uvm-python
+* https://github.com/Intuity/forastero - UVM-inspired cocotb-bus successor
+* https://github.com/Intuity/packtype - Packed data structure specifications for multi-language hardware projects.
+* Pythonic Port of UVM 1.2 to Python and cocotb - https://github.com/pyuvm/pyuvm/
+* SV-like Port of UVM 1.2 to Python and cocotb - https://github.com/tpoikela/uvm-python
 * https://gitlab.cern.ch/tmrg/cocotb_fault_injection
 * https://github.com/VLSI-EDA/PoC
 * https://github.com/SiLab-Bonn/basil ([Paper](https://pos.sissa.it/313/084))
