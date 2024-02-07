@@ -15,6 +15,8 @@ Table of Contents
 
   - `Pseudo-regions`_
 
+  - `GPI Callback States`_
+
 - `Scheduler`_
 
 ********
@@ -109,7 +111,7 @@ The ``GpiObjHdl`` for *pseudo-regions* **re-uses the simulator handle for the pa
 The GPI code has special-case handling for *pseudo-regions* to map the cocotb hierarchy to the actual simulator hierarchy.
 
 GPI Callback States
--------------------
+===================
 
 - ``GPI_PRIMED`` - Callback is registered/enabled in simulator.
 - ``GPI_CALL`` - Event which caused callback to fired has occurred and is currently executing.
