@@ -68,7 +68,7 @@ A list of cocotb extensions module packaged as described in [documentation](http
 Please add yours here! If you publish to PyPI, please add the [`Framework :: cocotb`](https://pypi.org/search/?c=Framework+%3A%3A+cocotb) classifier.
 
 * [cocotbext-fcov](https://github.com/furiosa-ai/cocotbext-fcov/): Functional Coverage Closure
-  * [Examples from DVCon 2024 talk](https://github.com/furiosa-ai/dvcon2024-functional-coverage-closure-with-python/)
+  * [Examples from DVCon US 2024 talk](https://github.com/furiosa-ai/dvcon2024-functional-coverage-closure-with-python/)
 * [cocotbext-eth](https://github.com/alexforencich/cocotbext-eth): Ethernet (GMII, RGMII, XGMII,  PTP clock)
 * [cocotbext-pcie](https://github.com/alexforencich/cocotbext-pcie): PCI Express (PCIe), and hard IP core models for UltraScale and UltraScale+
 * [cocotbext-axi](https://github.com/alexforencich/cocotbext-axi): AXI, AXI lite, and AXI stream
