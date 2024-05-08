@@ -1,6 +1,8 @@
 # Talks, Papers, Books, Blogposts...
 
-Miikka Sinervä (University of Oulo) - ["Master's Thesis: UVM Testbench In Python: Feature And Performance Comparison With SystemVerilog Implementation"](
+Matthew Ballance (AMD) ["PyHDL-IF: An Easy-to-Use Python/HDL Cross-Calling Interface"](https://www.youtube.com/watch?v=-odFakR7h3g) (LatchUp, April 2024) (video)
+
+Miikka Sinervä (University of Oulo) ["Master's Thesis: UVM Testbench In Python: Feature And Performance Comparison With SystemVerilog Implementation"](
 https://oulurepo.oulu.fi/bitstream/handle/10024/42326/nbnfioulu-202307042828.pdf) (June 2023) (paper)
 
 Philipp Wagner (FOSSi Foundation, IBM) ["How cocotb made Python-powered verification mainstream -- and what comes next"](https://www.youtube.com/watch?v=Jp-x2cWK8oQ) (ORConf, September 2023) (video)
