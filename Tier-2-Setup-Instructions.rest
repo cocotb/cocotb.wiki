@@ -64,6 +64,11 @@ RedHat based installation
 Windows installation using MSYS2
 ================================
 
+.. warning::
+
+    This approach has been known to not work!
+    Instead, please use Windows Subsystem for Linux and follow the normal installation instructions for Linux.
+
 #. Download and install MSYS2 from https://www.msys2.org. 
 
 #. Start **mingw32/64.exe** from MSYS2 installation directory.
