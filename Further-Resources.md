@@ -1,5 +1,11 @@
 # Talks, Papers, Books, Blogposts...
 
+Al-Hakeem Hayder (Wärtsilä Oy) ["Simple yet powerful: Open-source HDL simulation with Cocotb"](https://www.youtube.com/watch?v=1PSXry8B_Z8) (DVClub, October 2024) ([slides](https://www.tessolve.com/wp-content/uploads/2024/10/Hayder-Al-Hakeem-DVClub.pdf))
+	
+Philipp Wagner (FOSSi Foundation, IBM) ["Cocotb 2.0: Modernize your testbenches for even more productivity"](https://www.youtube.com/watch?v=ZQPEhE54i_E)  (DVClub, October 2024) ([slides](https://www.tessolve.com/wp-content/uploads/2024/10/Philipp-Wagner-20241008-dvclub-europe-cocotb-2.0.pdf))
+
+Grant Bowers (Garrison) ["How cocotb saved us £1000s & 1000s of hours"](https://www.youtube.com/watch?v=HxEPgUH6v-U) (DVClub, October 2024) ([slides](https://www.tessolve.com/wp-content/uploads/2024/10/Grant-Bowers-dvclub_cocotb_gb_garrison.pdf))
+
 Matthew Ballance (AMD) ["PyHDL-IF: An Easy-to-Use Python/HDL Cross-Calling Interface"](https://www.youtube.com/watch?v=-odFakR7h3g) (LatchUp, April 2024) (video)
 
 Miikka Sinervä (University of Oulo) ["Master's Thesis: UVM Testbench In Python: Feature And Performance Comparison With SystemVerilog Implementation"](
