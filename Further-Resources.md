@@ -19,7 +19,7 @@ Matthew Ballance (AMD) ["PyHDL-IF: An Easy-to-Use Python/HDL Cross-Calling Inter
 Miikka Sinervä (University of Oulo) ["Master's Thesis: UVM Testbench In Python: Feature And Performance Comparison With SystemVerilog Implementation"](
 https://oulurepo.oulu.fi/bitstream/handle/10024/42326/nbnfioulu-202307042828.pdf) (June 2023) (paper)
 
-Lavanya Jagadeeswaran (Vyoma Systems) ["Verification Makeover with RISC-V Processor Designs with CoCoTb"](https://www.tessolve.com/wp-content/uploads/2023/06/12-Lavanya-Jagan-Vyoma_RISCV_Talk_Verification_Futures_May2023.pdf) (June 2023) (slides)
+Lavanya Jagadeeswaran (Vyoma Systems) ["Verification Makeover with RISC-V Processor Designs using CoCoTb"](https://www.tessolve.com/wp-content/uploads/2023/06/12-Lavanya-Jagan-Vyoma_RISCV_Talk_Verification_Futures_May2023.pdf) (June 2023) (slides)
 
 Philipp Wagner (FOSSi Foundation, IBM) ["How cocotb made Python-powered verification mainstream -- and what comes next"](https://www.youtube.com/watch?v=Jp-x2cWK8oQ) (ORConf, September 2023) (video)
 
