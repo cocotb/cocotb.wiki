@@ -6,7 +6,7 @@ Philipp Wagner (FOSSi Foundation, IBM) ["Cocotb 2.0: Modernize your testbenches 
 
 Grant Bowers (Garrison) ["How cocotb saved us £1000s & 1000s of hours"](https://www.youtube.com/watch?v=HxEPgUH6v-U) (DVClub, October 2024) ([slides](https://www.tessolve.com/wp-content/uploads/2024/10/Grant-Bowers-dvclub_cocotb_gb_garrison.pdf))
 
-Kaleb Barrett (Hudson River Trading) ["cocotb Gets A Glow Up: Fixes and Features of 2.0"](https://www.youtube.com/watch?v=n7Ektuv-ONk) (ORConf, September 2024) ([slides](https://drive.google.com/file/d/1nYjN7qe_cCnYnhc8PFjA-e7A1S2GGB6v/view?usp=sharing))
+Kaleb Barrett (Hudson River Trading) ["cocotb Gets A Glow Up: Fixes and Features of 2.0"](https://www.youtube.com/watch?v=n7Ektuv-ONk) (ORConf, September 2024) ([slides](https://docs.google.com/presentation/d/1XH86LELLzmIL-gX-i_v6ZULXbYdbOECC44i2gUa0z_k/view?usp=sharing))
 
 Marek Cieplucha ["cocotb as a way towards a new verification methodology"](https://www.youtube.com/watch?v=h8u0Ic05zsI) (ORConf, September 2024)
 
