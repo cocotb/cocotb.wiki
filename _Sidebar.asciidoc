@@ -9,7 +9,7 @@
 ====
 
 .Developers/Advanced Users
-[%collapsible]
+[%collapsible%open]
 ====
 * link:./cocotb-Internals[cocotb Internals]
 * link:./Howto:-Writing-Documentation[Howto: Writing Documentation]
