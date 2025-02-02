@@ -1,0 +1,31 @@
+.User-oriented
+[%collapsible]
+====
+. link:./Further-Resources[Further Resources] - Talks, Papers, Books, Blogposts; Extensions; Examples
+. link:./v2.0-Migration-Guide[v2.0 Migration Guide]
+. link:./Release-Announcements[Release Announcements]
+. link:./Tier-2-Setup-Instructions[Tier 2 Setup Instructions]
+. link:./Simulator-specific-code-in-(System)Verilog[Simulator specific code in (System)Verilog]
+====
+
+.Developers/Advanced Users
+[%collapsible]
+====
+. link:./cocotb-Internals[cocotb Internals]
+. link:./Howto:-Writing-Documentation[Howto: Writing Documentation]
+. link:./Release-Process[Release Process]
+. link:./Timing-Model[Timing Model]
+====
+
+.Archive
+[%collapsible]
+====
+. link:./Handle-Cleanup-Proposal[Handle Cleanup Proposal]
+. link:./BinaryValue-Replacement-Proposal[BinaryValue Replacement Proposal]
+. link:./Python-Test-Runner-Proposal[Python Test Runner Proposal]
+. link:./Past-Event:-2021-01-15-cocotb-Hackathon[Past Event: 2021 01 15 cocotb Hackathon]
+. link:./Debugging-HOW-TOs[Debugging HOW TOs]
+. link:./Cocotb-Proposals[Cocotb Proposals]
+. link:./Code-Examples[Code Examples]
+====
+
