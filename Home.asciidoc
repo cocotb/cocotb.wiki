@@ -1,5 +1,4 @@
 // Please keep this page aligned with the _Sidebar
-
 == Welcome to the cocotb wiki!
 
 Here is content that doesn't fit the official documentation at https://docs.cocotb.org/ - maybe because it's too dynamic still, or should be directly editable by users etc.
