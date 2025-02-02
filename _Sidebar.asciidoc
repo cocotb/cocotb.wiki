@@ -1,10 +1,7 @@
 // Please keep this page aligned with Home
 
-====
-link:./Home[Home]
-====
+=== link:./Home[Home]
 
-//-
 
 .User-oriented
 [%collapsible%open]
