@@ -24,6 +24,13 @@ The docstrings will be referenced from the Python Library Reference section wher
 ## C/C++ Doxygen Markup
 This will show up in the C/C++ Library Reference section. 
 
+## Bigger Code Examples
+In case you have bigger code examples, consider making them standalone files in `examples/doc_examples/<subdir>/myfile.py`
+(so that they can be autoformatted or even tested etc.) and include (parts of) them
+as in the following example:
+https://github.com/cocotb/cocotb/blob/3b9fee3ddbba491bd5b7267fe56989b3e6bcd95d/docs/source/quickstart.rst?plain=1#L41-L44
+
+
 # Sphinx Checkers
 Sphinx provides checkers that can be run from the ``documentation/`` directory:
 * In order to find undocumented Python objects, run ``make clean html -b coverage``.
