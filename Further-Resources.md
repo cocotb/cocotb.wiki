@@ -1,7 +1,7 @@
 # Talks, Papers, Books, Blogposts...
 
 Al-Hakeem Hayder (Wärtsilä Oy) ["Simple yet powerful: Open-source HDL simulation with Cocotb"](https://www.youtube.com/watch?v=1PSXry8B_Z8) (DVClub, October 2024) ([slides](https://www.tessolve.com/wp-content/uploads/2024/10/Hayder-Al-Hakeem-DVClub.pdf))
-	
+
 Philipp Wagner (FOSSi Foundation, IBM) ["Cocotb 2.0: Modernize your testbenches for even more productivity"](https://www.youtube.com/watch?v=ZQPEhE54i_E)  (DVClub, October 2024) ([slides](https://www.tessolve.com/wp-content/uploads/2024/10/Philipp-Wagner-20241008-dvclub-europe-cocotb-2.0.pdf))
 
 Grant Bowers (Garrison) ["How cocotb saved us £1000s & 1000s of hours"](https://www.youtube.com/watch?v=HxEPgUH6v-U) (DVClub, October 2024) ([slides](https://www.tessolve.com/wp-content/uploads/2024/10/Grant-Bowers-dvclub_cocotb_gb_garrison.pdf))
@@ -85,12 +85,23 @@ Chris Higgs (Potential Ventures) "Management sans frontiers: Removing the roadbl
 
 Chris Higgs (Potential Ventures) ["Rapid FPGA Verification"](https://docs.google.com/presentation/d/1U22Y_yyQRAecXXvOKFbHU8p_pGsB-u7iaK57Tw92U_A/embed?start=false&loop=false&delayms=3000) (NMI, February 2014) [Slides]
 
-# Extension modules (cocotbext)
+# Utility Libraries and Frameworks
+
+* [cocotb-coverage](https://github.com/mciepluc/cocotb-coverage), an extension for Functional Coverage and Constrained Randomization
+* [uvm-python](https://github.com/tpoikela/uvm-python), an almost 1:1 port of UVM 1.2 to Python
+* [pyuvm](https://github.com/pyuvm/pyuvm), The UVM IEEE 1800.2 specification built upon cocotb and implemented from scratch in Python.
+* [forastero](https://github.com/Intuity/forastero) - UVM-inspired cocotb-bus successor
+* [packtype](https://github.com/Intuity/packtype) - Packed data structure specifications for multi-language hardware projects.
+* [cocotb_kernel](https://github.com/mmichilot/cocotb_kernel) - Jupyter kernel that enables using cocotb within Jupyter Notebooks
+* [cocotb fault injection](https://gitlab.cern.ch/tmrg/cocotb_fault_injection) - Library for injecting SEU/SET.
+
+# `cocotb-bus` Extensions
 
 A list of cocotb extensions module packaged as described in [documentation](https://github.com/cocotb/cocotb/blob/master/documentation/source/extensions.rst).
 
 Please add yours here! If you publish to PyPI, please add the [`Framework :: cocotb`](https://pypi.org/search/?c=Framework+%3A%3A+cocotb) classifier.
 
+* [cocotb-bus](https://github.com/cocotb/cocotb-bus) for pre-packaged testbenching tools and reusable bus interfaces.
 * [cocotbext-fcov](https://github.com/furiosa-ai/cocotbext-fcov/): Functional Coverage Closure
   * [Examples from DVCon US 2024 talk](https://github.com/furiosa-ai/dvcon2024-functional-coverage-closure-with-python/)
 * [cocotbext-eth](https://github.com/alexforencich/cocotbext-eth): Ethernet (GMII, RGMII, XGMII,  PTP clock)
@@ -109,15 +120,9 @@ Please add yours here! If you publish to PyPI, please add the [`Framework :: coc
 * [cocotb-ahb](https://github.com/antmicro/cocotb-ahb) AHB bus functional model
 * [cocotb-tilelink](https://github.com/antmicro/cocotb-tilelink) TileLink UL bus functional model
 
-# Libraries and Examples
-* https://github.com/mmichilot/cocotb_kernel - Jupyter kernel that enables using cocotb within Jupyter Notebooks
-* https://github.com/Intuity/forastero - UVM-inspired cocotb-bus successor
-* https://github.com/Intuity/packtype - Packed data structure specifications for multi-language hardware projects.
-* Pythonic Port of UVM 1.2 to Python and cocotb - https://github.com/pyuvm/pyuvm/
-* SV-like Port of UVM 1.2 to Python and cocotb - https://github.com/tpoikela/uvm-python
-* https://gitlab.cern.ch/tmrg/cocotb_fault_injection
+# Examples
+
 * https://github.com/VLSI-EDA/PoC
-* https://github.com/SiLab-Bonn/basil ([Paper](https://pos.sissa.it/313/084))
 * https://git.elphel.com/Elphel/x393/blob/master/py393/x393_mem.py
 * https://github.com/SpinalHDL/CocotbLib/
   * https://github.com/SpinalHDL/SpinalWorkshop/tree/workshop/src/test/python/workshop
@@ -151,8 +156,10 @@ Please add yours here! If you publish to PyPI, please add the [`Framework :: coc
 * https://github.com/avidan-efody/wave_rerunner
 
 # Non-cocotb but Related
+
 ## Python and Other HDL/HVL Languages
 
+* [basil](https://github.com/SiLab-Bonn/basil) - cocotb tests for hardware ([Paper](https://pos.sissa.it/313/084))
 * https://github.com/gsmecher/pyxsi - "C/RTL Cosimulation with Vivado and Python"
 * https://github.com/kaushalmodi/nim-systemverilog-dpic
 * https://github.com/kaushalmodi/nim-systemverilog-vpi
@@ -182,14 +189,4 @@ Please add yours here! If you publish to PyPI, please add the [`Framework :: coc
 
 * [`spfpm`](https://github.com/rwpenney/spfpm): fixed-point, arbitrary-precision arithmetic
 * [`pint`](https://pint.readthedocs.io): working with physical quantities
-* [`fixedpoint`](https://fixedpoint.readthedocs.io): fixed-point arithmetic 
-
-..
-    * the tutorial section [in the official documentation](https://docs.cocotb.org/)
-    * [cocotb-bus](https://github.com/cocotb/cocotb-bus) for pre-packaged testbenching tools and reusable bus interfaces.
-    * [cocotb-based USB 1.1 test suite](https://github.com/antmicro/usb-test-suite-build) for FPGA IP, with testbenches for a variety of open source USB cores
-    * [`cocotb-coverage`](https://github.com/mciepluc/cocotb-coverage), an extension for Functional Coverage and Constrained Randomization
-    * [`uvm-python`](https://github.com/tpoikela/uvm-python), an almost 1:1 port of UVM 1.2 to Python
-    * [`pyuvm`](https://github.com/pyuvm/pyuvm), The UVM IEEE 1800.2 specification built upon cocotb and implemented from scratch in Python.
-    * our wiki [on extension modules](https://github.com/cocotb/cocotb/wiki/Further-Resources#extension-modules-cocotbext)
-    * the list of [GitHub projects depending on cocotb](https://github.com/cocotb/cocotb/network/dependents)
+* [`fixedpoint`](https://fixedpoint.readthedocs.io): fixed-point arithmetic
