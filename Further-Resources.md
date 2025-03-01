@@ -183,3 +183,13 @@ Please add yours here! If you publish to PyPI, please add the [`Framework :: coc
 * [`spfpm`](https://github.com/rwpenney/spfpm): fixed-point, arbitrary-precision arithmetic
 * [`pint`](https://pint.readthedocs.io): working with physical quantities
 * [`fixedpoint`](https://fixedpoint.readthedocs.io): fixed-point arithmetic 
+
+..
+    * the tutorial section [in the official documentation](https://docs.cocotb.org/)
+    * [cocotb-bus](https://github.com/cocotb/cocotb-bus) for pre-packaged testbenching tools and reusable bus interfaces.
+    * [cocotb-based USB 1.1 test suite](https://github.com/antmicro/usb-test-suite-build) for FPGA IP, with testbenches for a variety of open source USB cores
+    * [`cocotb-coverage`](https://github.com/mciepluc/cocotb-coverage), an extension for Functional Coverage and Constrained Randomization
+    * [`uvm-python`](https://github.com/tpoikela/uvm-python), an almost 1:1 port of UVM 1.2 to Python
+    * [`pyuvm`](https://github.com/pyuvm/pyuvm), The UVM IEEE 1800.2 specification built upon cocotb and implemented from scratch in Python.
+    * our wiki [on extension modules](https://github.com/cocotb/cocotb/wiki/Further-Resources#extension-modules-cocotbext)
+    * the list of [GitHub projects depending on cocotb](https://github.com/cocotb/cocotb/network/dependents)
