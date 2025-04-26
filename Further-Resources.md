@@ -185,8 +185,9 @@ Please add yours here! If you publish to PyPI, please add the [`Framework :: coc
 * http://www.amiq.com/consulting/2015/12/09/c-register-modeling-framework/
   * https://github.com/amiq-consulting/amiq_rm
 
-## Other useful python libraries
+## Other Useful Python Libraries
 
 * [`spfpm`](https://github.com/rwpenney/spfpm): fixed-point, arbitrary-precision arithmetic
 * [`pint`](https://pint.readthedocs.io): working with physical quantities
 * [`fixedpoint`](https://fixedpoint.readthedocs.io): fixed-point arithmetic
+* [`apytypes`](https://apytypes.github.io/): Fully configurable floating-point and fixed-point scalar and array arithmetic.
