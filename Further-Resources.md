@@ -191,3 +191,4 @@ Please add yours here! If you publish to PyPI, please add the [`Framework :: coc
 * [`pint`](https://pint.readthedocs.io): working with physical quantities
 * [`fixedpoint`](https://fixedpoint.readthedocs.io): fixed-point arithmetic
 * [`apytypes`](https://apytypes.github.io/): Fully configurable floating-point and fixed-point scalar and array arithmetic.
+* [`fxpmath`](https://github.com/francof2a/fxpmath): A Python library for fractional fixed-point (base 2) arithmetic and binary manipulation with Numpy compatibility.
