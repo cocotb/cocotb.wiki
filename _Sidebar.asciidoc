@@ -20,6 +20,7 @@
 * link:./Howto:-Writing-Documentation[Howto: Writing Documentation]
 * link:./Release-Process[Release Process]
 * link:./Timing-Model[Timing Model]
+* link:./Debugging-HOW-TOs[Debugging HOW TOs]
 ====
 
 .Archive
@@ -29,7 +30,6 @@
 * link:./BinaryValue-Replacement-Proposal[BinaryValue Replacement Proposal]
 * link:./Python-Test-Runner-Proposal[Python Test Runner Proposal]
 * link:./Past-Event:-2021-01-15-cocotb-Hackathon[Past Event: 2021 01 15 cocotb Hackathon]
-* link:./Debugging-HOW-TOs[Debugging HOW TOs]
 * link:./Cocotb-Proposals[Cocotb Proposals]
 * link:./Code-Examples[Code Examples]
 ====
