@@ -2,29 +2,6 @@
 Migrating from cocotb v1.x to 2.0
 *********************************
 
-This is a **draft** version of a migration guide for updating a project from cocotb version 1.x to 2.0.
-
-As a user of cocotb, it is recommended that you update to the latest 1.9.x version of cocotb 
-and rework any of your code that leads to deprecation warnings.
-cocotb 2.0 removes code that threw deprecation warnings for at least 2 minor releases.
-
-Pull requests that remove deprecations:
-
-* https://github.com/cocotb/cocotb/pull/3455
-* https://github.com/cocotb/cocotb/pull/3509
-* https://github.com/cocotb/cocotb/pull/3543
-
-``BinaryValue`` to ``LogicArray``: https://github.com/cocotb/cocotb/issues/3448#issuecomment-1834279217
-
-Helpful Tools
-=============
-(for cocotb developers)
-
-* List at  https://lukeplant.me.uk/blog/posts/tools-for-rewriting-python-code/
-* https://libcst.readthedocs.io/
-
-
-Examples of other Migration Guides
-==================================
-
-* https://urllib3.readthedocs.io/en/latest/v2-migration-guide.html
+See
+* https://github.com/cocotb/cocotb/pull/4714
+* https://cocotb--4714.org.readthedocs.build/en/4714/upgrade-2.0.html
