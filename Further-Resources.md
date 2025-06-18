@@ -89,11 +89,12 @@ Chris Higgs (Potential Ventures) ["Rapid FPGA Verification"](https://docs.google
 
 * [cocotb-coverage](https://github.com/mciepluc/cocotb-coverage), an extension for Functional Coverage and Constrained Randomization
 * [uvm-python](https://github.com/tpoikela/uvm-python), an almost 1:1 port of UVM 1.2 to Python
-* [pyuvm](https://github.com/pyuvm/pyuvm), The UVM IEEE 1800.2 specification built upon cocotb and implemented from scratch in Python.
+* [pyuvm](https://github.com/pyuvm/pyuvm), The UVM IEEE 1800.2 specification built upon cocotb and implemented from scratch in Python
 * [forastero](https://github.com/Intuity/forastero) - UVM-inspired cocotb-bus successor
-* [packtype](https://github.com/Intuity/packtype) - Packed data structure specifications for multi-language hardware projects.
+* [packtype](https://github.com/Intuity/packtype) - Packed data structure specifications for multi-language hardware projects
 * [cocotb_kernel](https://github.com/mmichilot/cocotb_kernel) - Jupyter kernel that enables using cocotb within Jupyter Notebooks
-* [cocotb fault injection](https://gitlab.cern.ch/tmrg/cocotb_fault_injection) - Library for injecting SEU/SET.
+* [cocotb fault injection](https://gitlab.cern.ch/tmrg/cocotb_fault_injection) - Library for injecting SEU/SET
+* [Apheleia Verification Library (AVL)](https://github.com/projectapheleia/avl) - A Python based HDL verification library sitting on top of cocotb
 
 # `cocotb-bus` Extensions
 
