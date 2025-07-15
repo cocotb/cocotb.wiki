@@ -1,5 +1,11 @@
 # Talks, Papers, Books, Blogposts...
 
+Andrew Bond (Axelera AI) ["AVL – Bringing Industry Best Practise Testbench Design to Open Source"](https://www.youtube.com/watch?v=vgevxk_gN8U) (DVClub, July 2025)
+
+Matt Bridle (Doulos) ["Class-based Design Verification with Python cocotb"](https://www.youtube.com/watch?v=RVMcLWSIRao) (DVClub, July 2025)
+
+Abdelrahman Mohamed (Ain Shams University) ["Python-based Verification Vs. SystemVerilog-UVM"](https://www.youtube.com/watch?v=WAZDQXYxm0k&) (DVClub, July 2025)
+
 Al-Hakeem Hayder (Wärtsilä Oy) ["Simple yet powerful: Open-source HDL simulation with Cocotb"](https://www.youtube.com/watch?v=1PSXry8B_Z8) (DVClub, October 2024) ([slides](https://www.tessolve.com/wp-content/uploads/2024/10/Hayder-Al-Hakeem-DVClub.pdf))
 
 Philipp Wagner (FOSSi Foundation, IBM) ["Cocotb 2.0: Modernize your testbenches for even more productivity"](https://www.youtube.com/watch?v=ZQPEhE54i_E)  (DVClub, October 2024) ([slides](https://www.tessolve.com/wp-content/uploads/2024/10/Philipp-Wagner-20241008-dvclub-europe-cocotb-2.0.pdf))
