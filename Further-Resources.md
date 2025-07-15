@@ -150,6 +150,7 @@ Please add yours here! If you publish to PyPI, please add the [`Framework :: coc
 * Python package providing a library for Verification Stimulus and Coverage - https://github.com/fvutils/pyvsc
   * http://bitsbytesgates.blogspot.com/2020/03/modeling-random-stimulus-and-functional.html
   * Video "SystemVerilog-Style Constraints and Functional Coverage in Python": https://www.youtube.com/watch?v=J4bYP3mTpeA (2023-04)
+* Python package for creating and solving constrained randomization problems: https://constrainedrandom.readthedocs.io
 * Visual debugging in PyCharm - http://blog.patfarley.org/pages/cocotb-pycharm
 * nMigen-cocotb extension: https://github.com/andresdemski/nmigen-cocotb
 * cocotb benchmark tool: https://github.com/andresdemski/cocotb-performance
