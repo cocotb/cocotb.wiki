@@ -1,5 +1,7 @@
 # Talks, Papers, Books, Blogposts...
 
+Will Keen (Fractile) ["Unify to Verify: A Monorepo Approach for Hardware and Software using Bazel, Cocotb and Verilator"](https://www.youtube.com/watch?v=3NSRzdYI080) (DVClub, July 2025)
+
 Andrew Bond (Axelera AI) ["AVL – Bringing Industry Best Practise Testbench Design to Open Source"](https://www.youtube.com/watch?v=vgevxk_gN8U) (DVClub, July 2025)
 
 Matt Bridle (Doulos) ["Class-based Design Verification with Python cocotb"](https://www.youtube.com/watch?v=RVMcLWSIRao) (DVClub, July 2025)
