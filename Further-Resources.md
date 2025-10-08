@@ -103,6 +103,7 @@ Chris Higgs (Potential Ventures) ["Rapid FPGA Verification"](https://docs.google
 * [cocotb_kernel](https://github.com/mmichilot/cocotb_kernel) - Jupyter kernel that enables using cocotb within Jupyter Notebooks
 * [cocotb fault injection](https://gitlab.cern.ch/tmrg/cocotb_fault_injection) - Library for injecting SEU/SET
 * [Apheleia Verification Library (AVL)](https://github.com/projectapheleia/avl) - A Python based HDL verification library sitting on top of cocotb
+* [coconext](https://github.com/ktbarrett/coconext) - Staging area for new cocotb features
 
 # `cocotb-bus` Extensions
 
