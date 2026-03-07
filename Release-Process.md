@@ -14,3 +14,5 @@ delete the newsfragments themselves, and create new commits.
 6. Tag final release + update github releases page
 7. Announce on the mailing list
 8. Bump master branch version number
+9. Update release notes for release versions to add in the intersphinx tag for the released version by adding the version to conf.py and running the replace command
+```s/(?<!:external[^:]+)(:(?:|func|deco|class|mod|ref|attr|data|meth):`(?:\.[^`]+|cocotb[^`]+|[^!][^`]*cocotb[^`]+)|:(?:make:var|envvar):`[^!][^`]+)/:external+cocotb{version}\1/g```
