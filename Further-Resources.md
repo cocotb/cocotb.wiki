@@ -104,6 +104,9 @@ Chris Higgs (Potential Ventures) ["Rapid FPGA Verification"](https://docs.google
 * [cocotb fault injection](https://gitlab.cern.ch/tmrg/cocotb_fault_injection) - Library for injecting SEU/SET
 * [Apheleia Verification Library (AVL)](https://github.com/projectapheleia/avl) - A Python based HDL verification library sitting on top of cocotb
 * [coconext](https://github.com/ktbarrett/coconext) - Staging area for new cocotb features
+* https://github.com/themperek/cocotb-vivado - Limited Python / cocotb interface to Xilinx/AMD Vivado simulator
+* https://github.com/kiran-vuksanaj/vicoco - Vivado compatibility with cocotb
+* https://github.com/themperek/cocotb-cpp - "This repository explores writing cocotb-style tests in modern C++, using coroutines and strong typing, with the goal of maintaining a Python-like test style while potentially improving simulation performance"
 
 # `cocotb-bus` Extensions
 
