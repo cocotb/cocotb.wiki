@@ -33,6 +33,8 @@ https://oulurepo.oulu.fi/bitstream/handle/10024/42326/nbnfioulu-202307042828.pdf
 
 Lavanya Jagadeeswaran (Vyoma Systems) ["Verification Makeover with RISC-V Processor Designs using CoCoTb"](https://www.tessolve.com/wp-content/uploads/2023/06/12-Lavanya-Jagan-Vyoma_RISCV_Talk_Verification_Futures_May2023.pdf) (June 2023) (slides)
 
+Silicon Patterns ["Design Verification in 3nm: 5nm & 3nm Node Challenges"](https://siliconpatterns.com/design-verification-in-3nm-5nm-3nm-node-challenges/) — Advanced-node verification challenges including power-aware simulation, signal integrity, scalability, and multi-domain verification. (2026) (blogpost)
+
 Philipp Wagner (FOSSi Foundation, IBM) ["How cocotb made Python-powered verification mainstream -- and what comes next"](https://www.youtube.com/watch?v=Jp-x2cWK8oQ) (ORConf, September 2023) (video)
 
 Philipp Wagner (FOSSi Foundation, IBM) ["Make Verification Fun Again with Python and cocotb"](https://www.youtube.com/watch?v=EK7yvowRngQ) (DVClub Europe, January 2023) (video)
@@ -206,3 +208,4 @@ Please add yours here! If you publish to PyPI, please add the [`Framework :: coc
 * [`fixedpoint`](https://fixedpoint.readthedocs.io): fixed-point arithmetic
 * [`apytypes`](https://apytypes.github.io/): Fully configurable floating-point and fixed-point scalar and array arithmetic.
 * [`fxpmath`](https://github.com/francof2a/fxpmath): A Python library for fractional fixed-point (base 2) arithmetic and binary manipulation with Numpy compatibility.
+
