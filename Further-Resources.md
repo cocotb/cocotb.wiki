@@ -123,6 +123,7 @@ Please add yours here! If you publish to PyPI, please add the [`Framework :: coc
 * [cocotbext-pcie](https://github.com/alexforencich/cocotbext-pcie): PCI Express (PCIe), and hard IP core models for UltraScale and UltraScale+
 * [cocotbext-axi](https://github.com/alexforencich/cocotbext-axi): AXI, AXI lite, and AXI stream
 * [cocotbext-i2c](https://github.com/alexforencich/cocotbext-i2c): I2C interface modules
+* [cocotbext-i3c](https://github.com/antmicro/cocotbext-i3c): I3C interface modules
 * [cocotbext-uart](https://github.com/alexforencich/cocotbext-uart): UART interface modules
 * [cocotbext-wishbone](https://github.com/wallento/cocotbext-wishbone): Drive and monitor Wishbone bus
 * [cocotbext-uart](https://github.com/wallento/cocotbext-uart): UART testing
