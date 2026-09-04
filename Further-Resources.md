@@ -109,6 +109,7 @@ Chris Higgs (Potential Ventures) ["Rapid FPGA Verification"](https://docs.google
 * https://github.com/themperek/cocotb-vivado - Limited Python / cocotb interface to Xilinx/AMD Vivado simulator
 * https://github.com/kiran-vuksanaj/vicoco - Vivado compatibility with cocotb
 * https://github.com/themperek/cocotb-cpp - "This repository explores writing cocotb-style tests in modern C++, using coroutines and strong typing, with the goal of maintaining a Python-like test style while potentially improving simulation performance"
+* [fpga-verification](https://github.com/yarko18/fpga-verification): Reusable FPGA verification helpers. The package provides shared data formats, wire-protocol codecs, cocotb simulation utilities, and an Intel System Console HIL transport
 
 # `cocotb-bus` Extensions
 
