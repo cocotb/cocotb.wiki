@@ -122,6 +122,7 @@ Please add yours here! If you publish to PyPI, please add the [`Framework :: coc
 * [cocotbext-eth](https://github.com/alexforencich/cocotbext-eth): Ethernet (GMII, RGMII, XGMII,  PTP clock)
 * [cocotbext-pcie](https://github.com/alexforencich/cocotbext-pcie): PCI Express (PCIe), and hard IP core models for UltraScale and UltraScale+
 * [cocotbext-axi](https://github.com/alexforencich/cocotbext-axi): AXI, AXI lite, and AXI stream
+* [cocotbext-avalon](https://github.com/yarko18/cocotbext-avalon): Avalon Streaming (Avalon-ST) and Avalon Memory-Mapped (Avalon-MM) bus functional models
 * [cocotbext-i2c](https://github.com/alexforencich/cocotbext-i2c): I2C interface modules
 * [cocotbext-i3c](https://github.com/antmicro/cocotbext-i3c): I3C interface modules
 * [cocotbext-uart](https://github.com/alexforencich/cocotbext-uart): UART interface modules
