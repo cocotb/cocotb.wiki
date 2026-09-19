@@ -137,6 +137,8 @@ Please add yours here! If you publish to PyPI, please add the [`Framework :: coc
 * [cocotbext-ahb](https://github.com/aignacio/cocotbext-ahb): AMBA AHB Master, Slave, Monitor
 * [cocotb-ahb](https://github.com/antmicro/cocotb-ahb) AHB bus functional model
 * [cocotb-tilelink](https://github.com/antmicro/cocotb-tilelink) TileLink UL bus functional model
+* [cocotbext-qspi](https://github.com/JitheshVijay/cocotbext-qspi): QSPI flash. JEDEC command set, write enable latch, status register polling, page program, sector erase, with a NOR flash model to test against.
+* [cocotbext-ospi](https://github.com/JitheshVijay/cocotbext-ospi): OSPI/xSPI flash. Single, dual, quad and octal I/O at single and double transfer rate, SFDP discovery (BFPT, xSPI Profile 1.0, 4BAIT), plus models of the Macronix MX25UM51345G and Micron MT35XU512ABA built from their datasheets.
 
 # Examples
 
