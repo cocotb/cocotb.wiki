@@ -129,7 +129,7 @@ Please add yours here! If you publish to PyPI, please add the [`Framework :: coc
 * [cocotbext-uart](https://github.com/alexforencich/cocotbext-uart): UART interface modules
 * [cocotbext-wishbone](https://github.com/wallento/cocotbext-wishbone): Drive and monitor Wishbone bus
 * [cocotbext-uart](https://github.com/wallento/cocotbext-uart): UART testing
-* [cocotbext-spi](https://github.com/Martoni/cocotbext-spi): Drive SPI bus
+* [cocotbext-spi](https://github.com/schang412/cocotbext-spi): Drive SPI bus
 * [cocomod-fifointerface](https://github.com/wallento/cocomod-fifointerface): FIFO testing
 * [cocotbext-interfaces](https://github.com/nredd/cocotbext-interfaces): "generalization of digital interfaces and their associated behavioral models"; Avalon ST
 * [cocotbext-ral](https://github.com/SystematIC-Design/cocotbext-ral): A port of the [uvm-python](https://github.com/tpoikela/uvm-python) RAL to use BusDrivers
